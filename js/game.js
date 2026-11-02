@@ -148,6 +148,7 @@
       MM.CosmicCombat?.reset(this);MM.CosmicRewards?.reset(this);MM.EarthCombat?.reset(this);MM.EarthRewards?.reset(this);
       if(options.preserveVitals){this.player.health=oldHealth;this.player.maxHealth=oldMaxHealth;this.player.ammo=oldAmmo;if(oldStance&&this.cosmicRewards){Object.assign(this.cosmicRewards,{stance:oldStance,stanceGranted:oldBonusGranted,bonusActive:true});}}
       if(this.level.earth)MM.EarthArt?.preloadLevel?.(this.level);
+      this.earthSceneryLoading=false;if(this.level.earth&&MM.EarthScenery){const requestedLevel=this.level;this.earthSceneryLoading=true;MM.EarthScenery.preloadLevel(requestedLevel).finally(()=>{if(this.level===requestedLevel)this.earthSceneryLoading=false;});}
       if(this.level.cosmic&&MM.CosmicArt){this.cosmicLoading=true;MM.CosmicArt.loadRegion(this.level.region).finally(()=>{this.cosmicLoading=false;});}else this.cosmicLoading=false;
       if(carry&&!options.preserveVitals)this.player.ammo=Math.min(this.player.maxAmmo,oldAmmo+this.player.ammo);
       else if(retry&&this.checkpoint)this.player.ammo=clamp(this.checkpoint.ammo??this.player.ammo,0,this.player.maxAmmo);
@@ -745,7 +746,7 @@
       MM.InputManager?.update(this,dt);
       MM.ProgressionUI?.sync(this);
       MM.UnderwaterMode?.syncUI(this);
-      if(this.weaponPicker?.open||this.cosmicLoading)return;
+      if(this.weaponPicker?.open||this.cosmicLoading||this.earthSceneryLoading)return;
       if (this.screen !== 'playing') { if (this.screen === 'home') this.time += dt; return; }
       this.time += dt; this.levelTime += dt; this.restTimer = Math.max(0,(this.restTimer||0)-dt);
       const p = this.player; p.invulnerable = Math.max(0,p.invulnerable-dt); p.shieldTime = Math.max(0,p.shieldTime-dt); p.shotTimer = Math.max(0,p.shotTimer-dt);p.dryCooldown=Math.max(0,p.dryCooldown-dt);

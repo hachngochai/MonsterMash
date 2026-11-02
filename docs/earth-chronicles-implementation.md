@@ -44,3 +44,7 @@ At the user’s request, from351 onward in Earth stages, every weapon projectile
 ## Detailed sprite pass
 
 The two authored campaigns use62 isolated faceted sprites:60 ordinary actors and2 bosses. A connected deforming surface drives walking feet, wings, flowing tails, head anticipation and recovery; no rectangular limb cuts. Separate variant sprites retain the different regional silhouettes instead of simply recoloring a family. Sprite loading is per-stage; reduced motion uses a static complete sprite. The native renderer remains a loading/error fallback and owns scenery. Collision dimensions and all AI timings remain in combat, independent of paint. Image generation used the built-in image_gen tool; the saved prompt set is in earth-sprite-prompts.json. Final WebP assets are in assets/sprites/earth-v2.
+
+## Detailed background pass
+
+All10 currently authored stages use unique generated scene plates and2 transparent near-canopy layers. Calibrated source walk planes map to world y438 using uniform scaling; no stretched stone blocks or changed player physics. The ground stays fixed while the distant scene and near foliage use different subtle offsets. Mist, reflections and dust follow scene time, freeze on pause and honor reduced motion. Only current-stage assets load; combat waits for that scene request to settle, with a native scenery fallback on failure.

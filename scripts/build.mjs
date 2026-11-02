@@ -8,7 +8,7 @@ const sprites = [...['fire','ice','wind','earth','lightning','ancient'].map(name
 sprites.push(...['minotaur','flower','turtle','fossil-roc','roc-knight','thousand-hands','lantern-sentinel'].map(name=>`abyss/${name}.png`));
 sprites.push(...['piranha','pufferfish','seahorse','twin-claw-fish'].map(name=>`underwater/${name}.png`));
 sprites.push(...['baby-shark','electric-jellyfish','phantom-jellyfish'].map(name=>`underwater/${name}.png`));
-const earthFiles=['registry','config','save','combat','rewards','sprite-manifest','art','renderer','transition','world-map'].map(n=>'js/earth-'+n+'.js');
+const earthFiles=['registry','config','save','combat','rewards','sprite-manifest','art','scenery','renderer','transition','world-map'].map(n=>'js/earth-'+n+'.js');
 const managers=['save-manager','boss-manager','map-manager','skill-manager','weapon-manager','input-manager','progression-ui','story','tutorial'].map(name=>`js/${name}.js`);
 const files = ['index.html','style.css','js/typography.js','js/campaign.js','js/mobile.js','js/bosses.js','js/golem.js','js/wolves.js','js/kong.js','js/dragons.js','js/mythic.js','js/renderer.js','js/game.js','assets/favicon.svg','.nojekyll',...fonts.map(file => `assets/fonts/${file}`),...sprites.map(file=>`assets/sprites/${file}`)];
 files.push('manifest.webmanifest',...['apple-touch-icon','icon-192','icon-512'].map(name=>'assets/icons/'+name+'.png'));
@@ -27,6 +27,7 @@ files.push(...['easter-egg','ghost-bunny','patrick','leprechaun','drunken-wander
 files.push(...['quarry','dead-palms','bird-cliffs','mana-sanctuary','volcano'].map(name=>'assets/backgrounds/island/'+name+'.png'));
 const cosmicRegions=['mercury','venus','mars','jupiter','saturn','uranus','neptune','moon','sun','blackHole'];
 files.push(...fs.readdirSync(path.join(root,'assets/sprites/earth-v2')).filter(n=>n.endsWith('.webp')).map(n=>'assets/sprites/earth-v2/'+n));
+files.push(...fs.readdirSync(path.join(root,'assets/backgrounds/earth-v2')).filter(n=>n.endsWith('.webp')).map(n=>'assets/backgrounds/earth-v2/'+n));
 files.push('earth.css',...earthFiles,'assets/earth/world-boundaries.geo.json','assets/earth/flags/CHN.svg','assets/earth/flags/VNM.svg','assets/earth/SOURCES.md');
 files.push('cosmic.css',...['cosmic-config','cosmic-balance','cosmic-combat','cosmic-rewards','cosmic-scenery','cosmic-art','cosmic-essence-fx','cosmic-renderer','cosmic-planets','cosmic-ui','ufo-transition'].map(name=>'js/'+name+'.js'));
 files.push(...cosmicRegions.map(name=>'assets/backgrounds/cosmic/'+name+'.png'));
