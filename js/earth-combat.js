@@ -15,8 +15,8 @@
  function setup(g,e){
   if(!active(g)||!owns(e))return false;
   const d=design(e),flying=d.airborne===true||/bird|bat|eagle|firefly|wisp|spirit|crane|moth|kite|phoenix|dragonfly|cloud/i.test(d.shape||'');
-  Object.assign(e,{earthState:'walk',earthClock:0,earthCycle:0,earthNext:e.boss?2:balance().cooldown,earthVX:0,earthWard:0,earthContact:0,earthPhase:1,castProgress:0,strikeProgress:0,airborne:flying&&!e.boss});
-  e.baseFlightY=e.airborne?F-85:F;e.y=e.baseFlightY;
+  Object.assign(e,{earthState:'walk',earthClock:0,earthCycle:0,earthNext:e.boss?2:balance().cooldown,earthVX:0,earthWard:0,earthContact:0,earthPhase:1,castProgress:0,strikeProgress:0,airborne:flying&&(!e.boss||d.airborne===true)});
+  e.baseFlightY=e.airborne?(d.flightHeight??F-85):F;e.y=e.baseFlightY;
   if(e.boss)e.x=clamp(750,e.w/2+30,W-e.w/2-30);
   return true;
  }
@@ -57,7 +57,7 @@
   const d=design(e),x=e.targetX,damage=d.damage||1;
   switch(d.ability){
    case 'charge':startRush(e,'dash');return;
-   case 'leap':startRush(e,'leap',1);return;
+   case 'leap':startRush(e,e.airborne&&d.countryId==='JPN'?'swoop':'leap',1);return;
    case 'projectile':projectile(g,e,d.projectile||'shard',{damage});break;
    case 'burst':for(let i=-1;i<=1;i++)projectile(g,e,'burst',{damage,vy:i*75});break;
    case 'ambush':startRush(e,'ambush',.8);hazard(g,e,'ambush',x,F,90,65,{damage,warning:.8,life:.3});return;
@@ -75,6 +75,10 @@
  function bossCast(g,e){
   const skill=e.earthSkill,x=e.targetX,phase=e.earthPhase,damage=2;
   switch(skill){
+   case 'gale-swoop':startRush(e,'swoop',1.25);return;
+   case 'feather-volley':for(let i=-2;i<=2;i++){const q=projectile(g,e,'feather',{damage});if(q){const a=Math.atan2(q.vy,q.vx)+i*.14,sp=220+phase*20;q.vx=Math.cos(a)*sp;q.vy=Math.sin(a)*sp;}}break;
+   case 'mist-ward':e.earthWard=2.2;hazard(g,e,'mist',e.x,F,165,160,{damage:0,vision:2,warning:.6,life:2});break;
+   case 'white-tempest':{const safe=e.earthCycle%4;for(let i=0;i<4;i++)if(i!==safe)hazard(g,e,'wind',120+i*240,F,140,250,{damage:2,force:(i<2?1:-1)*170,warning:1.3+i*.1,life:1.2});break;}
    case 'jade-stomp':hazard(g,e,'jade-stomp',e.x,F,300,40,{damage,warning:.35,life:.5});g.shake=Math.max(g.shake||0,5);break;
    case 'bamboo-volley':for(let i=-1;i<=1;i++)projectile(g,e,'bamboo',{vx:e.dir*(230+phase*25),vy:i*62,damage});break;
    case 'jade-guard':case 'homeland-guard':e.earthWard=3;break;
@@ -97,13 +101,13 @@
    e.earthTimer-=dt;e.castProgress=1-clamp(e.earthTimer/e.earthDuration,0,1);e.vx=0;
    if(e.earthTimer<=EPS){e.castProgress=0;e.strikeProgress=1;e.earthState='rest';e.earthTimer=.7;e.boss?bossCast(g,e):ordinaryCast(g,e);e.earthCycle++;}return true;
   }
-  if(['dash','leap','ambush'].includes(e.earthState)){
+  if(['dash','leap','ambush','swoop'].includes(e.earthState)){
    e.earthTimer=Math.max(0,e.earthTimer-dt);const u=1-e.earthTimer/e.earthDuration,previous=e.x;
-   e.x=e.startX+(e.rushTarget-e.startX)*smooth(u);e.vx=(e.x-previous)/Math.max(dt,EPS);
-   e.y=e.earthState==='leap'?F-Math.sin(u*Math.PI)*(design(e).leapHeight||130):e.baseFlightY;
+   e.x=e.earthState==='swoop'?(u<=.5?e.startX+(e.rushTarget-e.startX)*smooth(u*2):e.rushTarget+(clamp(e.rushTarget+e.dir*90,e.w/2+16,W-e.w/2-16)-e.rushTarget)*smooth((u-.5)*2)):e.startX+(e.rushTarget-e.startX)*smooth(u);e.vx=(e.x-previous)/Math.max(dt,EPS);
+   e.y=e.earthState==='swoop'?e.startY+(F-e.startY)*Math.sin(u*Math.PI):e.earthState==='leap'?F-Math.sin(u*Math.PI)*(design(e).leapHeight||130):e.baseFlightY;
    if(e.earthState==='ambush')e.earthSubmerged=Math.sin(u*Math.PI);else e.earthSubmerged=0;
    const swept={x:(previous+e.x)/2,y:e.y,w:e.w+Math.abs(e.x-previous),h:e.h};
-   if(e.earthState!=='ambush'&&!e.rushHit&&touch(g.player,swept)){e.rushHit=true;apply(g,e,{damage:e.boss?4:design(e).damage||1,stun:e.boss ? .6 : 0});}
+   if(e.earthState!=='ambush'&&!e.rushHit&&touch(g.player,swept)){e.rushHit=true;apply(g,e,{damage:e.boss?(design(e).rushDamage??4):design(e).damage||1,stun:e.boss ? .6 : 0});}
    if(e.earthTimer<=EPS){e.y=e.baseFlightY;e.earthState='rest';e.earthTimer=.7;e.earthSubmerged=0;e.vx=0;}return true;
   }
   if(e.earthState==='rest'){e.earthTimer-=dt;e.vx=0;if(e.earthTimer<=EPS){e.earthState='walk';e.earthNext=(design(e).cooldown||balance().cooldown)*(e.boss?[1,.85,.7][e.earthPhase-1]:1);}return true;}

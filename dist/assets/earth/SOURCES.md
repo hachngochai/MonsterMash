@@ -32,3 +32,5 @@ References verify inspiration and classification. All game monsters, protective 
 - **Vietnam Government · National flag**: [VNM_FLAG_SPEC](https://vietnam.gov.vn/national-flag-emblem-anthem-declaration-of-independence-68960). 3:2 red rectangle with a centered five-pointed golden star.
 
 Panda guardian is not described as an officially designated national animal. Golden Buffalo is an agricultural fantasy guardian, not a claim of official national-animal status. Mulan and Thánh Gióng are explicitly legendary adaptations; costumes are not presented as precise historical reconstruction. No film designs are used.
+
+Japan playtest: flag geometry follows https://www.cao.go.jp/en/flag_anthem (3:2 field, centered deep-red disc, diameter3/5 of height). Crane morphology: https://www.japan.travel/en/spot/1868/. Mountain landscape: https://whc.unesco.org/en/list/1418/. Woodland and macaque reference: https://whc.unesco.org/en/list/663/. The Sword Warden and White Crane Wind Guardian are fictional. No real sacred monument or cultural community is an enemy.

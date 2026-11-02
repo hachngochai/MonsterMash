@@ -1,0 +1,273 @@
+{
+  "tool": "built-in image_gen",
+  "prompts": {
+    "jpn_s1_03": "Usecase stylized-concept. ONE isolated fullbody2D game creature sprite for Monster Mash Japan fantasy campaign. Subject: a tanuki-like raccoon-dog forest spirit, stocky short-legged canine body, rounded ears, dark facial mask and coarse gray-brown fur, bushy short tail, compact mossy basalt shoulder armor; no clothes or human props. References are ONLY for rich hand-painted faceted low-poly angular/cubic style, detailed materials, readable dark contour, credible anatomy and dimensional volume; never copy the supplied creatures. FacingRIGHT near-side three-quarter view, all wings/antlers/limbs/tail within frame,8% transparent margin. Warm upper-left key lighting and cool deep shaded faces. Not crude cuboid toy or Minecraft blocks. Strong distinct silhouette readable at game size. No text, labels, flags, HUD, scenery, floor, platform, cast-shadow ellipse, extra creatures or detached particles. Genuine transparent alpha background.",
+    "jpn_s1_04": "Usecase stylized-concept. ONE isolated fullbody2D game creature sprite for Monster Mash Japan fantasy campaign. Subject: a dark green bamboo armored beetle spirit, six articulated legs and thick overlapping shell plates, short curved mandibles, small golden eyes, pale bamboo ridges across shell. References are ONLY for rich hand-painted faceted low-poly angular/cubic style, detailed materials, readable dark contour, credible anatomy and dimensional volume; never copy the supplied creatures. FacingRIGHT near-side three-quarter view, all wings/antlers/limbs/tail within frame,8% transparent margin. Warm upper-left key lighting and cool deep shaded faces. Not crude cuboid toy or Minecraft blocks. Strong distinct silhouette readable at game size. No text, labels, flags, HUD, scenery, floor, platform, cast-shadow ellipse, extra creatures or detached particles. Genuine transparent alpha background.",
+    "jpn_s1_01": "Usecase stylized-concept. ONE isolated fullbody2D game creature sprite for Monster Mash Japan fantasy campaign. Subject: a small red-crowned white crane spirit, elegant long black neck and pointed beak, layered white wings with black flight feather tips, red crown spot, thin folded legs in a gliding pose. References are ONLY for rich hand-painted faceted low-poly angular/cubic style, detailed materials, readable dark contour, credible anatomy and dimensional volume; never copy the supplied creatures. FacingRIGHT near-side three-quarter view, all wings/antlers/limbs/tail within frame,8% transparent margin. Warm upper-left key lighting and cool deep shaded faces. Not crude cuboid toy or Minecraft blocks. Strong distinct silhouette readable at game size. No text, labels, flags, HUD, scenery, floor, platform, cast-shadow ellipse, extra creatures or detached particles. Genuine transparent alpha background.",
+    "jpn_s1_05": "Usecase stylized-concept. ONE isolated fullbody2D game creature sprite for Monster Mash Japan fantasy campaign. Subject: a little forest bud elemental with a layered gray stone seed body and young celadon leaf crest, expressive glowing eyes, stubby root feet and two small leaf arms. References are ONLY for rich hand-painted faceted low-poly angular/cubic style, detailed materials, readable dark contour, credible anatomy and dimensional volume; never copy the supplied creatures. FacingRIGHT near-side three-quarter view, all wings/antlers/limbs/tail within frame,8% transparent margin. Warm upper-left key lighting and cool deep shaded faces. Not crude cuboid toy or Minecraft blocks. Strong distinct silhouette readable at game size. No text, labels, flags, HUD, scenery, floor, platform, cast-shadow ellipse, extra creatures or detached particles. Genuine transparent alpha background.",
+    "jpn_s1_02": "Usecase stylized-concept. ONE isolated fullbody2D game creature sprite for Monster Mash Japan fantasy campaign. Subject: a woodland fox fantasy spirit, recognizable slender four-legged red fox anatomy, alert pointed ears, bushy russet tail with cream tip, cream throat, subtle gray stone shoulder plates. References are ONLY for rich hand-painted faceted low-poly angular/cubic style, detailed materials, readable dark contour, credible anatomy and dimensional volume; never copy the supplied creatures. FacingRIGHT near-side three-quarter view, all wings/antlers/limbs/tail within frame,8% transparent margin. Warm upper-left key lighting and cool deep shaded faces. Not crude cuboid toy or Minecraft blocks. Strong distinct silhouette readable at game size. No text, labels, flags, HUD, scenery, floor, platform, cast-shadow ellipse, extra creatures or detached particles. Genuine transparent alpha background.",
+    "jpn_s2_03": "Usecase stylized-concept. ONE isolated fullbody2D game creature sprite for Monster Mash Japan fantasy campaign. Subject: a slender mist serpent spirit, coherent curved coiling body, pearl-gray and muted blue-green scales, small angular jade neck frill and soft shaded pale vapor-shaped tail tips. References are ONLY for rich hand-painted faceted low-poly angular/cubic style, detailed materials, readable dark contour, credible anatomy and dimensional volume; never copy the supplied creatures. FacingRIGHT near-side three-quarter view, all wings/antlers/limbs/tail within frame,8% transparent margin. Warm upper-left key lighting and cool deep shaded faces. Not crude cuboid toy or Minecraft blocks. Strong distinct silhouette readable at game size. No text, labels, flags, HUD, scenery, floor, platform, cast-shadow ellipse, extra creatures or detached particles. Genuine transparent alpha background.",
+    "jpn_s1_06": "Usecase stylized-concept. ONE isolated fullbody2D game creature sprite for Monster Mash Japan fantasy campaign. Subject: a fantasy forest hornet, anatomically six legs, dark amber and black segmented chitin body, large clear faceted wings, angular mandibles and a tapered rounded abdomen, no detached particles. References are ONLY for rich hand-painted faceted low-poly angular/cubic style, detailed materials, readable dark contour, credible anatomy and dimensional volume; never copy the supplied creatures. FacingRIGHT near-side three-quarter view, all wings/antlers/limbs/tail within frame,8% transparent margin. Warm upper-left key lighting and cool deep shaded faces. Not crude cuboid toy or Minecraft blocks. Strong distinct silhouette readable at game size. No text, labels, flags, HUD, scenery, floor, platform, cast-shadow ellipse, extra creatures or detached particles. Genuine transparent alpha background.",
+    "jpn_s2_01": "Usecase stylized-concept. ONE isolated fullbody2D game creature sprite for Monster Mash Japan fantasy campaign. Subject: a woodland deer spirit with branching antlers shaped like living cedar twigs, slim four-legged cervid body, russet brown angular fur and cream throat, small moss tufts on shoulder plates. References are ONLY for rich hand-painted faceted low-poly angular/cubic style, detailed materials, readable dark contour, credible anatomy and dimensional volume; never copy the supplied creatures. FacingRIGHT near-side three-quarter view, all wings/antlers/limbs/tail within frame,8% transparent margin. Warm upper-left key lighting and cool deep shaded faces. Not crude cuboid toy or Minecraft blocks. Strong distinct silhouette readable at game size. No text, labels, flags, HUD, scenery, floor, platform, cast-shadow ellipse, extra creatures or detached particles. Genuine transparent alpha background.",
+    "jpn_s2_04": "Usecase stylized-concept. ONE isolated fullbody2D game creature sprite for Monster Mash Japan fantasy campaign. Subject: a cedar moth spirit with plush warm gray thorax and broad cream-brown angular patterned wings, feathery antennae, six delicate legs, distinct pale jade eye spots. References are ONLY for rich hand-painted faceted low-poly angular/cubic style, detailed materials, readable dark contour, credible anatomy and dimensional volume; never copy the supplied creatures. FacingRIGHT near-side three-quarter view, all wings/antlers/limbs/tail within frame,8% transparent margin. Warm upper-left key lighting and cool deep shaded faces. Not crude cuboid toy or Minecraft blocks. Strong distinct silhouette readable at game size. No text, labels, flags, HUD, scenery, floor, platform, cast-shadow ellipse, extra creatures or detached particles. Genuine transparent alpha background.",
+    "jpn_s2_02": "Usecase stylized-concept. ONE isolated fullbody2D game creature sprite for Monster Mash Japan fantasy campaign. Subject: a Japanese-macaque-inspired snow forest spirit, recognizably compact monkey anatomy, silver-gray thick fur, red-pink bare face, small rounded ears, short tail, sturdy hands and feet, small dark volcanic stone shoulder guard. References are ONLY for rich hand-painted faceted low-poly angular/cubic style, detailed materials, readable dark contour, credible anatomy and dimensional volume; never copy the supplied creatures. FacingRIGHT near-side three-quarter view, all wings/antlers/limbs/tail within frame,8% transparent margin. Warm upper-left key lighting and cool deep shaded faces. Not crude cuboid toy or Minecraft blocks. Strong distinct silhouette readable at game size. No text, labels, flags, HUD, scenery, floor, platform, cast-shadow ellipse, extra creatures or detached particles. Genuine transparent alpha background.",
+    "jpn_s3_02": "Usecase stylized-concept. ONE isolated fullbody2D game creature sprite for Monster Mash Japan fantasy campaign. Subject: a living forest paper lantern with rounded ivory paper panels supported by narrow dark wooden ribs, angular bronze roof rim, warm amber inner face, short hanging tassels and carved wooden handle, full dimensional paper texture, not a box. References are ONLY for rich hand-painted faceted low-poly angular/cubic style, detailed materials, readable dark contour, credible anatomy and dimensional volume; never copy the supplied creatures. FacingRIGHT near-side three-quarter view, all wings/antlers/limbs/tail within frame,8% transparent margin. Warm upper-left key lighting and cool deep shaded faces. Not crude cuboid toy or Minecraft blocks. Strong distinct silhouette readable at game size. No text, labels, flags, HUD, scenery, floor, platform, cast-shadow ellipse, extra creatures or detached particles. Genuine transparent alpha background.",
+    "jpn_s2_05": "Usecase stylized-concept. ONE isolated fullbody2D game creature sprite for Monster Mash Japan fantasy campaign. Subject: a tall old cedar treant, original humanoid guardian of reddish deeply grooved cedar wood, real articulated branch arms and root legs, a narrow stern carved face, layered conifer foliage and long wooden fingers. References are ONLY for rich hand-painted faceted low-poly angular/cubic style, detailed materials, readable dark contour, credible anatomy and dimensional volume; never copy the supplied creatures. FacingRIGHT near-side three-quarter view, all wings/antlers/limbs/tail within frame,8% transparent margin. Warm upper-left key lighting and cool deep shaded faces. Not crude cuboid toy or Minecraft blocks. Strong distinct silhouette readable at game size. No text, labels, flags, HUD, scenery, floor, platform, cast-shadow ellipse, extra creatures or detached particles. Genuine transparent alpha background.",
+    "jpn_s3_03": "Usecase stylized-concept. ONE isolated fullbody2D game creature sprite for Monster Mash Japan fantasy campaign. Subject: an original fantasy wooden garden puppet guardian, articulated carved cedar shoulders elbows hands hips knees feet, a simple expressive wooden face with jade eyes, layered leaf-shaped wooden breastplate, no reproduction of an actual religious doll. References are ONLY for rich hand-painted faceted low-poly angular/cubic style, detailed materials, readable dark contour, credible anatomy and dimensional volume; never copy the supplied creatures. FacingRIGHT near-side three-quarter view, all wings/antlers/limbs/tail within frame,8% transparent margin. Warm upper-left key lighting and cool deep shaded faces. Not crude cuboid toy or Minecraft blocks. Strong distinct silhouette readable at game size. No text, labels, flags, HUD, scenery, floor, platform, cast-shadow ellipse, extra creatures or detached particles. Genuine transparent alpha background.",
+    "jpn_s2_06": "Usecase stylized-concept. ONE isolated fullbody2D game creature sprite for Monster Mash Japan fantasy campaign. Subject: a forest leaf wisp, a coherent small flowing spirit with a slim glowing-eyed masklike face, curled celadon leaf ribbons forming head crest and arms, soft tapered mist lower body, no humanoid armor. References are ONLY for rich hand-painted faceted low-poly angular/cubic style, detailed materials, readable dark contour, credible anatomy and dimensional volume; never copy the supplied creatures. FacingRIGHT near-side three-quarter view, all wings/antlers/limbs/tail within frame,8% transparent margin. Warm upper-left key lighting and cool deep shaded faces. Not crude cuboid toy or Minecraft blocks. Strong distinct silhouette readable at game size. No text, labels, flags, HUD, scenery, floor, platform, cast-shadow ellipse, extra creatures or detached particles. Genuine transparent alpha background.",
+    "jpn_s3_04": "Usecase stylized-concept. ONE isolated fullbody2D game creature sprite for Monster Mash Japan fantasy campaign. Subject: a dark liquid-ink spirit, coherent flowing navy-black brushstroke-like body with a hoodlike head, pale violet eyes, two broad curling fluid arms and a coiling lower tail, angular reflective ink planes. References are ONLY for rich hand-painted faceted low-poly angular/cubic style, detailed materials, readable dark contour, credible anatomy and dimensional volume; never copy the supplied creatures. FacingRIGHT near-side three-quarter view, all wings/antlers/limbs/tail within frame,8% transparent margin. Warm upper-left key lighting and cool deep shaded faces. Not crude cuboid toy or Minecraft blocks. Strong distinct silhouette readable at game size. No text, labels, flags, HUD, scenery, floor, platform, cast-shadow ellipse, extra creatures or detached particles. Genuine transparent alpha background.",
+    "jpn_s3_06": "Usecase stylized-concept. ONE isolated fullbody2D game creature sprite for Monster Mash Japan fantasy campaign. Subject: a moonlit koi spirit, elegant recognizable carp with barbels and red-white-slate faceted scales, broad flowing ivory and deep blue fins, curved body and long split tail, pale blue luminous eyes. References are ONLY for rich hand-painted faceted low-poly angular/cubic style, detailed materials, readable dark contour, credible anatomy and dimensional volume; never copy the supplied creatures. FacingRIGHT near-side three-quarter view, all wings/antlers/limbs/tail within frame,8% transparent margin. Warm upper-left key lighting and cool deep shaded faces. Not crude cuboid toy or Minecraft blocks. Strong distinct silhouette readable at game size. No text, labels, flags, HUD, scenery, floor, platform, cast-shadow ellipse, extra creatures or detached particles. Genuine transparent alpha background.",
+    "jpn_s3_01": "Usecase stylized-concept. ONE isolated fullbody2D game creature sprite for Monster Mash Japan fantasy campaign. Subject: a living fantasy wind chime constructed from curved green ceramic and bronze, a rounded faceted bell cap with two expressive glowing eyes, a bronze clapper and long cream paper ribbon tail, small folded ribbon arms, no readable text or sacred symbols. References are ONLY for rich hand-painted faceted low-poly angular/cubic style, detailed materials, readable dark contour, credible anatomy and dimensional volume; never copy the supplied creatures. FacingRIGHT near-side three-quarter view, all wings/antlers/limbs/tail within frame,8% transparent margin. Warm upper-left key lighting and cool deep shaded faces. Not crude cuboid toy or Minecraft blocks. Strong distinct silhouette readable at game size. No text, labels, flags, HUD, scenery, floor, platform, cast-shadow ellipse, extra creatures or detached particles. Genuine transparent alpha background.",
+    "jpn_s3_05": "Usecase stylized-concept. ONE isolated fullbody2D game creature sprite for Monster Mash Japan fantasy campaign. Subject: an original fantasy garden mask guardian, broad fictional angular carved wooden face with jade eyes and no real ritual iconography, two articulated branch arms, layered cedar chest and squat stone feet, bronze leaf ornaments. References are ONLY for rich hand-painted faceted low-poly angular/cubic style, detailed materials, readable dark contour, credible anatomy and dimensional volume; never copy the supplied creatures. FacingRIGHT near-side three-quarter view, all wings/antlers/limbs/tail within frame,8% transparent margin. Warm upper-left key lighting and cool deep shaded faces. Not crude cuboid toy or Minecraft blocks. Strong distinct silhouette readable at game size. No text, labels, flags, HUD, scenery, floor, platform, cast-shadow ellipse, extra creatures or detached particles. Genuine transparent alpha background.",
+    "jpn_s4_03": "Usecase stylized-concept. ONE isolated fullbody2D game creature sprite for Monster Mash Japan fantasy campaign. Subject: a coastal gull spirit with broad silver-white wings and charcoal tips, sharp pale beak and amber eyes, subtle gray volcanic-stone feather plates at shoulders, soaring posture. References are ONLY for rich hand-painted faceted low-poly angular/cubic style, detailed materials, readable dark contour, credible anatomy and dimensional volume; never copy the supplied creatures. FacingRIGHT near-side three-quarter view, all wings/antlers/limbs/tail within frame,8% transparent margin. Warm upper-left key lighting and cool deep shaded faces. Not crude cuboid toy or Minecraft blocks. Strong distinct silhouette readable at game size. No text, labels, flags, HUD, scenery, floor, platform, cast-shadow ellipse, extra creatures or detached particles. Genuine transparent alpha background.",
+    "jpn_s4_01": "Usecase stylized-concept. ONE isolated fullbody2D game creature sprite for Monster Mash Japan fantasy campaign. Subject: a volcanic-coast crab spirit, broad dark basalt carapace, eight articulated legs, two heavy asymmetrical claws with red-brown mineral edges, amber eyes, rugged wet chitin texture. References are ONLY for rich hand-painted faceted low-poly angular/cubic style, detailed materials, readable dark contour, credible anatomy and dimensional volume; never copy the supplied creatures. FacingRIGHT near-side three-quarter view, all wings/antlers/limbs/tail within frame,8% transparent margin. Warm upper-left key lighting and cool deep shaded faces. Not crude cuboid toy or Minecraft blocks. Strong distinct silhouette readable at game size. No text, labels, flags, HUD, scenery, floor, platform, cast-shadow ellipse, extra creatures or detached particles. Genuine transparent alpha background.",
+    "jpn_s4_04": "Usecase stylized-concept. ONE isolated fullbody2D game creature sprite for Monster Mash Japan fantasy campaign. Subject: a volcanic crystal scarab spirit, low six-legged dark indigo mineral-chitin body, short jagged pale quartz clusters on wing cases, compact bronze horn and thick defensive forelegs. References are ONLY for rich hand-painted faceted low-poly angular/cubic style, detailed materials, readable dark contour, credible anatomy and dimensional volume; never copy the supplied creatures. FacingRIGHT near-side three-quarter view, all wings/antlers/limbs/tail within frame,8% transparent margin. Warm upper-left key lighting and cool deep shaded faces. Not crude cuboid toy or Minecraft blocks. Strong distinct silhouette readable at game size. No text, labels, flags, HUD, scenery, floor, platform, cast-shadow ellipse, extra creatures or detached particles. Genuine transparent alpha background.",
+    "jpn_s4_05": "Usecase stylized-concept. ONE isolated fullbody2D game creature sprite for Monster Mash Japan fantasy campaign. Subject: a driftwood golem spirit, broad low humanoid torso of twisted pale sea-worn wood, heavy rootlike limbs with jointed fingers, dark amber eyes in an angular wooden face, small smooth basalt inclusions, not a rectangle robot. References are ONLY for rich hand-painted faceted low-poly angular/cubic style, detailed materials, readable dark contour, credible anatomy and dimensional volume; never copy the supplied creatures. FacingRIGHT near-side three-quarter view, all wings/antlers/limbs/tail within frame,8% transparent margin. Warm upper-left key lighting and cool deep shaded faces. Not crude cuboid toy or Minecraft blocks. Strong distinct silhouette readable at game size. No text, labels, flags, HUD, scenery, floor, platform, cast-shadow ellipse, extra creatures or detached particles. Genuine transparent alpha background.",
+    "jpn_s4_08": "Usecase stylized-concept. ONE isolated fullbody2D game creature sprite for Monster Mash Japan fantasy campaign. Subject: a broad basalt stone guardian, bulky humanoid anatomical shoulders elbows knees and massive hands, natural interlocking columnar volcanic slabs form muscles, moss in cracks and pale jade eyes, rounded crag surfaces instead of stacked cuboids. References are ONLY for rich hand-painted faceted low-poly angular/cubic style, detailed materials, readable dark contour, credible anatomy and dimensional volume; never copy the supplied creatures. FacingRIGHT near-side three-quarter view, all wings/antlers/limbs/tail within frame,8% transparent margin. Warm upper-left key lighting and cool deep shaded faces. Not crude cuboid toy or Minecraft blocks. Strong distinct silhouette readable at game size. No text, labels, flags, HUD, scenery, floor, platform, cast-shadow ellipse, extra creatures or detached particles. Genuine transparent alpha background.",
+    "jpn_s4_02": "Usecase stylized-concept. ONE isolated fullbody2D game creature sprite for Monster Mash Japan fantasy campaign. Subject: a defensive lava-stone turtle spirit, four thick scaled legs and a domed shell of overlapping dark basalt scutes with faint cooled ember seams, low broad head and short tail, no external flames. References are ONLY for rich hand-painted faceted low-poly angular/cubic style, detailed materials, readable dark contour, credible anatomy and dimensional volume; never copy the supplied creatures. FacingRIGHT near-side three-quarter view, all wings/antlers/limbs/tail within frame,8% transparent margin. Warm upper-left key lighting and cool deep shaded faces. Not crude cuboid toy or Minecraft blocks. Strong distinct silhouette readable at game size. No text, labels, flags, HUD, scenery, floor, platform, cast-shadow ellipse, extra creatures or detached particles. Genuine transparent alpha background.",
+    "jpn_s4_06": "Usecase stylized-concept. ONE isolated fullbody2D game creature sprite for Monster Mash Japan fantasy campaign. Subject: a coastal wave elemental, a coherent compact turquoise body sculpted from clear water, a sharp expressive crest and face, two broad wave arms and a continuous curling foam tail, faceted fluid volume. References are ONLY for rich hand-painted faceted low-poly angular/cubic style, detailed materials, readable dark contour, credible anatomy and dimensional volume; never copy the supplied creatures. FacingRIGHT near-side three-quarter view, all wings/antlers/limbs/tail within frame,8% transparent margin. Warm upper-left key lighting and cool deep shaded faces. Not crude cuboid toy or Minecraft blocks. Strong distinct silhouette readable at game size. No text, labels, flags, HUD, scenery, floor, platform, cast-shadow ellipse, extra creatures or detached particles. Genuine transparent alpha background.",
+    "jpn_s5_01": "Usecase stylized-concept. ONE isolated fullbody2D game creature sprite for Monster Mash Japan fantasy campaign. Subject: a storm crane spirit, elegant white and slate blue crane anatomy with long neck and beak, sweeping pale jade feather crest, broad wind-swept layered wings and long split silver tail feathers, red crown spot. References are ONLY for rich hand-painted faceted low-poly angular/cubic style, detailed materials, readable dark contour, credible anatomy and dimensional volume; never copy the supplied creatures. FacingRIGHT near-side three-quarter view, all wings/antlers/limbs/tail within frame,8% transparent margin. Warm upper-left key lighting and cool deep shaded faces. Not crude cuboid toy or Minecraft blocks. Strong distinct silhouette readable at game size. No text, labels, flags, HUD, scenery, floor, platform, cast-shadow ellipse, extra creatures or detached particles. Genuine transparent alpha background.",
+    "jpn_s5_03": "Usecase stylized-concept. ONE isolated fullbody2D game creature sprite for Monster Mash Japan fantasy campaign. Subject: a fantasy wind-armored humanoid guardian with ivory-gray stone armor and cedar-bronze joints, an original angular masked face, layered feather-shaped shoulder guards and slim articulated limbs, jade glowing eyes, no real national insignia. References are ONLY for rich hand-painted faceted low-poly angular/cubic style, detailed materials, readable dark contour, credible anatomy and dimensional volume; never copy the supplied creatures. FacingRIGHT near-side three-quarter view, all wings/antlers/limbs/tail within frame,8% transparent margin. Warm upper-left key lighting and cool deep shaded faces. Not crude cuboid toy or Minecraft blocks. Strong distinct silhouette readable at game size. No text, labels, flags, HUD, scenery, floor, platform, cast-shadow ellipse, extra creatures or detached particles. Genuine transparent alpha background.",
+    "jpn_s5_02": "Usecase stylized-concept. ONE isolated fullbody2D game creature sprite for Monster Mash Japan fantasy campaign. Subject: a moon fox spirit, slender four-legged fox with silver-gray and ivory angular fur, one long crescent-curled bushy tail, small celadon stone shoulder plates, luminous blue eyes, no extra tails. References are ONLY for rich hand-painted faceted low-poly angular/cubic style, detailed materials, readable dark contour, credible anatomy and dimensional volume; never copy the supplied creatures. FacingRIGHT near-side three-quarter view, all wings/antlers/limbs/tail within frame,8% transparent margin. Warm upper-left key lighting and cool deep shaded faces. Not crude cuboid toy or Minecraft blocks. Strong distinct silhouette readable at game size. No text, labels, flags, HUD, scenery, floor, platform, cast-shadow ellipse, extra creatures or detached particles. Genuine transparent alpha background.",
+    "jpn_s4_07": "Usecase stylized-concept. ONE isolated fullbody2D game creature sprite for Monster Mash Japan fantasy campaign. Subject: an ash-wind elemental, a continuous spiraling pale charcoal and pearl-gray storm body, narrow masklike face with cool blue eyes, two gust-shaped arms and curled tail, small embedded basalt flecks but no detached cloud. References are ONLY for rich hand-painted faceted low-poly angular/cubic style, detailed materials, readable dark contour, credible anatomy and dimensional volume; never copy the supplied creatures. FacingRIGHT near-side three-quarter view, all wings/antlers/limbs/tail within frame,8% transparent margin. Warm upper-left key lighting and cool deep shaded faces. Not crude cuboid toy or Minecraft blocks. Strong distinct silhouette readable at game size. No text, labels, flags, HUD, scenery, floor, platform, cast-shadow ellipse, extra creatures or detached particles. Genuine transparent alpha background.",
+    "jpn_s5_04": "Usecase stylized-concept. ONE isolated fullbody2D game creature sprite for Monster Mash Japan fantasy campaign. Subject: a living snow quartz crystal spirit, coherent cluster of intergrown white and pale blue crystal facets, small dark-blue eyes in the central core, two short rocky arms and sturdy feet, bright crisp refraction. References are ONLY for rich hand-painted faceted low-poly angular/cubic style, detailed materials, readable dark contour, credible anatomy and dimensional volume; never copy the supplied creatures. FacingRIGHT near-side three-quarter view, all wings/antlers/limbs/tail within frame,8% transparent margin. Warm upper-left key lighting and cool deep shaded faces. Not crude cuboid toy or Minecraft blocks. Strong distinct silhouette readable at game size. No text, labels, flags, HUD, scenery, floor, platform, cast-shadow ellipse, extra creatures or detached particles. Genuine transparent alpha background.",
+    "jpn_s5_05": "Usecase stylized-concept. ONE isolated fullbody2D game creature sprite for Monster Mash Japan fantasy campaign. Subject: a feather cyclone spirit, a coherent small spiraling wind body formed from connected ivory feather-like ribbons, expressive glowing blue eyes, two sweeping feather arms and a curled narrow tail, no detached floating particle cloud. References are ONLY for rich hand-painted faceted low-poly angular/cubic style, detailed materials, readable dark contour, credible anatomy and dimensional volume; never copy the supplied creatures. FacingRIGHT near-side three-quarter view, all wings/antlers/limbs/tail within frame,8% transparent margin. Warm upper-left key lighting and cool deep shaded faces. Not crude cuboid toy or Minecraft blocks. Strong distinct silhouette readable at game size. No text, labels, flags, HUD, scenery, floor, platform, cast-shadow ellipse, extra creatures or detached particles. Genuine transparent alpha background.",
+    "boss-crane": "Usecase stylized-concept. ONE isolated fullbody2D game creature sprite for Monster Mash Japan fantasy campaign. Subject: a gigantic WHITE CRANE WIND GUARDIAN boss, full natural crane anatomy with elegant elongated black neck and long strong pointed beak, red crown spot, imposing broad white layered feather wings with black tips held partly spread, intricate cedar-bronze and jade armor fitted across shoulders and breast, dark slim legs and clear talons, a long sweeping silver tail plume and subtle purple void seams inside armor; powerful majestic creature, no crown or flags. References are ONLY for rich hand-painted faceted low-poly angular/cubic style, detailed materials, readable dark contour, credible anatomy and dimensional volume; never copy the supplied creatures. FacingRIGHT near-side three-quarter view, all wings/antlers/limbs/tail within frame,8% transparent margin. Warm upper-left key lighting and cool deep shaded faces. Not crude cuboid toy or Minecraft blocks. Strong distinct silhouette readable at game size. No text, labels, flags, HUD, scenery, floor, platform, cast-shadow ellipse, extra creatures or detached particles. Genuine transparent alpha background.",
+    "jpn-356": "Usecase stylized-concept. Wide horizontal16:9 side-scrolling game BACKGROUND PLATE, ideally1536x864. Scene: A broad lake-and-forest foothill landscape inspired by the natural setting around Mount Fuji: a distant snow-capped conical volcano behind smaller pine-clad ridges, clear reflective water, reeds and angular basalt stones, pale golden morning mist. No village or religious architecture. Front platform is mossy volcanic stone and dark-soil cutaway. Match rich faceted hand-painted low-poly angular/blocklike cartoon style of references; convincing material detail, layered deep environment, near dark details and paler distant atmosphere. The references are creature material/style guidance only; include NO creatures. Fixed frontal side-scrolling camera, not isometric/top-down. Straight level walk surface across entire width near75% image height, rest below is solid textured vertical platform/soil/rock cutaway. No stairs, pits, tree trunks or obstacles on that walk line. Background landmarks stay behind playable lane. Warm upper-left main light. No people, animals, characters, flags, HUD, text, writing, logos or border. Opaque complete environment, not transparent. Avoid crude rectangular-box scenery or Minecraft voxel blocks.",
+    "jpn-357": "Usecase stylized-concept. Wide horizontal16:9 side-scrolling game BACKGROUND PLATE, ideally1536x864. Scene: A deep Japanese-inspired cool-temperate woodland clearing with giant old cedar and beech trunks, intricately faceted reddish bark, mossy roots, ferns and layered pale blue-green mist, warm diagonal light through a dense leaf canopy, a quiet narrow stream behind the arena. Front platform is level compacted forest earth with roots and stratified stone in the cutaway. Match rich faceted hand-painted low-poly angular/blocklike cartoon style of references; convincing material detail, layered deep environment, near dark details and paler distant atmosphere. The references are creature material/style guidance only; include NO creatures. Fixed frontal side-scrolling camera, not isometric/top-down. Straight level walk surface across entire width near75% image height, rest below is solid textured vertical platform/soil/rock cutaway. No stairs, pits, tree trunks or obstacles on that walk line. Background landmarks stay behind playable lane. Warm upper-left main light. No people, animals, characters, flags, HUD, text, writing, logos or border. Opaque complete environment, not transparent. Avoid crude rectangular-box scenery or Minecraft voxel blocks.",
+    "jpn-358": "Usecase stylized-concept. Wide horizontal16:9 side-scrolling game BACKGROUND PLATE, ideally1536x864. Scene: An ORIGINAL FICTIONAL moonlit forest garden, not a real shrine or temple: richly sculpted weathered gray stone lantern-like garden objects without writing, low natural wood lattice eaves behind the arena, a still pond and small distant arched garden bridge, pine and maple canopies, moonlike pale jade circular stone relic as a fictional landscape ornament. Twilight blue and warm amber highlights, detailed stone joints. Front platform is a flat stone-paved terrace with moss and beveled stone cutaway. Match rich faceted hand-painted low-poly angular/blocklike cartoon style of references; convincing material detail, layered deep environment, near dark details and paler distant atmosphere. The references are creature material/style guidance only; include NO creatures. Fixed frontal side-scrolling camera, not isometric/top-down. Straight level walk surface across entire width near75% image height, rest below is solid textured vertical platform/soil/rock cutaway. No stairs, pits, tree trunks or obstacles on that walk line. Background landmarks stay behind playable lane. Warm upper-left main light. No people, animals, characters, flags, HUD, text, writing, logos or border. Opaque complete environment, not transparent. Avoid crude rectangular-box scenery or Minecraft voxel blocks.",
+    "jpn-359": "Usecase stylized-concept. Wide horizontal16:9 side-scrolling game BACKGROUND PLATE, ideally1536x864. Scene: A rugged volcanic coastline with intricate dark basalt rock faces, cool blue ocean swells and white foam behind the arena, wind-shaped pine trees and coastal grasses, distant muted volcano ridges under a warm pale sky, a few dark crystalline mineral seams in rock. No active lava river in the walk lane. Front platform is a perfectly flat broad basalt rock shelf with detailed layered cliff cutaway. Match rich faceted hand-painted low-poly angular/blocklike cartoon style of references; convincing material detail, layered deep environment, near dark details and paler distant atmosphere. The references are creature material/style guidance only; include NO creatures. Fixed frontal side-scrolling camera, not isometric/top-down. Straight level walk surface across entire width near75% image height, rest below is solid textured vertical platform/soil/rock cutaway. No stairs, pits, tree trunks or obstacles on that walk line. Background landmarks stay behind playable lane. Warm upper-left main light. No people, animals, characters, flags, HUD, text, writing, logos or border. Opaque complete environment, not transparent. Avoid crude rectangular-box scenery or Minecraft voxel blocks.",
+    "jpn-360": "Usecase stylized-concept. Wide horizontal16:9 side-scrolling game BACKGROUND PLATE, ideally1536x864. Scene: A majestic ORIGINAL FICTIONAL White Crane Wind Guardian sanctuary on a high wooded lake plateau: a huge broken weathered stone arch with layered ivory-jade stone plates and cedar-bronze structural joints, sweeping winglike carved abstract patterns, distant misty volcano silhouette, dark pine forest and soft blue-jade sky. Not a real religious monument; no sacred symbols. Cool deep scenery supports a bright white crane boss. Front platform is a clear level carved stone court with featherlike abstract inlays and rough rock cutaway. Match rich faceted hand-painted low-poly angular/blocklike cartoon style of references; convincing material detail, layered deep environment, near dark details and paler distant atmosphere. The references are creature material/style guidance only; include NO creatures. Fixed frontal side-scrolling camera, not isometric/top-down. Straight level walk surface across entire width near75% image height, rest below is solid textured vertical platform/soil/rock cutaway. No stairs, pits, tree trunks or obstacles on that walk line. Background landmarks stay behind playable lane. Warm upper-left main light. No people, animals, characters, flags, HUD, text, writing, logos or border. Opaque complete environment, not transparent. Avoid crude rectangular-box scenery or Minecraft voxel blocks.",
+    "hero-jpn": "Usecase stylized-concept. ONE isolated full-body2D fantasy hero sprite: original FICTIONAL Sword Warden for Monster Mash Japan campaign. Compact chibi proportions matching a side-scrolling block cartoon hunter: large angular square head with simple clear friendly eyes, short sturdy torso and visible articulated legs. Detailed bevelled ivory/white and deep navy segmented armor with bronze lacing and subtle jade shoulder feather motifs, a short navy cloth mantle, one readable slender curved sword held ready forward. This is original fantasy armor, NOT an authentic historical reconstruction or any existing franchise character. FacingRIGHT near-side three-quarter view, entire body and sword inside8% empty transparent margin, no national flags/emblems/text. Follow references ONLY for rich hand-painted faceted angular low-poly surfaces and dark clean contours, not anatomy or creature shapes. Warm upper-left light, cool shadow, realistic material volume within cubic cartoon identity, not simple stacked box toy. No floor, scenery, platform, cast shadow ellipse, extra figures or external particles. Genuine transparent alpha."
+  },
+  "assets": {
+    "jpn_s1_03": {
+      "path": "assets/sprites/earth-v2/jpn_s1_03.webp",
+      "width": 528,
+      "height": 334,
+      "bytes": 62240
+    },
+    "jpn_s1_04": {
+      "path": "assets/sprites/earth-v2/jpn_s1_04.webp",
+      "width": 528,
+      "height": 361,
+      "bytes": 62072
+    },
+    "jpn_s1_01": {
+      "path": "assets/sprites/earth-v2/jpn_s1_01.webp",
+      "width": 528,
+      "height": 362,
+      "bytes": 57004
+    },
+    "jpn_s1_05": {
+      "path": "assets/sprites/earth-v2/jpn_s1_05.webp",
+      "width": 528,
+      "height": 480,
+      "bytes": 87312
+    },
+    "jpn_s1_02": {
+      "path": "assets/sprites/earth-v2/jpn_s1_02.webp",
+      "width": 528,
+      "height": 361,
+      "bytes": 54968
+    },
+    "jpn_s2_03": {
+      "path": "assets/sprites/earth-v2/jpn_s2_03.webp",
+      "width": 528,
+      "height": 356,
+      "bytes": 69992
+    },
+    "jpn_s1_06": {
+      "path": "assets/sprites/earth-v2/jpn_s1_06.webp",
+      "width": 528,
+      "height": 365,
+      "bytes": 69668
+    },
+    "jpn_s2_01": {
+      "path": "assets/sprites/earth-v2/jpn_s2_01.webp",
+      "width": 528,
+      "height": 428,
+      "bytes": 85392
+    },
+    "jpn_s2_04": {
+      "path": "assets/sprites/earth-v2/jpn_s2_04.webp",
+      "width": 528,
+      "height": 357,
+      "bytes": 68258
+    },
+    "jpn_s2_02": {
+      "path": "assets/sprites/earth-v2/jpn_s2_02.webp",
+      "width": 528,
+      "height": 374,
+      "bytes": 63576
+    },
+    "jpn_s3_02": {
+      "path": "assets/sprites/earth-v2/jpn_s3_02.webp",
+      "width": 528,
+      "height": 469,
+      "bytes": 74918
+    },
+    "jpn_s2_05": {
+      "path": "assets/sprites/earth-v2/jpn_s2_05.webp",
+      "width": 528,
+      "height": 465,
+      "bytes": 119558
+    },
+    "jpn_s3_03": {
+      "path": "assets/sprites/earth-v2/jpn_s3_03.webp",
+      "width": 528,
+      "height": 389,
+      "bytes": 77028
+    },
+    "jpn_s2_06": {
+      "path": "assets/sprites/earth-v2/jpn_s2_06.webp",
+      "width": 528,
+      "height": 472,
+      "bytes": 81586
+    },
+    "jpn_s3_04": {
+      "path": "assets/sprites/earth-v2/jpn_s3_04.webp",
+      "width": 528,
+      "height": 434,
+      "bytes": 75148
+    },
+    "jpn_s3_06": {
+      "path": "assets/sprites/earth-v2/jpn_s3_06.webp",
+      "width": 528,
+      "height": 352,
+      "bytes": 73612
+    },
+    "jpn_s3_01": {
+      "path": "assets/sprites/earth-v2/jpn_s3_01.webp",
+      "width": 528,
+      "height": 461,
+      "bytes": 59906
+    },
+    "jpn_s3_05": {
+      "path": "assets/sprites/earth-v2/jpn_s3_05.webp",
+      "width": 528,
+      "height": 405,
+      "bytes": 89078
+    },
+    "jpn_s4_03": {
+      "path": "assets/sprites/earth-v2/jpn_s4_03.webp",
+      "width": 528,
+      "height": 352,
+      "bytes": 47458
+    },
+    "jpn_s4_01": {
+      "path": "assets/sprites/earth-v2/jpn_s4_01.webp",
+      "width": 528,
+      "height": 346,
+      "bytes": 65426
+    },
+    "jpn_s4_04": {
+      "path": "assets/sprites/earth-v2/jpn_s4_04.webp",
+      "width": 528,
+      "height": 363,
+      "bytes": 67364
+    },
+    "jpn_s4_05": {
+      "path": "assets/sprites/earth-v2/jpn_s4_05.webp",
+      "width": 528,
+      "height": 369,
+      "bytes": 79850
+    },
+    "jpn_s4_08": {
+      "path": "assets/sprites/earth-v2/jpn_s4_08.webp",
+      "width": 528,
+      "height": 485,
+      "bytes": 99284
+    },
+    "jpn_s4_02": {
+      "path": "assets/sprites/earth-v2/jpn_s4_02.webp",
+      "width": 528,
+      "height": 348,
+      "bytes": 64542
+    },
+    "jpn_s4_06": {
+      "path": "assets/sprites/earth-v2/jpn_s4_06.webp",
+      "width": 528,
+      "height": 411,
+      "bytes": 96228
+    },
+    "jpn_s5_01": {
+      "path": "assets/sprites/earth-v2/jpn_s5_01.webp",
+      "width": 528,
+      "height": 383,
+      "bytes": 74724
+    },
+    "jpn_s5_03": {
+      "path": "assets/sprites/earth-v2/jpn_s5_03.webp",
+      "width": 528,
+      "height": 457,
+      "bytes": 80506
+    },
+    "jpn_s5_02": {
+      "path": "assets/sprites/earth-v2/jpn_s5_02.webp",
+      "width": 528,
+      "height": 362,
+      "bytes": 62232
+    },
+    "jpn_s4_07": {
+      "path": "assets/sprites/earth-v2/jpn_s4_07.webp",
+      "width": 528,
+      "height": 452,
+      "bytes": 80194
+    },
+    "jpn_s5_04": {
+      "path": "assets/sprites/earth-v2/jpn_s5_04.webp",
+      "width": 528,
+      "height": 459,
+      "bytes": 88328
+    },
+    "jpn_s5_05": {
+      "path": "assets/sprites/earth-v2/jpn_s5_05.webp",
+      "width": 528,
+      "height": 456,
+      "bytes": 80352
+    },
+    "boss-crane": {
+      "path": "assets/sprites/earth-v2/boss-crane.webp",
+      "width": 912,
+      "height": 609,
+      "bytes": 177126
+    },
+    "hero-jpn": {
+      "path": "assets/sprites/earth-v2/hero-jpn.webp",
+      "width": 528,
+      "height": 393,
+      "bytes": 59602
+    },
+    "jpn-356": {
+      "path": "assets/backgrounds/earth-v2/jpn-356.webp",
+      "width": 1600,
+      "height": 900,
+      "bytes": 303356
+    },
+    "jpn-357": {
+      "path": "assets/backgrounds/earth-v2/jpn-357.webp",
+      "width": 1600,
+      "height": 900,
+      "bytes": 390136
+    },
+    "jpn-358": {
+      "path": "assets/backgrounds/earth-v2/jpn-358.webp",
+      "width": 1600,
+      "height": 900,
+      "bytes": 370590
+    },
+    "jpn-359": {
+      "path": "assets/backgrounds/earth-v2/jpn-359.webp",
+      "width": 1600,
+      "height": 900,
+      "bytes": 334848
+    },
+    "jpn-360": {
+      "path": "assets/backgrounds/earth-v2/jpn-360.webp",
+      "width": 1600,
+      "height": 900,
+      "bytes": 361526
+    }
+  }
+}

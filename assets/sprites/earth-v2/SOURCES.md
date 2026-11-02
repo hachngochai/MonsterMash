@@ -5,3 +5,5 @@
 Technical processing only: transparent edge trimming, resize and WebP encoding. No painted background, sheet-cell slicing, opaque card or external CDN.
 
 A family asset serves its first authored actor; later regional variants use their own lowercase actor-ID asset. Boss assets have dedicated boss- keys. Gameplay dimensions, damage and collision are never inferred from the images.
+
+Japan adds32 creature sprites and one fictional hero. Together the three countries have94 actor sprites and one hero sprite. Japan prompt set and asset dimensions: docs/japan-art-prompts.json.

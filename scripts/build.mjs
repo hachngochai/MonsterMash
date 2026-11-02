@@ -28,7 +28,8 @@ files.push(...['quarry','dead-palms','bird-cliffs','mana-sanctuary','volcano'].m
 const cosmicRegions=['mercury','venus','mars','jupiter','saturn','uranus','neptune','moon','sun','blackHole'];
 files.push(...fs.readdirSync(path.join(root,'assets/sprites/earth-v2')).filter(n=>n.endsWith('.webp')).map(n=>'assets/sprites/earth-v2/'+n));
 files.push(...fs.readdirSync(path.join(root,'assets/backgrounds/earth-v2')).filter(n=>n.endsWith('.webp')).map(n=>'assets/backgrounds/earth-v2/'+n));
-files.push('earth.css',...earthFiles,'assets/earth/world-boundaries.geo.json','assets/earth/flags/CHN.svg','assets/earth/flags/VNM.svg','assets/earth/SOURCES.md');
+files.push('data/earth/country-designs.json');
+files.push('earth.css',...earthFiles,'assets/earth/world-boundaries.geo.json','assets/earth/flags/CHN.svg','assets/earth/flags/JPN.svg','assets/earth/flags/VNM.svg','assets/earth/SOURCES.md');
 files.push('cosmic.css',...['cosmic-config','cosmic-balance','cosmic-combat','cosmic-rewards','cosmic-scenery','cosmic-art','cosmic-essence-fx','cosmic-renderer','cosmic-planets','cosmic-ui','ufo-transition'].map(name=>'js/'+name+'.js'));
 files.push(...cosmicRegions.map(name=>'assets/backgrounds/cosmic/'+name+'.png'));
 files.push(...cosmicRegions.map(name=>'assets/sprites/cosmic/'+name+'-enemies.png'));

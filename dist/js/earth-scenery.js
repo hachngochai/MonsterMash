@@ -3,9 +3,10 @@
 (function(root){'use strict';const MM=root.MM=root.MM||{},W=960,H=540,F=438,TAU=Math.PI*2;
  const scenes=Object.freeze({
   351:{key:'chn-351',floor:.75,canopy:'chn-canopy',air:'mist',glow:'#d5e6ca'},352:{key:'chn-352',floor:.745,canopy:'chn-canopy',air:'river',glow:'#d9f0da'},353:{key:'chn-353',floor:.675,canopy:'chn-canopy',air:'dust',glow:'#ead197'},354:{key:'chn-354',floor:.75,canopy:'chn-canopy',air:'mist',glow:'#e6e8cc'},355:{key:'chn-355',floor:.71,canopy:'chn-canopy',air:'jade',glow:'#9ae3c4'},
+  356:{key:'jpn-356',floor:.667,canopy:'chn-canopy',air:'mist',glow:'#e8d8ad'},357:{key:'jpn-357',floor:.665,canopy:'chn-canopy',air:'pollen',glow:'#e8d6ac'},358:{key:'jpn-358',floor:.625,canopy:null,air:'moon',glow:'#bfd7ef'},359:{key:'jpn-359',floor:.60,canopy:'chn-canopy',air:'river',glow:'#e7d8c0'},360:{key:'jpn-360',floor:.665,canopy:'chn-canopy',air:'jade',glow:'#c2e2e0'},
   376:{key:'vnm-376',floor:.72,canopy:'vnm-canopy',air:'river',glow:'#f4d893'},377:{key:'vnm-377',floor:.76,canopy:'vnm-canopy',air:'pollen',glow:'#ecd794'},378:{key:'vnm-378',floor:.72,canopy:'vnm-canopy',air:'mist',glow:'#d5e6e8'},379:{key:'vnm-379',floor:.67,canopy:'vnm-canopy',air:'dust',glow:'#e8ca88'},380:{key:'vnm-380',floor:.72,canopy:'vnm-canopy',air:'jade',glow:'#e8c98a'}
  });
- const keys=[...new Set(Object.values(scenes).flatMap(s=>[s.key,s.canopy]))],images=new Map(),loads=new Map(),poses=new WeakMap();
+ const keys=[...new Set(Object.values(scenes).flatMap(s=>[s.key,s.canopy].filter(Boolean)))],images=new Map(),loads=new Map(),poses=new WeakMap();
  const src=root.document?.currentScript?.src,base=src&&typeof URL==='function'?new URL('../',src).href:'',version=src&&typeof URL==='function'?new URL(src).search:'';
  const finite=(n,f=0)=>Number.isFinite(n)?n:f,clamp=(n,a=0,b=1)=>Math.max(a,Math.min(b,n));
  const path=key=>'assets/backgrounds/earth-v2/'+key+'.webp';

@@ -46,7 +46,7 @@
   if(!s.completedAt)s.completedAt={};s.completedAt[c.countryId]=new Date().toISOString();
   g.toast?.('ĐÃ GIẢI PHÓNG LINH THÚ · QUỐC KỲ '+c.displayName.toLocaleUpperCase('vi'));return true;
  }
- function profile(g){const c=activeHero(g);if(!c)return null;return {kind:'earthHero',equipped:g.progression?.equipped||'gun',name:c.name,cost:0,damage:g.earthHero.countryId==='VNM'?(config().heroMountedDamage??40):(config().heroRangedDamage??20),cooldown:g.earthHero.countryId==='VNM'?(config().heroMountedCooldown??.8):(config().heroRangedCooldown??.6),speed:540};}
+ function profile(g){const c=activeHero(g);if(!c)return null;return {kind:'earthHero',equipped:g.progression?.equipped||'gun',name:c.name,cost:0,damage:g.earthHero.countryId==='JPN'?(config().heroBladeDamage??40):g.earthHero.countryId==='VNM'?(config().heroMountedDamage??40):(config().heroRangedDamage??20),cooldown:g.earthHero.countryId==='JPN'?(config().heroBladeCooldown??.6):g.earthHero.countryId==='VNM'?(config().heroMountedCooldown??.8):(config().heroRangedCooldown??.6),speed:540};}
  function fire(g,dir){
   const hero=activeHero(g);if(!hero)return null;
   if(!ready(g)||g.player.shotTimer>EPS)return false;const p=g.player,s=state(g),profileNow=profile(g);if(s.dash)return false;
@@ -56,7 +56,7 @@
   const target=(g.enemies||[]).filter(e=>!e.dead&&e.health>0&&e.phase==='active'&&!e.intangible&&!e.bulletUntargetable&&(e.x-p.x)*dir>=0).sort((a,b)=>Math.abs(a.x-p.x)-Math.abs(b.x-p.x))[0];
   const y=p.y-p.h*.6,angle=target&&g.aimMode==='high'?Math.atan2(target.y-target.h*.5-y,target.x-p.x):dir<0?Math.PI:0;
   const damage=MM.SkillManager?.consumeDamage?.(g,profileNow.damage)??profileNow.damage;
-  s.projectiles.push({type:s.countryId==='VNM'?'bamboo-lance':'jade-arrow',x:p.x+dir*25,y,w:s.countryId==='VNM'?54:22,h:16,vx:Math.cos(angle)*540,vy:Math.sin(angle)*540,damage,life:1.8,hit:new Set(),dir});
+  s.projectiles.push({type:s.countryId==='JPN'?'wind-blade':s.countryId==='VNM'?'bamboo-lance':'jade-arrow',x:p.x+dir*25,y,w:s.countryId==='VNM'?54:22,h:16,vx:Math.cos(angle)*540,vy:Math.sin(angle)*540,damage,life:1.8,hit:new Set(),dir});
   s.flashes.push({type:'strike',x:p.x+dir*28,y,remaining:.35});g.updateAmmoUI?.();return true;
  }
  function update(g,dt){

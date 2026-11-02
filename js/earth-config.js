@@ -3,9 +3,10 @@
 (function(root){'use strict';
  const MM=root.MM=root.MM||{},countries=()=>MM.CountryRegistry.countries;
  const balance=Object.freeze({weaponDamageBonus:100,warning:1,cooldown:4,projectileSpeed:230,limits:{hazards:24,projectiles:40},heroDuration:12,heroCooldown:45,
-  heroRangedDamage:20,heroRangedCooldown:.6,heroMountedDamage:40,heroMountedCooldown:.8,heroGuardDuration:2,heroDashRange:220,heroDashDuration:.35,heroProjectileSpeed:540,normalDamage:2,heavyDamage:3,bossDamage:2,
+  heroBladeDamage:40,heroBladeCooldown:.6,heroRangedDamage:20,heroRangedCooldown:.6,heroMountedDamage:40,heroMountedCooldown:.8,heroGuardDuration:2,heroDashRange:220,heroDashDuration:.35,heroProjectileSpeed:540,normalDamage:2,heavyDamage:3,bossDamage:2,
   quota:[12,15,18,20,15],maxAlive:[4,4,5,5,4],spawnInterval:[2.1,2,1.9,1.8,2],ammoCapacity:160,initialAmmo:100,ammoPerCrate:40,ammoInterval:4.5});
  const authored={
+ JPN:[["Chân Núi Phú Sĩ","fuji",[["Hạc Sương Sớm","crane","leap","normal"],["Hồ Ly Rừng Thông","fox","charge","normal"],["Tanuki Thiết Thạch","tanuki","guard","defender"],["Bọ Trúc Giáp Đen","beetle","melee","small"],["Mầm Đá Sương","sprout","ambush","small"],["Ong Gió Rừng","firefly","burst","small"]]],["Rừng Tuyết Tùng","cedar",[["Hươu Cành Tuyết Tùng","deer","charge","normal"],["Khỉ Tuyết Sơn Lâm","snowMonkey","leap","normal"],["Linh Xà Sương Lam","snake","mist","normal"],["Bướm Đêm Tán Cổ","moth","projectile","small"],["Mộc Vệ Tuyết Tùng","treant","wall","elite"],["Tinh Linh Lá Rừng","wisp","wind","small"]]],["Vườn Trăng Ngọc","moon-garden",[["Chuông Gió Lưu Ly","windBell","shockwave","small",{"airborne":true}],["Đèn Giấy Rừng Trăng","lantern","fire","small",{"airborne":true}],["Mộc Nhân Vườn Cổ","woodPuppet","melee","normal"],["Ảnh Mực Hư Không","shadow","teleport","normal"],["Mặt Nạ Mộc Vệ","maskGuardian","guard","defender"],["Cá Chép Nguyệt Ảnh","koi","projectile","normal"]]],["Bờ Biển Núi Lửa","volcanic-coast",[["Cua Thiết Nham","crab","melee","defender"],["Rùa Giáp Dung Nham","turtle","guard","defender"],["Hải Âu Tro Bạc","gull","leap","normal",{"airborne":true}],["Bọ Tinh Thể Nham","scarab","burst","small"],["Mộc Vệ Gỗ Triều","driftwoodGolem","wall","elite"],["Linh Sóng Ngọc","water","projectile","normal"],["Phong Linh Tro","wind","wind","normal"],["Tượng Đá Basalt","golem","shockwave","elite"]]],["Thánh Địa Thần Phong","crane-sanctuary",[["Hạc Bão Ngọc Trắng","crane","wind","normal"],["Hồ Ly Ánh Trăng","fox","ambush","normal"],["Vệ Binh Giáp Gió","guardian","guard","defender"],["Tinh Thể Tuyết Lam","crystal","burst","elite"],["Linh Vũ Xoáy","wind","projectile","small",{"airborne":true}]]]],
  VNM:[
   ['Đồng Bằng Sông Nước','delta',[
    ['Cua Đồng Thiết Giáp','crab','melee','defender'],['Cá Lóc Thủy Ảnh','fish','leap','normal'],['Bọ Đom Đóm Phát Nổ','firefly','burst','small'],['Rắn Nước Gai','snake','ambush','normal'],['Quái Bùn Lầy','mud','slow','normal']]],
@@ -29,20 +30,20 @@
   ['Gấu Trúc Ngọc Hộ Vệ','jade',[
    ['Vệ Binh Ngọc Tuyền','guardian','melee','normal'],['Hạc Bão Ngọc','eagle','wind','normal'],['Cổ Mộc Hư Không','golem','guard','defender'],['Hỏa Linh Trúc Đỏ','phoenix','fire','normal'],['Tinh Thể Ngọc Đen','crystal','burst','elite']]]]
  };
- const sizes={crab:[64,42],fish:[58,35],firefly:[32,30],snake:[64,34],mud:[53,47],treant:[47,78],beetle:[52,35],bat:[54,37],wisp:[36,52],sprout:[32,42],wind:[44,72],goat:[66,57],eagle:[76,44],scarab:[55,43],stoneSnake:[72,42],guardian:[46,75],bird:[62,50],drum:[48,52],golem:[66,92],phoenix:[68,60],water:[40,60],tree:[65,85],shadow:[38,68],crystal:[40,56],panda:[64,68],turtle:[65,36],crane:[62,76],moth:[50,37],lantern:[38,52],scroll:[48,43],terrace:[62,55],riverOtter:[62,36],bambooRat:[51,35],cloudLion:[72,64],dragonKite:[76,62],stoneBell:[49,58],koi:[57,40],teaSprout:[37,43]};
+ const sizes={fox:[60,48],tanuki:[56,45],deer:[66,75],snowMonkey:[44,57],windBell:[36,54],woodPuppet:[44,70],maskGuardian:[45,62],gull:[68,46],driftwoodGolem:[66,80],crab:[64,42],fish:[58,35],firefly:[32,30],snake:[64,34],mud:[53,47],treant:[47,78],beetle:[52,35],bat:[54,37],wisp:[36,52],sprout:[32,42],wind:[44,72],goat:[66,57],eagle:[76,44],scarab:[55,43],stoneSnake:[72,42],guardian:[46,75],bird:[62,50],drum:[48,52],golem:[66,92],phoenix:[68,60],water:[40,60],tree:[65,85],shadow:[38,68],crystal:[40,56],panda:[64,68],turtle:[65,36],crane:[62,76],moth:[50,37],lantern:[38,52],scroll:[48,43],terrace:[62,55],riverOtter:[62,36],bambooRat:[51,35],cloudLion:[72,64],dragonKite:[76,62],stoneBell:[49,58],koi:[57,40],teaSprout:[37,43]};
  const enemies={},bosses={},stageData=new Map();
  for(const [countryId,stages] of Object.entries(authored)){
   const c=MM.CountryRegistry.get(countryId);if(!c)throw new Error('Missing Earth country '+countryId);
   stages.forEach(([name,biome,designs],i)=>{
-   const types=designs.map(([name,shape,ability,role],j)=>{
+   const types=designs.map(([name,shape,ability,role,extra],j)=>{
     const id=countryId+'_S'+(i+1)+'_'+String(j+1).padStart(2,'0'),[w,h]=sizes[shape],factor={small:.75,normal:1,defender:1.5,elite:2.5}[role];
-    enemies[id]={id,countryId,name,shape,ability,role,w,h,health:Math.round((150+10*c.countryIndex)*factor),damage:role==='small'?1:role==='elite'?3:2,speed:role==='defender'?34:shape==='wind'?54:48,score:150+30*i,variant:i*10+j,cooldown:4.8-i*.35+j*.06,warning:Math.max(.85,1.1-i*.03),windCount:i>=3?2:1,fireCount:i===4?2:1,counterShot:role==='defender'&&i===4,leapHeight:100+i*15};return id;
+    enemies[id]={id,countryId,name,shape,ability,role,w,h,health:Math.round((150+10*c.countryIndex)*factor),damage:role==='small'?1:role==='elite'?3:2,speed:role==='defender'?34:shape==='wind'?54:48,score:150+30*i,variant:i*10+j,cooldown:4.8-i*.35+j*.06,warning:Math.max(.85,1.1-i*.03),windCount:i>=3?2:1,fireCount:i===4?2:1,counterShot:role==='defender'&&i===4,leapHeight:100+i*15,...(extra||{})};return id;
    });
    stageData.set(c.firstMap+i,{id:c.firstMap+i,name,biome,types,countryId,stage:i+1});
   });
   const isVN=countryId==='VNM';
   bosses[c.bossId]={id:c.bossId,countryId,name:isVN?'Trâu Vàng Hộ Quốc':'Gấu Trúc Ngọc Hộ Vệ',shape:isVN?'buffalo':'panda',role:'boss',w:isVN?218:170,h:isVN?160:184,speed:60,health:Math.round(40000*(1+.01*c.countryIndex)),damage:2,score:8000,
-   skills:isVN?['horn-charge','rice-rise','homeland-guard','void-rage']:['jade-stomp','bamboo-volley','jade-guard','void-tempest'],sourceIds:c.sourceIds.slice()};
+   skills:isVN?['horn-charge','rice-rise','homeland-guard','void-rage']:['jade-stomp','bamboo-volley','jade-guard','void-tempest'],sourceIds:c.sourceIds.slice(),...(countryId==='JPN'?{name:'Hạc Trắng Thần Phong',shape:'crane',w:242,h:176,airborne:true,flightHeight:330,rushDamage:3,leapHeight:110,skills:['gale-swoop','feather-volley','mist-ward','white-tempest']}: {})};
  }
  function getCountry(value){if(typeof value==='object'&&value)value=value.countryId||value.id;return typeof value==='number'?MM.CountryRegistry.forLevel(value):MM.CountryRegistry.get(value);}
  function getEnemy(value){const id=typeof value==='object'?(value.archetype||value.type):value;return enemies[id]||bosses[id]||null;}

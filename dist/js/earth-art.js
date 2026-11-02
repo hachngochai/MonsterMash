@@ -6,11 +6,11 @@
  const finite=(x,f=0)=>Number.isFinite(x)?x:f,clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
  const smooth=(a,b,x)=>{const t=clamp((x-a)/(b-a));return t*t*(3-2*t);};
  const design=e=>MM.EarthConfig?.getEnemy?.(e),keyFor=d=>d?(manifest[d.id.toLowerCase()]?d.id.toLowerCase():(d.role==='boss'?'boss-':'')+d.shape):null;
- const flyers=new Set(['bat','bird','eagle','crane','phoenix','firefly','moth','dragonKite','lantern','scroll','wisp','wind','shadow']);
+ const flyers=new Set(['gull','windBell','bat','bird','eagle','crane','phoenix','firefly','moth','dragonKite','lantern','scroll','wisp','wind','shadow']);
  function setSprite(key,image){const w=image?.naturalWidth||image?.width,h=image?.naturalHeight||image?.height;if(!manifest[key]||!(w>0&&h>0))return false;images.set(key,{image,frame:[0,0,w,h]});return true;}
  function load(key){if(!manifest[key]||typeof root.Image!=='function')return Promise.resolve(false);if(loads.has(key))return loads.get(key);
   const pending=new Promise(resolve=>{const im=new root.Image();im.decoding='async';im.onload=()=>resolve(setSprite(key,im));im.onerror=()=>resolve(false);im.src=base+manifest[key].path+version;});loads.set(key,pending);return pending;}
- function preloadLevel(level){if(!level?.earth)return Promise.resolve([]);const keys=(level.types||[]).map(type=>keyFor(design(type)));if(level.bossArchetype)keys.push(keyFor(design(level.bossArchetype)));return Promise.all([...new Set(keys)].filter(Boolean).map(load));}
+ function preloadLevel(level){if(!level?.earth)return Promise.resolve([]);const keys=(level.types||[]).map(type=>keyFor(design(type)));if(level.countryId==='JPN')keys.push('hero-jpn');if(level.bossArchetype)keys.push(keyFor(design(level.bossArchetype)));return Promise.all([...new Set(keys)].filter(Boolean).map(load));}
  const preloadAll=()=>Promise.all(Object.keys(manifest).map(load));
  function poseFor(e,time,animated=true){const t=finite(time);let p=poses.get(e);if(!p||t<p.time){p={time:t,x:finite(e.x),phase:0,speed:0};poses.set(e,p);}const dt=clamp(t-p.time,0,.1),distance=Math.abs(finite(e.x)-p.x);
   if(dt>0){const relocated=distance>Math.max(70,finite(e.w,70)*1.5),speed=relocated?0:distance/dt;p.speed+=(clamp(speed/70)-p.speed)*(1-Math.exp(-dt*12));if(!relocated)p.phase+=distance/Math.max(24,finite(e.w,60)*.45)*Math.PI*2;}
@@ -48,5 +48,6 @@
   if(e.earthWard>0||e.boss&&(e.earthPhase||1)>1){c.save();const color=e.earthWard>0?'#f6db8660':'#ae78e530',glow=c.createRadialGradient(0,-h*.5,h*.05,0,-h*.5,Math.max(w,h)*.66);glow.addColorStop(0,color);glow.addColorStop(1,'#00000000');c.fillStyle=glow;c.fillRect(-w*.8,-h*1.25,w*1.6,h*1.5);if(e.earthWard>0){c.strokeStyle='#e6d68b8c';c.lineWidth=1.6;c.beginPath();c.ellipse(0,-h*.5,w*.58,h*.56,0,0,Math.PI*2);c.stroke();}c.restore();}
   if(e.petrifiedTime>0)c.filter='grayscale(1)';else if(e.hit>0)c.filter='brightness(1.2)';
   const box=[-w/2,-h,w,h];if(animated)surface(c,a,box,(u,v)=>deform(d.shape,u,v,pose),e.boss?8:4,e.boss?8:5);else c.drawImage(a.image,...a.frame,...box);c.restore();return true;}
- MM.EarthArt={draw,load,preloadLevel,preloadAll,setSprite,keyFor,poseFor,deform,manifest,loaded:key=>images.has(key),status:()=>({ready:images.size,total:Object.keys(manifest).length})};
+ function drawHero(c,g,time=0){const h=g.earthHero,p=g.player,a=images.get('hero-jpn');if(!g.level?.earth||h?.countryId!=='JPN'||!(h.remaining>0)||!p||!a)return false;const moving=g.settings?.effects!==false&&!g.settings?.reducedMotion,pose=poseFor(p,time,moving);pose.strike=moving&&p.shotTimer>0?Math.sin(Math.min(1,p.shotTimer/Math.max(.01,p.shotCooldown||.6))*Math.PI):0;const height=p.h,width=height*a.frame[2]/a.frame[3],box=[-width/2,-height,width,height];c.save();c.translate(p.x,p.y);c.scale(p.dir<0?-1:1,1);if(moving)surface(c,a,box,(u,v)=>deform('guardian',u,v,pose),6,6);else c.drawImage(a.image,...a.frame,...box);if(h.guard>0){c.strokeStyle='#d4f5e389';c.lineWidth=1.5;c.beginPath();c.ellipse(0,-height*.5,width*.6,height*.6,0,0,Math.PI*2);c.stroke();}c.restore();return true;}
+ MM.EarthArt={draw,drawHero,load,preloadLevel,preloadAll,setSprite,keyFor,poseFor,deform,manifest,loaded:key=>images.has(key),status:()=>({ready:images.size,total:Object.keys(manifest).length})};
 })(typeof window!=='undefined'?window:globalThis);
