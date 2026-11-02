@@ -62,6 +62,7 @@
       return true;
     },
     profile(g, dir = g.player.dir || 1) {
+      const earth = MM.EarthRewards?.profile(g);if(earth)return earth;
       const essence = MM.CosmicRewards?.profile(g);if(essence)return essence;
       const id = this.current(g), p = g.player;
       if(['easterEgg','dreamBook'].includes(id))return MM.ResurrectionRewards?.profile(g,dir)||{kind:id,equipped:id,name:NAMES[id],cost:0,damage:0,cooldown:1};
@@ -87,6 +88,7 @@
     },
     fire(g, direction) {
       const p = g.player, dir = direction < 0 ? -1 : 1;
+      const earth=MM.EarthRewards?.fire(g,dir);if(earth!==null&&earth!==undefined)return earth;
       const cosmic=MM.CosmicRewards?.fire(g,dir);if(cosmic!==null&&cosmic!==undefined)return cosmic;
       if(['easterEgg','dreamBook'].includes(this.current(g)))return MM.ResurrectionRewards?.fire(g,dir)===true;
       if(this.current(g)==='lightningOrb')return MM.LightningOrbWeapon?.fire(g,dir)===true;

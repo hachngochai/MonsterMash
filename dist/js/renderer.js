@@ -2429,6 +2429,7 @@
     drawHunter(c, { x: 477, y: GROUND, w: 45, h: 64, dir: 1, vx: 0 }, t, effects);
   }
   function draw(c, game) {
+    if(window.MM?.EarthTransition?.draw(c,game))return;
     if(window.MM?.UFOTransition?.draw(c,game))return;
     if(window.MM?.ChapterTransition?.draw(c,game))return;
     const world = Math.max(0, Math.min(palettes.length - 1, game.level && Number.isFinite(game.level.world) ? Math.trunc(game.level.world) : 0));
@@ -2439,11 +2440,12 @@
     c.save();
     if (effects && game.shake > 0) c.translate(Math.sin(t * 83) * game.shake, Math.cos(t * 97) * game.shake * .6);
     const abyss=window.MM?.AbyssRenderer,water=window.MM?.UnderwaterRenderer,island=window.MM?.IslandRenderer;
+    const earthScene=window.MM?.EarthRenderer?.drawBackground(c,game,t);
     const cosmicScene=window.MM?.CosmicRenderer?.drawBackground(c,game,t);
     const islandScene=island?.drawBackground(c,game,t);
     const waterScene=water?.drawBackground(c,game,t);
     const abyssScene=abyss?.drawBackground(c,game,t);
-    if(!abyssScene&&!waterScene&&!islandScene&&!cosmicScene){c.drawImage(scenes.get(sceneWorld), 0, 0); drawAtmosphere(c, sceneWorld, t, effects);}
+    if(!earthScene&&!abyssScene&&!waterScene&&!islandScene&&!cosmicScene){c.drawImage(scenes.get(sceneWorld), 0, 0); drawAtmosphere(c, sceneWorld, t, effects);}
     drawBloodMoon(c, game, t, effects);
     drawKongRage(c, game);
     if (game.screen === 'home' && (!game.enemies || !game.enemies.length)) {
@@ -2462,6 +2464,7 @@
       abyss?.drawEffects(c,game,false);
       island?.drawEffects(c,game,false);
       window.MM?.CosmicRenderer?.drawEffects(c,game,false);
+      window.MM?.EarthRenderer?.drawEffects(c,game,false);
       water?.drawEffects(c,game,t,false);
       drawPlatforms(c, game.enemies || [], t, effects);
       for (const p of game.pickups || []) drawPickup(c, p, t, effects);
@@ -2475,7 +2478,7 @@
           const shadowGame={...game,progression:{...game.progression,equipped:e.shadowSnapshot?.weapon||'gun'},rollSlash:null,weaponAttack:null};
           drawHunter(c,{...e,ammo:e.ammo,weaponMode:e.shadowSnapshot?.profile?.kind||'normal'},t,effects,shadowGame);
           c.globalCompositeOperation='source-atop';ellipse(c,e.x,e.y-e.h*.5,e.w*.7,e.h*.55,'#51347166');c.restore();
-        }else if(!window.MM?.CosmicRenderer?.drawEnemy(c,game,e,t)&&!island?.drawEnemy(c,game,e,t)&&!water?.drawEnemy(c,game,e,t)&&!abyss?.drawEnemy(c,game,e,t))drawMonster(c, e, t, effects, world, game.viewTop || 0);
+        }else if(!window.MM?.EarthRenderer?.drawEnemy(c,game,e,t)&&!window.MM?.CosmicRenderer?.drawEnemy(c,game,e,t)&&!island?.drawEnemy(c,game,e,t)&&!water?.drawEnemy(c,game,e,t)&&!abyss?.drawEnemy(c,game,e,t))drawMonster(c, e, t, effects, world, game.viewTop || 0);
         if ((e.splitTriggered || e.draculaClone) && e.health > 0 && !e.intangible) {
           c.save(); rounded(c, e.x - 10, e.y - e.h - 27, 20, 17, 3, '#202634c9', '#bd98a05e', 1);
           c.font = `600 11px ${font}`; c.fillStyle = '#f6d7bd'; c.textAlign = 'center'; c.fillText(e.draculaClone ? 'II' : 'I', e.x, e.y - e.h - 15); c.restore();
@@ -2495,7 +2498,7 @@
         c.save();
         if(window.MM?.AbyssCombat?.gravityDirection(game)<0){c.translate(0,2*game.player.y-game.player.h);c.scale(1,-1);}
         if(window.MM?.ResurrectionRewards?.currentForm(game)==='light')c.filter='grayscale(1) brightness(3)';
-        if(!island?.drawMoaiPlayer(c,game))drawHunter(c, game.player, t, effects,game);c.restore();
+        if(!window.MM?.EarthRenderer?.drawHero(c,game,t)&&!island?.drawMoaiPlayer(c,game))drawHunter(c, game.player, t, effects,game);c.restore();
         abyss?.drawPlayerTorch(c,game);
         island?.drawPlayer(c,game,t);
         window.MM?.CosmicRenderer?.drawPlayer(c,game,t);
@@ -2508,6 +2511,7 @@
       if (effects) for (const p of game.particles || []) drawParticle(c, p);
       abyss?.drawEffects(c,game,true);
       water?.drawEffects(c,game,t,true);
+      window.MM?.EarthRenderer?.drawEffects(c,game,true);
       island?.drawEffects(c,game,true);
       window.MM?.CosmicRenderer?.drawEffects(c,game,true);
       abyss?.drawLighting(c,game);

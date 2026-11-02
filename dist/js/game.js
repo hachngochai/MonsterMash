@@ -25,12 +25,13 @@
     try { raw = JSON.parse(storage?.getItem(SAVE_KEY) || '{}') || {}; } catch { /* Private browsing can deny storage. */ }
     const valid = value => Number.isFinite(value) && value >= 0;
     const settings = raw.settings && typeof raw.settings === 'object' ? raw.settings : {};
-    const completed = Array.isArray(raw.completed) ? [...new Set(raw.completed.filter(id => Number.isInteger(id) && id >= 1 && id <= Campaign.levels.length))] : [];
+    const completed = Array.isArray(raw.completed) ? [...new Set(raw.completed.filter(id => Number.isInteger(id) && id >= 1 && id <= (MM.CountryRegistry?.last||Campaign.levels.length)))] : [];
     const previousSize=Number.isInteger(raw.campaignSize)&&raw.campaignSize>0?raw.campaignSize:50;
-    const resume=valid(raw.resume)?Campaign.getLevel(raw.resume).id:1;
+    const resume=valid(raw.resume)?Campaign.getLevel(raw.resume)?.id||1:1;
     const newChapter=Campaign.levels.length>previousSize&&resume===previousSize&&completed.includes(previousSize);
     return {
       version: 2, campaignSize:Campaign.levels.length, completed, progression:raw.progression,
+      ...(MM.WorldSaveMigration?{earth:MM.WorldSaveMigration.normalize(raw,completed)}:{}),
       guidesSeen:MM.Tutorial?.normalizeSeen(raw.guidesSeen)||[],
       resume: newChapter?previousSize+1:resume,
       ...MM.SaveManager?.cosmicSnapshot(raw,completed,newChapter?previousSize+1:resume),
@@ -62,7 +63,7 @@
       try { this.storage = options.storage || root.localStorage; } catch { this.storage = null; }
       this.save = readSave(this.storage);
       // A page entry is a fresh expedition. Settings and the personal best remain.
-      if(options.newRun===true){this.save.completed=[];this.save.resume=1;this.save.guidesSeen=[];this.save.progression={version:1,rewards:[],equipped:'gun',lifeKills:0};}
+      if(options.newRun===true){this.save.completed=[];this.save.resume=1;this.save.guidesSeen=[];if(MM.WorldSaveMigration)this.save.earth=MM.WorldSaveMigration.normalize({},[]);this.save.progression={version:1,rewards:[],equipped:'gun',lifeKills:0};}
       this.progression = MM.SaveManager?.normalize(this.save.progression,this.save.completed);
       // An explicit shared playtest link works on Pages too. Its temporary
       // inventory never enters the normal save; localhost stays test by default.
@@ -93,7 +94,7 @@
       this.tuning = Campaign.tuning(this.settings.difficulty); this.player = this.makePlayer();
       this.sound = new Sound(this); this.checkpoint = null; this.resultAction = null;
       MM.WeaponManager?.init(this);MM.SkillManager?.init(this);MM.InputManager?.init(this);
-      MM.UnderwaterMode?.reset(this);MM.IslandCombat?.reset(this);MM.ResurrectionRewards?.reset(this);
+      MM.UnderwaterMode?.reset(this);MM.IslandCombat?.reset(this);MM.ResurrectionRewards?.reset(this);MM.EarthCombat?.reset(this);MM.EarthRewards?.reset(this);
       if(options.newRun===true)this.persist();
       if (!this.headless) {
         this.canvas = document.getElementById('canvas'); this.ctx = this.canvas.getContext('2d');
@@ -116,8 +117,10 @@
       const ammo=Math.max(1,Math.round((this.level.initialAmmo||3)*(this.tuning.ammoMultiplier||1)));
       return {x:W/2,y:GROUND,w:38,h:54,dir:1,vx:0,vy:0,grounded:true,health,maxHealth:this.tuning.health,ammo,maxAmmo:this.level.ammoCapacity||18,shieldTime:0,shieldHits:0,invulnerable:1.5,shotTimer:0,shotCooldown:.17,weaponMode:'normal',dryCooldown:0,jumpBuffer:0,coyote:.1,stunTime:0,stunGrace:0,stunStyle:'web',knockdownTime:0,rollTime:0,rollCooldown:0,rollDuration:.32,rollProgress:0,rollDir:1,petrifyTime:0,petrifyGrace:0,burnTime:0,burnTick:1};
     }
-    persist() { if(this.progression)this.save.progression=this.progression;Object.assign(this.save,MM.SaveManager?.cosmicSnapshot(this.save));if(this.testMode)return;try { this.storage?.setItem(SAVE_KEY,JSON.stringify(this.save)); } catch { /* Game remains playable without localStorage. */ } }
+    persist() { if(MM.WorldSaveMigration)MM.WorldSaveMigration.sync(this);if(this.progression)this.save.progression=this.progression;Object.assign(this.save,MM.SaveManager?.cosmicSnapshot(this.save));if(this.testMode)return;try { this.storage?.setItem(SAVE_KEY,JSON.stringify(this.save)); } catch { /* Game remains playable without localStorage. */ } }
     start(id = this.save.resume, options = {}) {
+      if(Number(id)>=351&&(!MM.CountryProgression?.canEnter(this,Number(id)))){this.toast('Chiến dịch chưa mở hoặc đang phát triển');return false;}
+      MM.EarthTransition?.clear(this);
       const crossing={50:'forest',100:'cave',150:'whirlpool',200:'island'}[this.level.id];
       if(!options.skipCinematic&&options.carry&&this.screen==='won'&&id===this.level.id+1&&crossing&&this.canvas&&MM.ChapterTransition){
         MM.ChapterTransition.begin(this,crossing,()=>this.start(id,{...options,skipCinematic:true}));return;
@@ -142,7 +145,7 @@
       if(MM.Story)this.selectedStory=MM.Story.forLevel(this.level.id).id;
       this.player = this.makePlayer(carry ? clamp(oldHealth + (this.level.recovery ? 2 : 1),1,this.tuning.health) : this.tuning.health);
       MM.WeaponManager?.init(this);MM.SkillManager?.reset(this);MM.InputManager?.init(this);this.aimMode='ground';
-      MM.CosmicCombat?.reset(this);MM.CosmicRewards?.reset(this);
+      MM.CosmicCombat?.reset(this);MM.CosmicRewards?.reset(this);MM.EarthCombat?.reset(this);MM.EarthRewards?.reset(this);
       if(options.preserveVitals){this.player.health=oldHealth;this.player.maxHealth=oldMaxHealth;this.player.ammo=oldAmmo;if(oldStance&&this.cosmicRewards){Object.assign(this.cosmicRewards,{stance:oldStance,stanceGranted:oldBonusGranted,bonusActive:true});}}
       if(this.level.cosmic&&MM.CosmicArt){this.cosmicLoading=true;MM.CosmicArt.loadRegion(this.level.region).finally(()=>{this.cosmicLoading=false;});}else this.cosmicLoading=false;
       if(carry&&!options.preserveVitals)this.player.ammo=Math.min(this.player.maxAmmo,oldAmmo+this.player.ammo);
@@ -173,6 +176,7 @@
       MM.Tutorial?.onStart(this,options);
     }
     goHome() {
+      MM.EarthTransition?.clear(this);MM.EarthCombat?.reset(this);MM.EarthRewards?.reset(this);
       MM.UFOTransition?.clear(this);
       MM.ChapterTransition?.clear(this);
       this.cinematic=null;this.endingOnLand=false;if(this.ui?.['cinematic-skip'])this.ui['cinematic-skip'].hidden=true;
@@ -203,6 +207,7 @@
       if(!this.headless)document.querySelectorAll('[data-control].held').forEach(button=>button.classList.remove('held'));
     }
     keyDown(event) {
+      if(this.earthTransition){if(['Escape','Enter','Space'].includes(event.code)){event.preventDefault?.();if(!event.repeat)MM.EarthTransition?.skip(this);}return;}
       if(this.ufoCinematic){if(['Escape','Enter','Space'].includes(event.code)){event.preventDefault?.();if(!event.repeat)MM.UFOTransition?.skip(this);}return;}
       if(this.cinematic){if(['Escape','Enter','Space'].includes(event.code)){event.preventDefault?.();if(!event.repeat)MM.ChapterTransition?.skip(this);}return;}
       if(MM.KeyBindings?.capture(this,event))return;
@@ -213,6 +218,7 @@
       if (!this.headless && document.querySelector('dialog[open]')) return;
       if (['Escape','KeyP'].includes(code)) { event.preventDefault?.(); if (!event.repeat) this.togglePause(); return; }
       if (this.screen !== 'playing') return;
+      if(MM.EarthRewards?.keyDown(this,event))return;
       if(MM.CosmicRewards?.keyDown(this,event))return;
       if(code==='KeyR'){event.preventDefault?.();if(!event.repeat){if(this.level.island)MM.ResurrectionRewards?.activate(this);else MM.MerfolkTransformation?.activate(this);}return;}
       if(code==='KeyE'){event.preventDefault?.();if(!event.repeat)MM.IslandCombat?.interact(this);return;}
@@ -339,7 +345,7 @@
       // and the knight's existing ten-hit reward, without granting twice.
       if(!boss?.boss||special||attack.melee||attack.rollSlash||attack.reflected||attack.reflection)return false;
       const projectile=attack.sourceProjectile||attack;
-      if(!['normal','highAim','sniper','gun','bones','bow','spear','scytheWave','lightningOrb','blessing','eggShot','cloverShot','fireball','meteor','cosmicPalm','cosmicStone'].includes(attack.kind||attack.weaponId)||this.abyssBossProjectiles.has(projectile))return false;
+      if(!['normal','highAim','sniper','gun','bones','bow','spear','scytheWave','lightningOrb','blessing','eggShot','cloverShot','fireball','meteor','cosmicPalm','cosmicStone','earthHero'].includes(attack.kind||attack.weaponId)||this.abyssBossProjectiles.has(projectile))return false;
       if(Number.isFinite(actualDamage)&&actualDamage<=0)return false;
       this.abyssBossProjectiles.add(projectile);this.abyssBossHits++;
       if(this.abyssBossHits%10===0){
@@ -461,7 +467,7 @@
       MM.MiddleSeaEnemies?.setup(this,enemy);MM.Boss170?.setup(this,enemy);
       MM.PredatorSeaEnemies?.setup(this,enemy);MM.Boss180?.setup(this,enemy);
       MM.DeepSeaEnemies?.setup(this,enemy);MM.Boss190?.setup(this,enemy);
-      MM.FinalSeaEnemies?.setup(this,enemy);MM.Boss200?.setup(this,enemy);MM.IslandCombat?.setup(this,enemy);MM.CosmicCombat?.setup(this,enemy);return enemy;
+      MM.FinalSeaEnemies?.setup(this,enemy);MM.Boss200?.setup(this,enemy);MM.IslandCombat?.setup(this,enemy);MM.CosmicCombat?.setup(this,enemy);MM.EarthCombat?.setup(this,enemy);return enemy;
     }
     configureAbility(enemy, state) {
       if(state==='bat'){this.morphToBat(enemy);return enemy;}
@@ -523,6 +529,7 @@
     }
     updateEnemy(e,dt) {
       if(e.cosmicFrozen>0&&!e.ccImmune){e.cosmicFrozen=Math.max(0,e.cosmicFrozen-dt);return;}
+      if(MM.EarthCombat?.updateEnemy(this,e,dt))return;
       if(MM.CosmicCombat?.updateEnemy(this,e,dt))return;
       if(MM.IslandCombat?.updateEnemy(this,e,dt))return;
       if(MM.Boss200?.updateEnemy(this,e,dt)||MM.FinalSeaEnemies?.updateEnemy(this,e,dt)||MM.DeepSeaEnemies?.updateEnemy(this,e,dt)||MM.Boss190?.updateEnemy(this,e,dt))return;
@@ -604,7 +611,7 @@
       if(MM.Boss160?.beforeKill?.(this,enemy)===false||MM.Boss170?.beforeKill?.(this,enemy)===false||MM.MiddleSeaEnemies?.beforeKill?.(this,enemy)===false||MM.Boss180?.beforeKill?.(this,enemy)===false||MM.Boss190?.beforeKill?.(this,enemy)===false||MM.Boss200?.beforeKill?.(this,enemy)===false||MM.FinalSeaEnemies?.beforeKill?.(this,enemy)===false)return;
       if(MM.AbyssCombat?.beforeKill?.(this,enemy)===false)return;
       if(enemy.archetype==='kraken')this.endingBoss={...enemy,dead:false,health:1,phase:'active',krakenState:'defeated',krakenStone:false};
-      enemy.dead = true; enemy.health = 0;MM.CosmicCombat?.onKill(this,enemy);MM.AbyssCombat?.onKill(this,enemy);MM.Boss160?.onKill(this,enemy);MM.Boss170?.onKill(this,enemy);MM.Boss180?.onKill(this,enemy);MM.Boss190?.onKill(this,enemy);MM.Boss200?.onKill(this,enemy);MM.IslandCombat?.onKill(this,enemy);
+      enemy.dead = true; enemy.health = 0;MM.EarthCombat?.onKill(this,enemy);MM.CosmicCombat?.onKill(this,enemy);MM.AbyssCombat?.onKill(this,enemy);MM.Boss160?.onKill(this,enemy);MM.Boss170?.onKill(this,enemy);MM.Boss180?.onKill(this,enemy);MM.Boss190?.onKill(this,enemy);MM.Boss200?.onKill(this,enemy);MM.IslandCombat?.onKill(this,enemy);
       this.totalKills++; this.score += enemy.score || 100;
       if(enemy.archetype==='golem')MM.GolemCombat?.cleanup(this,enemy);
       if(enemy.archetype==='werewolf')MM.WolfCombat?.cleanup(this,enemy);
@@ -635,7 +642,7 @@
     hurt(enemy) {
       if(MM.ResurrectionRewards?.protectsHP(this,enemy)){this.burst(this.player.x,this.player.y-25,'#8ce4dc',5,'ring');return;}
       const p = this.player; if ((p.invulnerable > 0 && !enemy.forceHit) || p.rollTime>0 || this.screen !== 'playing') return;
-      const immortal=p.immortalTime>0;
+      const immortal=p.immortalTime>0||MM.EarthRewards?.protectsHP(this,enemy)===true;
       if(enemy.phantomStrike){
         this.shieldCount=Math.max(0,this.shieldCount-1);p.shieldTime=0;p.shieldHits=0;
         p.knockdownTime=.75;p.stunTime=Math.max(p.stunTime,.75);this.clearInputs();
@@ -660,7 +667,7 @@
     applyCombatEffect(spec={}) {
       const p=this.player;
       if(this.screen!=='playing'||p.rollTime>0||(p.invulnerable>0&&!spec.forceHit))return false;
-      const immortal=p.immortalTime>0,ward=MM.ResurrectionRewards?.protectsHP(this,spec)===true;
+      const immortal=p.immortalTime>0,ward=MM.ResurrectionRewards?.protectsHP(this,spec)===true||MM.EarthRewards?.protectsHP(this,spec)===true;
       const rawDamage=Number.isFinite(spec.damage)?spec.damage:0;
       const damage=immortal||ward||MM.MerfolkTransformation?.protectsHP(this,spec)?0:spec.exactDamage?Math.max(0,rawDamage):clamp(Math.trunc(rawDamage),0,3);
       if(p.shieldTime>0&&p.shieldHits>0&&!ward&&!spec.ignoreShield){
@@ -729,6 +736,8 @@
     update(dt) {
       dt = clamp(Number.isFinite(dt) ? dt : 0,0,.05);
       if(this.ufoCinematic){MM.UFOTransition?.update(this,dt);return;}
+      if(this.earthTransition){MM.EarthTransition?.update(this,dt);return;}
+      MM.EarthWorldMap?.sync(this);
       MM.CosmicUI?.sync(this);
       MM.ChapterTransition?.updateLanding(this,dt);
       if(this.cinematic){MM.ChapterTransition?.update(this,dt);return;}
@@ -748,6 +757,7 @@
       MM.SkillManager?.update(this,dt);
       MM.CosmicRewards?.update(this,dt);if(this.screen!=='playing')return;
       MM.ResurrectionRewards?.update(this,dt);if(this.screen!=='playing')return;
+      MM.EarthRewards?.update(this,dt);if(this.screen!=='playing')return;
       MM.AbyssCombat?.update(this,dt);if(this.screen!=='playing')return;
       let move = (this.keys.has('ArrowRight')?1:0)-(this.keys.has('ArrowLeft')?1:0);
       let vertical=(this.keys.has('KeyS')?1:0)-(this.keys.has('KeyW')?1:0);
@@ -768,9 +778,11 @@
       move*=MM.AbyssCombat?.inputDirection(this)||1;
       if(p.stunTime>0||p.petrifyTime>0||p.swallowedTime>0){move=0;vertical=0;fire=0;p.vx=0;p.jumpBuffer=0;}
       const cosmicModifiers=MM.CosmicCombat?.modifiers(this)||{speed:1,gravity:1};
+      const earthModifiers=MM.EarthCombat?.modifiers(this)||{speed:1,force:0};cosmicModifiers.speed*=earthModifiers.speed;
+      if(earthModifiers.force)this.player.x=clamp(this.player.x+earthModifiers.force*dt,26,W-26);
       const islandModifiers=MM.IslandCombat?.playerModifiers(this)||{speed:1};
       if(islandModifiers.forceMove&&p.stunTime<=0&&p.petrifyTime<=0)move=islandModifiers.forceMove;
-      if(this.resurrection?.dash){move=0;fire=0;}
+      if(this.resurrection?.dash||this.earthHero?.dash){move=0;fire=0;}
       this.swimVertical=vertical;
       if(MM.UnderwaterMode?.active(this))MM.UnderwaterMode.swim(this,move,dt);
       else{
@@ -797,7 +809,7 @@
       const alive = this.enemies.filter(e=>!e.boss&&!e.minion&&!e.middleSeaHazard&&!e.predatorSeaHazard&&!e.finalSeaHazard).length;
       if (this.spawnTimer<=0 && this.regularSpawned<this.level.target && alive<this.level.maxAlive && this.restTimer<=0) {
         const ordinal=this.regularSpawned+1;
-        let type=this.level.types[Math.floor(this.random()*this.level.types.length)];
+        let type=this.level.earth?this.level.types[this.regularSpawned%this.level.types.length]:this.level.types[Math.floor(this.random()*this.level.types.length)];
         const every=this.level.abilitySpawnEvery||0;
         const specialist=every>0&&ordinal%every===0;
         if(specialist){
@@ -837,6 +849,7 @@
       if(this.screen==='playing')MM.Boss200?.update(this,dt);
       if(this.screen==='playing')MM.IslandCombat?.update(this,dt);
       if(this.screen==='playing')MM.CosmicCombat?.update(this,dt);
+      if(this.screen==='playing')MM.EarthCombat?.update(this,dt);
       if(this.player.weaponMode!=='normal')this.updateAmmoUI();
       if(this.screen!=='playing')return;
       for(const shot of this.enemyShots){
@@ -880,9 +893,12 @@
       if(this.screen!=='playing')return;
       this.screen=won?'won':'lost';this.clearInputs();this.save.best=Math.max(this.save.best,this.score);
       if(won){if(!this.save.completed.includes(this.level.id))this.save.completed.push(this.level.id);this.save.resume=this.level.id<Campaign.levels.length?this.level.id+1:this.level.id;this.sound.play('win');}
+      if(won)MM.EarthRewards?.grantVictory?.(this);
+      if(won&&MM.EarthConfig&&(this.level.id===350||this.level.earth))this.save.resume=MM.EarthConfig.getLevel(this.level.id+1)?this.level.id+1:this.level.id;
       this.persist();
       MM.AbyssCombat?.reset(this);MM.IslandCombat?.reset(this);MM.ResurrectionRewards?.reset(this);
       MM.UnderwaterMode?.stop(this);
+      if(won&&this.level.id===350&&this.canvas&&MM.EarthTransition){MM.EarthWorldMap?.load().catch(()=>{});MM.EarthTransition.begin(this,()=>{this.save.earth.portalSeen=true;this.persist();this.goHome();MM.EarthWorldMap?.open(this,'CHN');});return;}
       if(won&&this.level.id===200&&this.canvas&&MM.ChapterTransition){
         MM.ChapterTransition.begin(this,'ending',()=>{
           this.endingOnLand=true;this.player.swimming=false;this.player.merfolkTime=0;this.screen='won';
@@ -909,7 +925,7 @@
       if(!attack.venus&&MM.CosmicRewards?.hitOrdinary(this,e))return true;
       if(MM.BossCombat?.hit(this,e)===false){this.burst(e.x,e.y-e.h*.5,'#a7edab',4);return false;}
       let handled=false;
-      for(const combat of [MM.CosmicCombat,MM.AbyssCombat,MM.WolfCombat,MM.KongCombat,MM.DragonCombat,MM.MythicCombat,MM.Boss160,MM.MiddleSeaEnemies,MM.Boss170,MM.Boss180,MM.DeepSeaEnemies,MM.Boss190,MM.FinalSeaEnemies,MM.Boss200,MM.IslandCombat]){
+      for(const combat of [MM.EarthCombat,MM.CosmicCombat,MM.AbyssCombat,MM.WolfCombat,MM.KongCombat,MM.DragonCombat,MM.MythicCombat,MM.Boss160,MM.MiddleSeaEnemies,MM.Boss170,MM.Boss180,MM.DeepSeaEnemies,MM.Boss190,MM.FinalSeaEnemies,MM.Boss200,MM.IslandCombat]){
         const result=combat?.hit(this,e,damage,attack);
         if(result===false){this.burst(e.x,e.y-e.h*.55,'#d6c7ed',5);return false;}
         if(result===true)handled=true;
@@ -942,6 +958,8 @@
       this.resultAction=paused?()=>this.togglePause():final?()=>this.start(1):won?()=>this.start(this.level.id+1,{carry:true}):()=>this.start(this.level.id,{retry:true});
       this.ui['result-overlay'].hidden=false;
       MM.StoryUI?.result(this);
+      if(won&&this.level.earth){const c=MM.CountryRegistry.get(this.level.countryId);this.ui['result-description'].textContent=this.level.boss?'Năng lượng Hư Không đã tan biến. Quốc kỳ '+c.displayName+' và hình thái '+c.hero.name+' được mở khóa. Trang bị cờ tại bản đồ Trái Đất rồi nhấn J để hóa thân.':this.level.story;if(this.level.boss){const image=document.createElement('img');image.className='earth-win-flag';image.src=c.flagAsset;image.alt='Quốc kỳ '+c.displayName;this.ui['result-description'].append(image);}}
+      if(won&&MM.EarthConfig&&(this.level.earth||this.level.id===350)){const next=MM.EarthConfig.getLevel(this.level.id+1);this.ui['result-kicker'].textContent=this.level.earth?'TRÁI ĐẤT PHỤC HƯNG':'CỔNG HỒI QUY';this.ui['result-title'].textContent=this.level.boss&&this.level.earth?'Linh thú đã được giải phóng':this.level.name;this.ui['result-primary'].textContent=next?'Màn tiếp theo →':'Bản đồ Trái Đất →';this.resultAction=next?()=>this.start(next.id,{carry:true}):()=>{this.goHome();MM.EarthWorldMap.open(this);};}
     }
     openDialog(id) {if(this.screen==='playing')this.togglePause();this.clearInputs();this.ui[id].showModal();}
     syncSettings() {
@@ -973,7 +991,7 @@
       this.ui['touch-controls'].hidden=this.screen!=='playing'||this.settings.controls==='gestures';
       this.ui['touch-guide'].textContent=this.settings.controls==='buttons'?'Giữ ← → để đi · ↑ NHẢY · ◇ KHIÊN · BẮN ← →':this.settings.controls==='gestures'?'↔ Vuốt & giữ để đi · ↑ Nhảy · ↓ Khiên · Chạm hai nửa để bắn':'↔ Vuốt hoặc giữ nút để đi · ↑ Nhảy · ↓ Khiên · Chạm / nút để bắn';
       this.mobileView?.sync();
-      this.ui['level-number'].textContent=String(this.level.id).padStart(2,'0');this.ui['world-label'].textContent=`VÙNG ${String(this.level.world+1).padStart(2,'0')} / ${String(Campaign.worlds.length).padStart(2,'0')} · ${Campaign.worlds[this.level.world].name.toUpperCase()}`;this.ui['level-name'].textContent=this.level.name;
+      this.ui['level-number'].textContent=String(this.level.id).padStart(2,'0');this.ui['world-label'].textContent=this.level.earth?`TRÁI ĐẤT · ${MM.CountryRegistry.get(this.level.countryId).displayName.toUpperCase()} · ${this.level.stage}/5`:`VÙNG ${String(this.level.world+1).padStart(2,'0')} / ${String(Campaign.worlds.length).padStart(2,'0')} · ${Campaign.worlds[this.level.world].name.toUpperCase()}`;this.ui['level-name'].textContent=this.level.name;
       this.ui['kill-count'].textContent=`${this.levelKills} / ${this.level.target}`;this.ui['kill-progress'].style.width=clamp(this.levelKills/this.level.target*100,0,100)+'%';this.ui['mission-label'].textContent=this.bossSpawned&&!this.bossDefeated?'HẠ BOSS ĐỂ QUA MÀN':'ĐỊCH ĐÃ HẠ';
       this.ui.health.innerHTML=p.maxHealth>10?'<span class="health-numeric">HP '+Math.ceil(p.health)+' / '+p.maxHealth+'</span>':Array.from({length:p.maxHealth},(_,i)=>`<span class="${i<p.health?'':'empty'}" aria-hidden="true"><svg viewBox="0 0 24 24" style="width:.85em;height:1em;fill:currentColor;stroke:none"><path d="M12 21C9 18 2 13 2 7A5 5 0 0 1 12 5A5 5 0 0 1 22 7C22 13 15 18 12 21Z"/></svg></span>`).join('');this.ui.health.setAttribute('aria-label',`Sinh lực ${p.health} / ${p.maxHealth}`);
       this.updateAmmoUI();
@@ -1032,7 +1050,7 @@
       root.addEventListener('keydown',event=>this.keyDown(event));root.addEventListener('keyup',event=>this.keyUp(event));root.addEventListener('blur',()=>{if(this.screen==='playing')this.togglePause();else this.clearInputs();});
       document.addEventListener('visibilitychange',()=>{if(document.hidden&&this.screen==='playing')this.togglePause();this.lastTime=0;});root.addEventListener('resize',()=>this.resize());
       this.canvas.addEventListener('pointerdown',event=>this.pointerDown(event));this.canvas.addEventListener('pointermove',event=>this.pointerMove(event));this.canvas.addEventListener('pointerup',event=>this.pointerUp(event));this.canvas.addEventListener('pointercancel',event=>this.pointerUp(event,true));this.canvas.addEventListener('lostpointercapture',event=>this.pointerUp(event,true));this.canvas.addEventListener('contextmenu',event=>event.preventDefault());
-      this.ui['start-button'].addEventListener('click',()=>MM.StoryUI?MM.StoryUI.open(this):this.start());this.ui['pause-button'].addEventListener('click',()=>this.togglePause());this.ui['shield-button'].addEventListener('click',()=>{this.shieldAction();this.canvas.focus({preventScroll:true});});
+      this.ui['start-button'].addEventListener('click',()=>this.level?.earth?MM.EarthWorldMap?.open(this):MM.StoryUI?MM.StoryUI.open(this):this.start());this.ui['pause-button'].addEventListener('click',()=>this.togglePause());this.ui['shield-button'].addEventListener('click',()=>{this.shieldAction();this.canvas.focus({preventScroll:true});});
       this.ui['result-primary'].addEventListener('click',()=>this.resultAction?.());this.ui['result-home'].addEventListener('click',()=>this.goHome());this.ui.brand.addEventListener('click',event=>{event.preventDefault();this.goHome();});
       ['open-levels','home-levels'].forEach(id=>this.ui[id].addEventListener('click',()=>{this.buildMap();this.openDialog('levels-dialog');}));this.ui['open-help'].addEventListener('click',()=>{MM.Tutorial?.focusHelp(this);this.openDialog('help-dialog');});this.ui['open-settings'].addEventListener('click',()=>this.openDialog('settings-dialog'));
       document.querySelectorAll('[data-close]').forEach(button=>button.addEventListener('click',()=>button.closest('dialog').close()));this.ui['help-done'].addEventListener('click',()=>this.ui['help-dialog'].close());
@@ -1048,8 +1066,8 @@
       if(root.matchMedia?.('(pointer:coarse)').matches)this.ui['control-mode'].textContent='GESTURES & CẢM ỨNG';
       MM.ProgressionUI?.bind(this);
       MM.UnderwaterMode?.bind(this);
-      this.ui['cinematic-skip']?.addEventListener('click',()=>this.ufoCinematic?MM.UFOTransition?.skip(this):MM.ChapterTransition?.skip(this));
-      MM.CosmicUI?.bind(this);
+      this.ui['cinematic-skip']?.addEventListener('click',()=>this.earthTransition?MM.EarthTransition?.skip(this):this.ufoCinematic?MM.UFOTransition?.skip(this):MM.ChapterTransition?.skip(this));
+      MM.CosmicUI?.bind(this);MM.EarthWorldMap?.bind(this);
       MM.StoryUI?.bind(this);
       MM.KeyBindings?.bind(this);
       MM.Tutorial?.bind(this);

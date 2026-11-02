@@ -1,0 +1,37 @@
+# Trái Đất Phục Hưng · foundation playtest5.1.0
+
+This is the first implemented slice of the requested351–1345 roadmap. It is NOT a claim that195 campaigns are complete.
+
+## Authored and testable now
+
+- All1–350 legacy stage data, weapons, boss rewards and exact99/999/2000 essence values remain intact.
+-195 stable ISO3 campaign records in the supplied order. IDs use351 +5*countryIndex.975 country stages and20 polar stages are reserved metadata, not generated filler gameplay.
+- A lazy-loaded world map from Natural Earth geometry and sourced country labels; region/continent filters, country list, search, small-country selection, zoom and separate neutral disputed-zone overlay. Data provenance and licenses live in `assets/earth/SOURCES.md`.
+- Real combat content for China351–355 and Vietnam376–380:30 design records per country,5–8 enemy roles per stage, code-native articulated cubic art and country scenery. Variants change appendages and attack behavior, not just color.
+- Each final stage has a real ordinary-enemy prelude. China boss40,000HP; Vietnam boss42,000HP. Phases100–70%,70–35%,35–0%, four warned attacks and limited three-second physical wards that magic can bypass.
+- Violet Return Portal after boss350,12-second isolated cinematic, reduced-motion option; leads to world map and first available stage351.
+- National flags only after a true final boss defeat and completed stage. Save proof uses ISO3 and boss ID. Equipping never grants ownership.12-second J transformation with45-second activation-to-activation cooldown; J still controls the jetpack in space. Touch buttons mirror both functions.
+- Hoa Mộc Lan: explicitly legendary, original jade fantasy armor, ranged jade arrows. Thánh Gióng: explicitly legendary, iron horse,220px mounted charge in0.35s,40 damage once per target, bamboo protection. Clothing is not presented as a historical reconstruction.
+
+## Balance still under playtest
+
+HP formulas and hero12s/45s are from the prompt. Quotas12/15/18/20/15, caps4/4/5/5/4, ammo100/160, crates40 every4.5s, actor speeds/cooldowns, CHN hero20/.6s, VNM hero40/.8s, hero opening guard2s and dash geometry are provisional configuration. No old reward damage is reduced. Boss duration3–6min remains a balancing target, not a measured claim.
+
+## Honest access rules
+
+Normal mode requires completion of350, then each previous stage. China is the first release slice. The intended intermediate Japan/Korea/Mongolia campaigns are still planned, so Vietnam is available for review through `?test=all&earth=VNM` until that path is authored. Test links do not overwrite regular saves and do not fabricate permanent flags; defeat a boss to exercise its reward, or use the isolated art/hero room.
+
+193 other country campaigns and both polar regions are explicitly planned and cannot start, even in test-all mode. They need individual ecological/cultural research, distinct models, bosses, heroes, flags and gameplay validation. Polar rewards are seals, never flags. No territory extension is silently added to the195 count.
+
+## Integration points
+
+`earth-registry` owns stable geography/content IDs and sources; `earth-config` owns authored encounters and trial balance; `earth-save` migrates a separate Earth save. `earth-combat` and `earth-rewards` share existing damage/armor/weapon managers. `earth-renderer` and `earth-transition` paint native Canvas art. `earth-world-map` fetches geometry only on demand. Existing campaign/game/renderer/weapon/input modules use optional hooks, so old tests can load legacy modules alone.
+
+## Remaining roadmap
+
+1. Author and verify the remaining46 Asian campaigns before filling Africa/Europe/Americas/Oceania.
+2. Create/verify a unique guardian, hero and accurate flag for each country.
+3. Author10 Antarctic and10 Arctic encounters, correct ecosystem separation and seals.
+4. Measure endgame encounter lengths with all existing equipment; tune only new provisional values.
+5. Broader physical iPhone/Android checks and player review of the new cubic models.
+6. Final completion audit across351–1345. Registry generation alone never marks content complete.

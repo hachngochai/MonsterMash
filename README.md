@@ -1,3 +1,11 @@
+## 5.1.0 · Trái Đất Phục Hưng — bản nền chơi thử
+
+Bổ sung bản đồ thế giới có nguồn Natural Earth và danh mục195 đơn vị theo đặc tả, cùng cổng hồi quy sau boss350. Nội dung chơi thử được thiết kế thật cho Trung Quốc351–355 và Việt Nam376–380, với model khối vuông có khớp chuyển động,30 quái/biến thể mỗi nước, boss3pha, quốc kỳ và hóa thân J. Màn1–350 giữ nguyên.
+
+**193 chiến dịch và2 vùng cực còn đang phát triển.** Mốc1345 là lộ trình, không phải số màn đã hoàn thiện. Chi tiết tình trạng, chỉ số tạm và nguồn tham khảo: [Earth implementation](docs/earth-chronicles-implementation.md), [sources](assets/earth/SOURCES.md).
+
+Chạy `npm run dev`, mở `/?test=all&earth=VNM` để kiểm tra bản đồ và các màn mẫu. Test không ghi đè tiến độ bản chính. Phòng model: `tests/earth-art-preview.html`; cổng hồi quy: `tests/earth-transition-preview.html`.
+
 # Monster Mash — The Midnight Hunt
 
 Rebuild 22 (v5.0.1) của Monster Mash của KIO: 350 màn, 6 cốt truyện, Canvas 2D và bản đồ Three.js đóng gói trong repo. Không cần CDN hoặc cài package. Tiến độ màn, kỹ năng, vũ khí, kỷ lục và cài đặt lưu vĩnh viễn bằng localStorage trên trình duyệt hiện tại.

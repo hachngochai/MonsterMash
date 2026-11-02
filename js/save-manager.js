@@ -37,7 +37,7 @@
   function cosmicSnapshot(raw, completed, resume) {
     if (!MM.CosmicBalance || !MM.CosmicConfig) return {};
     const outer = record(raw) ? raw : {};
-    const maxLevel = MM.Campaign?.levels?.length || 350;
+    const maxLevel = Math.max(0,...(MM.Campaign?.levels||[]).map(level=>level.id)) || 350;
     const levels = (Array.isArray(completed) ? completed : Array.isArray(outer.completed) ? outer.completed : [])
       .filter(id => Number.isInteger(id) && id >= 1 && id <= maxLevel);
     const selected = Number.isInteger(resume) ? resume : Number.isInteger(outer.resume) ? outer.resume : 1;

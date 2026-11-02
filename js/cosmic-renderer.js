@@ -2,7 +2,7 @@
  * visible throughout tell/impact/recovery and never move with the camera. */
 (function(root){'use strict';const MM=root.MM=root.MM||{},TAU=Math.PI*2;
  const jetVisuals=new WeakMap(),clamp=(n,a,b)=>Math.max(a,Math.min(b,n));
- const suitActive=g=>!!g?.level?.cosmic&&MM.SaveManager?.unlocked(g,250)===true;
+ const suitActive=g=>!!(g?.level?.cosmic||g?.level?.earth)&&MM.SaveManager?.unlocked(g,250)===true;
  const ellipse=(c,x,y,rx,ry,fill,stroke)=>{c.beginPath();c.ellipse(x,y,Math.max(.1,rx),Math.max(.1,ry),0,0,TAU);if(fill){c.fillStyle=fill;c.fill();}if(stroke){c.strokeStyle=stroke;c.stroke();}};
  function line(c,points,color,width=2){c.beginPath();points.forEach(([x,y],i)=>i?c.lineTo(x,y):c.moveTo(x,y));c.strokeStyle=color;c.lineWidth=width;c.stroke();}
  function glow(c,x,y,r,color){const gr=c.createRadialGradient(x,y,0,x,y,r);gr.addColorStop(0,color);gr.addColorStop(1,'#00000000');ellipse(c,x,y,r,r,gr);}

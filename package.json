@@ -1,8 +1,8 @@
 {
   "name": "monster-mash",
-  "version": "5.0.1",
+  "version": "5.1.0",
   "private": true,
-  "description": "A 350-stage Canvas 2D monster hunting game across six story campaigns",
+  "description": "Monster Mash:350 legacy stages plus Earth Chronicles foundation with10 authored country playtest stages",
   "scripts": {
     "dev": "node scripts/serve.mjs",
     "build": "node scripts/build.mjs",

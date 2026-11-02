@@ -612,6 +612,8 @@
     }
   }
   if(cosmicBalance)levels.push(...cosmicBalance.levels);
+  const earth=root.MM?.EarthConfig;
+  if(earth){Object.assign(enemyTypes,earth.enemies,earth.bosses);worlds.push({id:35,name:'Trái Đất Phục Hưng',subtitle:'The Earth Chronicles · Nội dung chơi thử',color:'#a8c990',earth:true});levels.push(...earth.playableIds.map(earth.getLevel));}
   const difficultySettings = {
     story: { health: 7, spawnMultiplier: 1.2, speedMultiplier: 0.86, enemyHealthMultiplier: 0.9, warningTime: 1.35, damageMultiplier: 1, ammoMultiplier: 1.35, pressureMultiplier: 0.75 },
     normal: { health: 5, spawnMultiplier: 1, speedMultiplier: 1, enemyHealthMultiplier: 1, warningTime: 1.1, damageMultiplier: 1, ammoMultiplier: 1, pressureMultiplier: 1 },
@@ -620,6 +622,7 @@
 
   function getLevel(id) {
     const number = Number(id);
+    if(earth&&number>=351)return earth.getLevel(Math.trunc(number));
     const safeId = Number.isNaN(number) ? 1 : Math.max(1, Math.min(levels.length, Math.trunc(number)));
     return levels[safeId - 1];
   }
@@ -643,8 +646,8 @@
     return {
       x: side === -1 ? -50 : 1010,
       y: 438,
-      w: config.abyss || config.underwater || config.island || config.cosmic ? stats.w : boss ? (archetype === 'golem' ? 156 : archetype === 'werewolf' ? 80 : archetype === 'kong' ? 126 : archetype === 'dragon' ? 252 : archetype === 'chimera' ? 300 : Math.max(96, stats.w * 1.85)) : stats.w,
-      h: config.abyss || config.underwater || config.island || config.cosmic ? stats.h : boss ? (archetype === 'golem' ? 172 : archetype === 'werewolf' ? 108 : archetype === 'kong' ? 138 : archetype === 'dragon' ? 190 : archetype === 'chimera' ? 210 : Math.max(94, stats.h * 1.5)) : stats.h,
+      w: config.abyss || config.underwater || config.island || config.cosmic || config.earth ? stats.w : boss ? (archetype === 'golem' ? 156 : archetype === 'werewolf' ? 80 : archetype === 'kong' ? 126 : archetype === 'dragon' ? 252 : archetype === 'chimera' ? 300 : Math.max(96, stats.w * 1.85)) : stats.w,
+      h: config.abyss || config.underwater || config.island || config.cosmic || config.earth ? stats.h : boss ? (archetype === 'golem' ? 172 : archetype === 'werewolf' ? 108 : archetype === 'kong' ? 138 : archetype === 'dragon' ? 190 : archetype === 'chimera' ? 210 : Math.max(94, stats.h * 1.5)) : stats.h,
       dir: side === -1 ? 1 : -1,
       type: boss ? 'boss' : enemyType,
       archetype: archetype,
@@ -658,7 +661,7 @@
       maxHealth: health,
       speed: stats.speed * config.speedMultiplier * settings.speedMultiplier * (0.95 + random * 0.1) * (boss ? 0.74 : 1),
       score: boss ? 750 + config.world * 250 : stats.score,
-      damage: config.abyss || config.underwater || config.island || config.cosmic ? stats.damage : 1,
+      damage: config.abyss || config.underwater || config.island || config.cosmic || config.earth ? stats.damage : 1,
       phase: 'warning',
       warning: settings.warningTime + (boss ? 0.45 : 0),
       age: 0,
