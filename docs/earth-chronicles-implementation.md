@@ -5,6 +5,7 @@ This is the first implemented slice of the requested351–1345 roadmap. It is NO
 ## Authored and testable now
 
 - All1–350 legacy stage data, weapons, boss rewards and exact99/999/2000 essence values remain intact.
+- Returning from the Black Hole restores the original everyday hunter outfit on Earth. The unlocked astronaut suit and jetpack remain available in cosmic stages; flag hero transformations still return to the everyday outfit when they end.
 -195 stable ISO3 campaign records in the supplied order. IDs use351 +5*countryIndex.975 country stages and20 polar stages are reserved metadata, not generated filler gameplay.
 - A lazy-loaded world map from Natural Earth geometry and sourced country labels; region/continent filters, country list, search, small-country selection, zoom and separate neutral disputed-zone overlay. Data provenance and licenses live in `assets/earth/SOURCES.md`.
 - Real combat content for China351–355 and Vietnam376–380:30 design records per country,5–8 enemy roles per stage, code-native articulated cubic art and country scenery. Variants change appendages and attack behavior, not just color.
