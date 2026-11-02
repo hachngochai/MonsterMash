@@ -147,6 +147,7 @@
       MM.WeaponManager?.init(this);MM.SkillManager?.reset(this);MM.InputManager?.init(this);this.aimMode='ground';
       MM.CosmicCombat?.reset(this);MM.CosmicRewards?.reset(this);MM.EarthCombat?.reset(this);MM.EarthRewards?.reset(this);
       if(options.preserveVitals){this.player.health=oldHealth;this.player.maxHealth=oldMaxHealth;this.player.ammo=oldAmmo;if(oldStance&&this.cosmicRewards){Object.assign(this.cosmicRewards,{stance:oldStance,stanceGranted:oldBonusGranted,bonusActive:true});}}
+      if(this.level.earth)MM.EarthArt?.preloadLevel?.(this.level);
       if(this.level.cosmic&&MM.CosmicArt){this.cosmicLoading=true;MM.CosmicArt.loadRegion(this.level.region).finally(()=>{this.cosmicLoading=false;});}else this.cosmicLoading=false;
       if(carry&&!options.preserveVitals)this.player.ammo=Math.min(this.player.maxAmmo,oldAmmo+this.player.ammo);
       else if(retry&&this.checkpoint)this.player.ammo=clamp(this.checkpoint.ammo??this.player.ammo,0,this.player.maxAmmo);

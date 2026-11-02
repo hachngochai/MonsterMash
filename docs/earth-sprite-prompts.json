@@ -1,0 +1,565 @@
+{
+  "mode": "built-in image_gen",
+  "styleReference": "assets/sprites/abyss/minotaur.png",
+  "prompts": {
+    "boss-panda": "Use case: stylized-concept. ONE isolated full-body game creature sprite for Monster Mash 2D side-scroller. Reference is ONLY the rich faceted hand-painted low-poly game style, deep material shading, angular/cubic construction, beveled masses, strong dark outer contour and professional detail. Do not copy the reference character or axe. Subject: a huge FOUR-LEGGED JADE PANDA GUARDIAN boss, unmistakable giant panda anatomy, massive ivory and black fur body, round ears, real black eye patches, powerful short forelegs and broad paws, broad bear muzzle and visible nose, engraved jade shoulder/back armor with bronze fittings and controlled purple void light in tiny cracks, regal formidable stance, no crown or weapon. Facing RIGHT in near-side 3/4 view suitable for side-scrolling, entire anatomy, limbs, horns, wings, tail safely within frame with 8% transparent margin. Believable proportions and weight, richly shaded geometric planes and small material textures, upper-left warm key light with cooler shadow, premium stylized 3D-rendered/faceted illustration, readable at game scale. Keep angular/block-inspired cartoon identity but NEVER plain stacked rectangular cubes or Minecraft toy. Ground-neutral or stated airborne pose. No text, no flag, no label, no background, no scenery, no platform, no floor shadow, no particles outside body. Genuinely transparent alpha background. Single character only.",
+    "crab": "Use case: stylized-concept. ONE isolated full-body game creature sprite for Monster Mash 2D side-scroller. Reference is ONLY the rich faceted hand-painted low-poly game style, deep material shading, angular/cubic construction, beveled masses, strong dark outer contour and professional detail. Do not copy the reference character or axe. Subject: an armored RICE-FIELD FANTASY CRAB ordinary enemy, low broad rust-brown and mossy bronze carapace with layered plates and natural shell texture, eight properly jointed walking legs, two powerful asymmetrical open pincers with a true gripping notch, eyestalks, tiny fantasy jade metal reinforcements, believable crab anatomy. Facing RIGHT in near-side 3/4 view suitable for side-scrolling, entire anatomy, limbs, horns, wings, tail safely within frame with 8% transparent margin. Believable proportions and weight, richly shaded geometric planes and small material textures, upper-left warm key light with cooler shadow, premium stylized 3D-rendered/faceted illustration, readable at game scale. Keep angular/block-inspired cartoon identity but NEVER plain stacked rectangular cubes or Minecraft toy. Ground-neutral or stated airborne pose. No text, no flag, no label, no background, no scenery, no platform, no floor shadow, no particles outside body. Genuinely transparent alpha background. Single character only.",
+    "fish": "Use case: stylized-concept. ONE isolated full-body game creature sprite for Monster Mash 2D side-scroller. Reference is ONLY the rich faceted hand-painted low-poly game style, deep material shading, angular/cubic construction, beveled masses, strong dark outer contour and professional detail. Do not copy the reference character or axe. Subject: a SNAKEHEAD FISH WATER-SPIRIT ordinary enemy, long muscular blue-gray riverfish body, broad predatory snakehead-shaped skull and gaping toothy mouth, layered iridescent dark-teal scales, strong dorsal fin extending along the back, red-bronze fins, cream belly, dynamic small forward leaping pose; not shark or dolphin. Facing RIGHT in near-side 3/4 view suitable for side-scrolling, entire anatomy, limbs, horns, wings, tail safely within frame with 8% transparent margin. Believable proportions and weight, richly shaded geometric planes and small material textures, upper-left warm key light with cooler shadow, premium stylized 3D-rendered/faceted illustration, readable at game scale. Keep angular/block-inspired cartoon identity but NEVER plain stacked rectangular cubes or Minecraft toy. Ground-neutral or stated airborne pose. No text, no flag, no label, no background, no scenery, no platform, no floor shadow, no particles outside body. Genuinely transparent alpha background. Single character only.",
+    "firefly": "Use case: stylized-concept. ONE isolated full-body game creature sprite for Monster Mash 2D side-scroller. Reference is ONLY the rich faceted hand-painted low-poly game style, deep material shading, angular/cubic construction, beveled masses, strong dark outer contour and professional detail. Do not copy the reference character or axe. Subject: an EXPLOSIVE FANTASY FIREFLY ordinary enemy, anatomically recognizable firefly with dark forest-green segmented chitin armor, small jointed six legs, short antennae and translucent faceted wings, bright amber bioluminescent abdomen with a clearly shaded glasslike glowing core, airborne neutral flutter pose, no explosion effect. Facing RIGHT in near-side 3/4 view suitable for side-scrolling, entire anatomy, limbs, horns, wings, tail safely within frame with 8% transparent margin. Believable proportions and weight, richly shaded geometric planes and small material textures, upper-left warm key light with cooler shadow, premium stylized 3D-rendered/faceted illustration, readable at game scale. Keep angular/block-inspired cartoon identity but NEVER plain stacked rectangular cubes or Minecraft toy. Ground-neutral or stated airborne pose. No text, no flag, no label, no background, no scenery, no platform, no floor shadow, no particles outside body. Genuinely transparent alpha background. Single character only.",
+    "snake": "Use case: stylized-concept. ONE isolated full-body game creature sprite for Monster Mash 2D side-scroller. Reference is ONLY the rich faceted hand-painted low-poly game style, deep material shading, angular/cubic construction, beveled masses, strong dark outer contour and professional detail. Do not copy the reference character or axe. Subject: an aquatic THORNED WATER SERPENT ordinary enemy, believable long sinuous olive and dark-green scaled snake body with a thick muscular head, amber slit eyes, individual broad angular scales, ivory belly, a small row of crystal thorns on spine, head and neck raised forward, tail coiled behind but complete, not a dragon with legs. Facing RIGHT in near-side 3/4 view suitable for side-scrolling, entire anatomy, limbs, horns, wings, tail safely within frame with 8% transparent margin. Believable proportions and weight, richly shaded geometric planes and small material textures, upper-left warm key light with cooler shadow, premium stylized 3D-rendered/faceted illustration, readable at game scale. Keep angular/block-inspired cartoon identity but NEVER plain stacked rectangular cubes or Minecraft toy. Ground-neutral or stated airborne pose. No text, no flag, no label, no background, no scenery, no platform, no floor shadow, no particles outside body. Genuinely transparent alpha background. Single character only.",
+    "mud": "Use case: stylized-concept. ONE isolated full-body game creature sprite for Monster Mash 2D side-scroller. Reference is ONLY the rich faceted hand-painted low-poly game style, deep material shading, angular/cubic construction, beveled masses, strong dark outer contour and professional detail. Do not copy the reference character or axe. Subject: a SWAMP MUD ELEMENTAL ordinary enemy, squat semi-organic humanoid made from heavy wet brown clay and river silt, substantial asymmetrical arms, broad hunched shoulders, low stout legs, tactile cracked muddy crust and glossy moist crevices, reeds and a few small stones embedded in body, expressive faint amber eyes, no rectangular robot panels. Facing RIGHT in near-side 3/4 view suitable for side-scrolling, entire anatomy, limbs, horns, wings, tail safely within frame with 8% transparent margin. Believable proportions and weight, richly shaded geometric planes and small material textures, upper-left warm key light with cooler shadow, premium stylized 3D-rendered/faceted illustration, readable at game scale. Keep angular/block-inspired cartoon identity but NEVER plain stacked rectangular cubes or Minecraft toy. Ground-neutral or stated airborne pose. No text, no flag, no label, no background, no scenery, no platform, no floor shadow, no particles outside body. Genuinely transparent alpha background. Single character only.",
+    "treant": "Use case: stylized-concept. Asset: ONE isolated complete ordinary-enemy sprite for Monster Mash 2D side-scrolling game. The image reference is ONLY for professional rich faceted low-poly hand-painted shading, dark clean silhouette edge, angular/cubic cartoon identity and surface detail; do not copy the minotaur or weapon. Subject: a BAMBOO TREANT ordinary enemy, tall lean living bamboo humanoid, bundled cylindrical but faceted bamboo stems for torso and jointed arms, woody knuckles and roots for broad feet, expressive carved wooden face, layered narrow bamboo leaves sprouting from shoulders, believable organic plant anatomy, natural tan-green bamboo with dark fibrous bark creases. Facing RIGHT, near-side three-quarter view. Whole body with separated limbs and all wing, horn and tail tips in frame, 8% empty transparent margin. Readable silhouette at small game size, believable anatomy and material weight, upper-left warm key light and cool shaded faces, richly varied angular planes. No simple cuboid toy, no Minecraft voxel model, no large uniform flat rectangular panels. Neutral walking-ready or stated airborne pose. No text, no flag, no scenery, no platform, no floor, no cast-shadow ellipse, no additional characters or detached particles. Truly transparent alpha background, sharp unblurred body edges.",
+    "bat": "Use case: stylized-concept. Asset: ONE isolated complete ordinary-enemy sprite for Monster Mash 2D side-scrolling game. The image reference is ONLY for professional rich faceted low-poly hand-painted shading, dark clean silhouette edge, angular/cubic cartoon identity and surface detail; do not copy the minotaur or weapon. Subject: a FOREST FANTASY BAT ordinary enemy, small dark brown and charcoal furred mammal, large folded-then-spread leathery wings with visible jointed finger bones and reddish membranes, alert ears and sharp little muzzle, both wings inside frame, hovering neutral pose, believable bat anatomy. Facing RIGHT, near-side three-quarter view. Whole body with separated limbs and all wing, horn and tail tips in frame, 8% empty transparent margin. Readable silhouette at small game size, believable anatomy and material weight, upper-left warm key light and cool shaded faces, richly varied angular planes. No simple cuboid toy, no Minecraft voxel model, no large uniform flat rectangular panels. Neutral walking-ready or stated airborne pose. No text, no flag, no scenery, no platform, no floor, no cast-shadow ellipse, no additional characters or detached particles. Truly transparent alpha background, sharp unblurred body edges.",
+    "beetle": "Use case: stylized-concept. Asset: ONE isolated complete ordinary-enemy sprite for Monster Mash 2D side-scrolling game. The image reference is ONLY for professional rich faceted low-poly hand-painted shading, dark clean silhouette edge, angular/cubic cartoon identity and surface detail; do not copy the minotaur or weapon. Subject: a SAWBLADE BAMBOO BEETLE ordinary enemy, low six-legged insect, hard glossy dark emerald segmented wing cases, powerful angular mandibles and saw-toothed chitin forelimbs, lime shell rim, articulated tibia and tarsus, anatomically recognizable beetle, grounded ready-to-dash stance. Facing RIGHT, near-side three-quarter view. Whole body with separated limbs and all wing, horn and tail tips in frame, 8% empty transparent margin. Readable silhouette at small game size, believable anatomy and material weight, upper-left warm key light and cool shaded faces, richly varied angular planes. No simple cuboid toy, no Minecraft voxel model, no large uniform flat rectangular panels. Neutral walking-ready or stated airborne pose. No text, no flag, no scenery, no platform, no floor, no cast-shadow ellipse, no additional characters or detached particles. Truly transparent alpha background, sharp unblurred body edges.",
+    "scarab": "Use case: stylized-concept. Asset: ONE isolated complete ordinary-enemy sprite for Monster Mash 2D side-scrolling game. The image reference is ONLY for professional rich faceted low-poly hand-painted shading, dark clean silhouette edge, angular/cubic cartoon identity and surface detail; do not copy the minotaur or weapon. Subject: a MOUNTAIN ARMORED SCARAB ordinary enemy, heavy low six-legged beetle with broad ash-gray mineral chitin shell in stacked plates, blue-green crystal seams, thick defensive forelegs, ridged ivory mandibles, compact protruding head, realistic insect articulation and believable carapace volume. Facing RIGHT, near-side three-quarter view. Whole body with separated limbs and all wing, horn and tail tips in frame, 8% empty transparent margin. Readable silhouette at small game size, believable anatomy and material weight, upper-left warm key light and cool shaded faces, richly varied angular planes. No simple cuboid toy, no Minecraft voxel model, no large uniform flat rectangular panels. Neutral walking-ready or stated airborne pose. No text, no flag, no scenery, no platform, no floor, no cast-shadow ellipse, no additional characters or detached particles. Truly transparent alpha background, sharp unblurred body edges.",
+    "wisp": "Use case: stylized-concept. Asset: ONE isolated complete ordinary-enemy sprite for Monster Mash 2D side-scrolling game. The image reference is ONLY for professional rich faceted low-poly hand-painted shading, dark clean silhouette edge, angular/cubic cartoon identity and surface detail; do not copy the minotaur or weapon. Subject: a MOUNTAIN MIST SPIRIT ordinary enemy, a coherent semi-transparent pearl-gray and pale-sage ghostlike spirit body, elongated humanoid flowing mist torso with an expressive narrow ancient masklike face, luminous pale turquoise eyes, wispy curled tail instead of legs, structured shaded angular vapor planes, no separate particle cloud or rectangular panels. Facing RIGHT, near-side three-quarter view. Whole body with separated limbs and all wing, horn and tail tips in frame, 8% empty transparent margin. Readable silhouette at small game size, believable anatomy and material weight, upper-left warm key light and cool shaded faces, richly varied angular planes. No simple cuboid toy, no Minecraft voxel model, no large uniform flat rectangular panels. Neutral walking-ready or stated airborne pose. No text, no flag, no scenery, no platform, no floor, no cast-shadow ellipse, no additional characters or detached particles. Truly transparent alpha background, sharp unblurred body edges.",
+    "stoneSnake": "Use case: stylized-concept. Asset: ONE isolated complete ordinary-enemy sprite for Monster Mash 2D side-scrolling game. The image reference is ONLY for professional rich faceted low-poly hand-painted shading, dark clean silhouette edge, angular/cubic cartoon identity and surface detail; do not copy the minotaur or weapon. Subject: an ANCIENT ROCK SERPENT ordinary enemy, long sinuous serpent made of articulated interlocking weathered stone scales, broad strong head with real snake muzzle, bronze slit eyes, ivory underside, backward angled low crystal spine, raised head with coiled tail fully visible, granular slate-gray rock faces, not a chain of detached cubes. Facing RIGHT, near-side three-quarter view. Whole body with separated limbs and all wing, horn and tail tips in frame, 8% empty transparent margin. Readable silhouette at small game size, believable anatomy and material weight, upper-left warm key light and cool shaded faces, richly varied angular planes. No simple cuboid toy, no Minecraft voxel model, no large uniform flat rectangular panels. Neutral walking-ready or stated airborne pose. No text, no flag, no scenery, no platform, no floor, no cast-shadow ellipse, no additional characters or detached particles. Truly transparent alpha background, sharp unblurred body edges.",
+    "wind": "Use case: stylized-concept. Asset: ONE isolated complete ordinary-enemy sprite for Monster Mash 2D side-scrolling game. The image reference is ONLY for professional rich faceted low-poly hand-painted shading, dark clean silhouette edge, angular/cubic cartoon identity and surface detail; do not copy the minotaur or weapon. Subject: a FOREST AND MOUNTAIN WIND ELEMENTAL ordinary enemy, solid readable spiraling pale celadon wind body shaped like a little storm beast, a sharp expressive glowing-eyed face framed by curved angular gust ribbons, a few embedded leaves and stone splinters giving scale, tapered swirling tail instead of feet, volumetric translucent planes with faceted highlights; not disconnected horizontal bars. Facing RIGHT, near-side three-quarter view. Whole body with separated limbs and all wing, horn and tail tips in frame, 8% empty transparent margin. Readable silhouette at small game size, believable anatomy and material weight, upper-left warm key light and cool shaded faces, richly varied angular planes. No simple cuboid toy, no Minecraft voxel model, no large uniform flat rectangular panels. Neutral walking-ready or stated airborne pose. No text, no flag, no scenery, no platform, no floor, no cast-shadow ellipse, no additional characters or detached particles. Truly transparent alpha background, sharp unblurred body edges.",
+    "guardian": "Use case: stylized-concept. Asset: ONE isolated complete ordinary-enemy sprite for Monster Mash 2D side-scrolling game. The image reference is ONLY for professional rich faceted low-poly hand-painted shading, dark clean silhouette edge, angular/cubic cartoon identity and surface detail; do not copy the minotaur or weapon. Subject: a CLOUD MOUNTAIN GUARDIAN ordinary enemy, a humanoid fantasy warrior constructed from ancient weathered stone and bronze armor, convincing shoulders waist elbows articulated hands knees and broad feet, angular stone face with luminous pale jade eyes, layered shoulder guards and engraved geometric breastplate, imposing grounded fighting posture, no human ethnicity and no weapon. Facing RIGHT, near-side three-quarter view. Whole body with separated limbs and all wing, horn and tail tips in frame, 8% empty transparent margin. Readable silhouette at small game size, believable anatomy and material weight, upper-left warm key light and cool shaded faces, richly varied angular planes. No simple cuboid toy, no Minecraft voxel model, no large uniform flat rectangular panels. Neutral walking-ready or stated airborne pose. No text, no flag, no scenery, no platform, no floor, no cast-shadow ellipse, no additional characters or detached particles. Truly transparent alpha background, sharp unblurred body edges.",
+    "bird": "Use case: stylized-concept. Asset: ONE isolated complete ordinary-enemy sprite for Monster Mash 2D side-scrolling game. The image reference is ONLY for professional rich faceted low-poly hand-painted shading, dark clean silhouette edge, angular/cubic cartoon identity and surface detail; do not copy the minotaur or weapon. Subject: a BRONZE SPIRIT BIRD ordinary enemy, elegant sharp-beaked bird with articulated broad wings made of overlapping carved bronze feathers, natural bird body and neck, long stylized tail feathers, warm aged bronze and turquoise patina, ivory feather edges and faint amber eyes, airborne attack-ready pose, no flags or religious insignia. Facing RIGHT, near-side three-quarter view. Whole body with separated limbs and all wing, horn and tail tips in frame, 8% empty transparent margin. Readable silhouette at small game size, believable anatomy and material weight, upper-left warm key light and cool shaded faces, richly varied angular planes. No simple cuboid toy, no Minecraft voxel model, no large uniform flat rectangular panels. Neutral walking-ready or stated airborne pose. No text, no flag, no scenery, no platform, no floor, no cast-shadow ellipse, no additional characters or detached particles. Truly transparent alpha background, sharp unblurred body edges.",
+    "sprout": "Use case: stylized-concept. Asset: ONE isolated complete ordinary-enemy sprite for Monster Mash 2D side-scrolling game. The image reference is ONLY for professional rich faceted low-poly hand-painted shading, dark clean silhouette edge, angular/cubic cartoon identity and surface detail; do not copy the minotaur or weapon. Subject: an EXPLOSIVE BAMBOO SHOOT ordinary enemy, living young bamboo plant creature, pointed layered golden-green bamboo shoot with overlapping husk scales, compact root feet emerging below, two small leaf arms, an expressive face nestled in the husk, organic plant proportions and strong faceted material, no explosion. Facing RIGHT, near-side three-quarter view. Whole body with separated limbs and all wing, horn and tail tips in frame, 8% empty transparent margin. Readable silhouette at small game size, believable anatomy and material weight, upper-left warm key light and cool shaded faces, richly varied angular planes. No simple cuboid toy, no Minecraft voxel model, no large uniform flat rectangular panels. Neutral walking-ready or stated airborne pose. No text, no flag, no scenery, no platform, no floor, no cast-shadow ellipse, no additional characters or detached particles. Truly transparent alpha background, sharp unblurred body edges.",
+    "drum": "Use case: stylized-concept. Asset: ONE isolated complete ordinary-enemy sprite for Monster Mash 2D side-scrolling game. The image reference is ONLY for professional rich faceted low-poly hand-painted shading, dark clean silhouette edge, angular/cubic cartoon identity and surface detail; do not copy the minotaur or weapon. Subject: a BRONZE DRUM GUARDIAN ordinary enemy, an original fantasy bronze barrel drum come alive with short articulated stone arms and stocky rooted legs, deep cylindrical body with real drum skin and layered bevelled rims, subtle abstract concentric geometric bands, two glowing amber eyes in the body, antique copper-brown patina, no reproduction of any sacred real artifact, no label. Facing RIGHT, near-side three-quarter view. Whole body with separated limbs and all wing, horn and tail tips in frame, 8% empty transparent margin. Readable silhouette at small game size, believable anatomy and material weight, upper-left warm key light and cool shaded faces, richly varied angular planes. No simple cuboid toy, no Minecraft voxel model, no large uniform flat rectangular panels. Neutral walking-ready or stated airborne pose. No text, no flag, no scenery, no platform, no floor, no cast-shadow ellipse, no additional characters or detached particles. Truly transparent alpha background, sharp unblurred body edges.",
+    "golem": "Use case: stylized-concept. Asset: ONE isolated complete ordinary-enemy sprite for Monster Mash 2D side-scrolling game. The image reference is ONLY for professional rich faceted low-poly hand-painted shading, dark clean silhouette edge, angular/cubic cartoon identity and surface detail; do not copy the minotaur or weapon. Subject: a FIVE-COLOR MOUNTAIN STONE GOLEM ordinary enemy, broad humanoid rocky body with a real articulated shoulder/elbow/hip/knee construction, craggy granite slabs form muscles instead of stacked cubes, asymmetrical hand-carved breastplate, subtle veins of jade amber and pale quartz, amber eyes beneath heavy brow, huge hands and weighty feet, no weapon. Facing RIGHT, near-side three-quarter view. Whole body with separated limbs and all wing, horn and tail tips in frame, 8% empty transparent margin. Readable silhouette at small game size, believable anatomy and material weight, upper-left warm key light and cool shaded faces, richly varied angular planes. No simple cuboid toy, no Minecraft voxel model, no large uniform flat rectangular panels. Neutral walking-ready or stated airborne pose. No text, no flag, no scenery, no platform, no floor, no cast-shadow ellipse, no additional characters or detached particles. Truly transparent alpha background, sharp unblurred body edges.",
+    "water": "Use case: stylized-concept. Asset: ONE isolated complete ordinary-enemy sprite for Monster Mash 2D side-scrolling game. The image reference is ONLY for professional rich faceted low-poly hand-painted shading, dark clean silhouette edge, angular/cubic cartoon identity and surface detail; do not copy the minotaur or weapon. Subject: a RIVER WATER ELEMENTAL ordinary enemy, a powerful small semi-humanoid being sculpted from clear blue-green river water, a substantial flowing torso with two heavy wave-shaped arms, expressive angular face and pale glowing eyes, tapered crest on head, lower body a coiling continuous wave with foam bevels, water refraction and faceted reflective surfaces, no disconnected droplets. Facing RIGHT, near-side three-quarter view. Whole body with separated limbs and all wing, horn and tail tips in frame, 8% empty transparent margin. Readable silhouette at small game size, believable anatomy and material weight, upper-left warm key light and cool shaded faces, richly varied angular planes. No simple cuboid toy, no Minecraft voxel model, no large uniform flat rectangular panels. Neutral walking-ready or stated airborne pose. No text, no flag, no scenery, no platform, no floor, no cast-shadow ellipse, no additional characters or detached particles. Truly transparent alpha background, sharp unblurred body edges.",
+    "goat": "Use case: stylized-concept. Asset: ONE isolated complete ordinary-enemy sprite for Monster Mash 2D side-scrolling game. The image reference is ONLY for professional rich faceted low-poly hand-painted shading, dark clean silhouette edge, angular/cubic cartoon identity and surface detail; do not copy the minotaur or weapon. Subject: a ROCK MOUNTAIN GOAT spirit ordinary enemy, anatomically convincing agile four-legged mountain goat, strong chest and shoulders, cream-gray short angular fur, slightly curved ridged horns, dark muzzle and split hooves, rocky natural armor plates sparsely on shoulders and lower legs, head lowered slightly in a ramming-ready pose, no weapon. Facing RIGHT, near-side three-quarter view. Whole body with separated limbs and all wing, horn and tail tips in frame, 8% empty transparent margin. Readable silhouette at small game size, believable anatomy and material weight, upper-left warm key light and cool shaded faces, richly varied angular planes. No simple cuboid toy, no Minecraft voxel model, no large uniform flat rectangular panels. Neutral walking-ready or stated airborne pose. No text, no flag, no scenery, no platform, no floor, no cast-shadow ellipse, no additional characters or detached particles. Truly transparent alpha background, sharp unblurred body edges.",
+    "phoenix": "Use case: stylized-concept. Asset: ONE isolated complete ordinary-enemy sprite for Monster Mash 2D side-scrolling game. The image reference is ONLY for professional rich faceted low-poly hand-painted shading, dark clean silhouette edge, angular/cubic cartoon identity and surface detail; do not copy the minotaur or weapon. Subject: a RICE-FIRE SPIRIT BIRD ordinary enemy, slender fiery bird with convincing bird skull and hooked beak, sweeping layered bronze-orange and dark crimson feathers with amber molten edges, wings raised in neutral midflight and long split tail feathers, visible feather volume not an abstract flame blob, controlled glow contained near body. Facing RIGHT, near-side three-quarter view. Whole body with separated limbs and all wing, horn and tail tips in frame, 8% empty transparent margin. Readable silhouette at small game size, believable anatomy and material weight, upper-left warm key light and cool shaded faces, richly varied angular planes. No simple cuboid toy, no Minecraft voxel model, no large uniform flat rectangular panels. Neutral walking-ready or stated airborne pose. No text, no flag, no scenery, no platform, no floor, no cast-shadow ellipse, no additional characters or detached particles. Truly transparent alpha background, sharp unblurred body edges.",
+    "eagle": "Use case: stylized-concept. Asset: ONE isolated complete ordinary-enemy sprite for Monster Mash 2D side-scrolling game. The image reference is ONLY for professional rich faceted low-poly hand-painted shading, dark clean silhouette edge, angular/cubic cartoon identity and surface detail; do not copy the minotaur or weapon. Subject: a CLOUD EAGLE ordinary enemy, powerful brown and ivory raptor with hooked golden beak, piercing amber eyes, layered individually faceted broad feathers, strong talons, wings partly spread for an attack glide but full wings inside frame, believable bird anatomy, subtle jade geometric talon cuffs. Facing RIGHT, near-side three-quarter view. Whole body with separated limbs and all wing, horn and tail tips in frame, 8% empty transparent margin. Readable silhouette at small game size, believable anatomy and material weight, upper-left warm key light and cool shaded faces, richly varied angular planes. No simple cuboid toy, no Minecraft voxel model, no large uniform flat rectangular panels. Neutral walking-ready or stated airborne pose. No text, no flag, no scenery, no platform, no floor, no cast-shadow ellipse, no additional characters or detached particles. Truly transparent alpha background, sharp unblurred body edges.",
+    "tree": "Use case: stylized-concept. Asset: ONE isolated complete ordinary-enemy sprite for Monster Mash 2D side-scrolling game. The image reference is ONLY for professional rich faceted low-poly hand-painted shading, dark clean silhouette edge, angular/cubic cartoon identity and surface detail; do not copy the minotaur or weapon. Subject: an ANCIENT TREE WARDEN ordinary enemy, massive broad-shouldered humanoid made of gnarled dark oak-like wood and twisted roots, articulated limbs with heavy clawlike wooden fingers, wide rooted feet, stern face carved naturally in trunk bark, deeply shaded bark and green moss, a branching crown of living leaves, organic silhouette rather than a box robot. Facing RIGHT, near-side three-quarter view. Whole body with separated limbs and all wing, horn and tail tips in frame, 8% empty transparent margin. Readable silhouette at small game size, believable anatomy and material weight, upper-left warm key light and cool shaded faces, richly varied angular planes. No simple cuboid toy, no Minecraft voxel model, no large uniform flat rectangular panels. Neutral walking-ready or stated airborne pose. No text, no flag, no scenery, no platform, no floor, no cast-shadow ellipse, no additional characters or detached particles. Truly transparent alpha background, sharp unblurred body edges.",
+    "shadow": "Use case: stylized-concept. Asset: ONE isolated complete ordinary-enemy sprite for Monster Mash 2D side-scrolling game. The image reference is ONLY for professional rich faceted low-poly hand-painted shading, dark clean silhouette edge, angular/cubic cartoon identity and surface detail; do not copy the minotaur or weapon. Subject: a VOID SHADOW STALKER ordinary enemy, a compact predatory spectral humanoid wrapped in layered dark violet angular shadow fabric, lean articulated arms and clawlike hands emerging from an asymmetric hooded body, pale purple eyes in dark faceted mask, a few connected tapering shadow tendrils, coherent full character silhouette, subtle void seams, no background smoke cloud. Facing RIGHT, near-side three-quarter view. Whole body with separated limbs and all wing, horn and tail tips in frame, 8% empty transparent margin. Readable silhouette at small game size, believable anatomy and material weight, upper-left warm key light and cool shaded faces, richly varied angular planes. No simple cuboid toy, no Minecraft voxel model, no large uniform flat rectangular panels. Neutral walking-ready or stated airborne pose. No text, no flag, no scenery, no platform, no floor, no cast-shadow ellipse, no additional characters or detached particles. Truly transparent alpha background, sharp unblurred body edges.",
+    "crane": "Use case: stylized-concept. Asset: ONE isolated complete ordinary-enemy sprite for Monster Mash 2D side-scrolling game. The image reference is ONLY for professional rich faceted low-poly hand-painted shading, dark clean silhouette edge, angular/cubic cartoon identity and surface detail; do not copy the minotaur or weapon. Subject: a WHITE CLOUD CRANE spirit ordinary enemy, graceful white and charcoal crane with long neck and long slender legs tucked safely below body in a neutral glide, small red crown spot and dark pointed beak, broad white wings with layered black flight feather tips, convincing light avian anatomy, no huge armor. Facing RIGHT, near-side three-quarter view. Whole body with separated limbs and all wing, horn and tail tips in frame, 8% empty transparent margin. Readable silhouette at small game size, believable anatomy and material weight, upper-left warm key light and cool shaded faces, richly varied angular planes. No simple cuboid toy, no Minecraft voxel model, no large uniform flat rectangular panels. Neutral walking-ready or stated airborne pose. No text, no flag, no scenery, no platform, no floor, no cast-shadow ellipse, no additional characters or detached particles. Truly transparent alpha background, sharp unblurred body edges.",
+    "moth": "Use case: stylized-concept. Asset: ONE isolated complete ordinary-enemy sprite for Monster Mash 2D side-scrolling game. The image reference is ONLY for professional rich faceted low-poly hand-painted shading, dark clean silhouette edge, angular/cubic cartoon identity and surface detail; do not copy the minotaur or weapon. Subject: a JADE NIGHT MOTH ordinary enemy, a large believable moth with plush tan-brown thorax, six delicate articulated legs, two feathery antennae and broad softly scalloped faceted pale-jade and cream wings with deep natural eye spots, hovering, both wings fully visible, delicate material shading but chunky readable silhouette. Facing RIGHT, near-side three-quarter view. Whole body with separated limbs and all wing, horn and tail tips in frame, 8% empty transparent margin. Readable silhouette at small game size, believable anatomy and material weight, upper-left warm key light and cool shaded faces, richly varied angular planes. No simple cuboid toy, no Minecraft voxel model, no large uniform flat rectangular panels. Neutral walking-ready or stated airborne pose. No text, no flag, no scenery, no platform, no floor, no cast-shadow ellipse, no additional characters or detached particles. Truly transparent alpha background, sharp unblurred body edges.",
+    "crystal": "Use case: stylized-concept. Asset: ONE isolated complete ordinary-enemy sprite for Monster Mash 2D side-scrolling game. The image reference is ONLY for professional rich faceted low-poly hand-painted shading, dark clean silhouette edge, angular/cubic cartoon identity and surface detail; do not copy the minotaur or weapon. Subject: a LIVING VOID CRYSTAL ordinary enemy, a coherent cluster of intergrown amethyst and jade mineral shards in a sturdy little creature shape, substantial central crystal core with small luminous eyes, sharply faceted plates, articulated rocky feet and asymmetrical forearms, believable crystalline refraction, color mostly violet-indigo with pale jade accents, not floating disconnected cubes. Facing RIGHT, near-side three-quarter view. Whole body with separated limbs and all wing, horn and tail tips in frame, 8% empty transparent margin. Readable silhouette at small game size, believable anatomy and material weight, upper-left warm key light and cool shaded faces, richly varied angular planes. No simple cuboid toy, no Minecraft voxel model, no large uniform flat rectangular panels. Neutral walking-ready or stated airborne pose. No text, no flag, no scenery, no platform, no floor, no cast-shadow ellipse, no additional characters or detached particles. Truly transparent alpha background, sharp unblurred body edges.",
+    "terrace": "Use case: stylized-concept. Asset: ONE isolated complete ordinary-enemy sprite for Monster Mash 2D side-scrolling game. The image reference is ONLY for professional rich faceted low-poly hand-painted shading, dark clean silhouette edge, angular/cubic cartoon identity and surface detail; do not copy the minotaur or weapon. Subject: a TERRACED MOUNTAIN WARDEN ordinary enemy, squat walking living rock creature shaped from layered ledges of weathered mountain stone, substantial shoulders and powerful four knuckle-like limbs, grassy ledges and tiny tufted rice-like plants along back, stern luminous jade eyes below heavy crag brow, real geological volume, no literal buildings or rectangular tower stack. Facing RIGHT, near-side three-quarter view. Whole body with separated limbs and all wing, horn and tail tips in frame, 8% empty transparent margin. Readable silhouette at small game size, believable anatomy and material weight, upper-left warm key light and cool shaded faces, richly varied angular planes. No simple cuboid toy, no Minecraft voxel model, no large uniform flat rectangular panels. Neutral walking-ready or stated airborne pose. No text, no flag, no scenery, no platform, no floor, no cast-shadow ellipse, no additional characters or detached particles. Truly transparent alpha background, sharp unblurred body edges.",
+    "lantern": "Use case: stylized-concept. Asset: ONE isolated complete ordinary-enemy sprite for Monster Mash 2D side-scrolling game. The image reference is ONLY for professional rich faceted low-poly hand-painted shading, dark clean silhouette edge, angular/cubic cartoon identity and surface detail; do not copy the minotaur or weapon. Subject: a FLOATING JADE LANTERN spirit ordinary enemy, original fantasy hanging lantern made of carved dark aged wood and bronze corners with translucent celadon glass panels and a warm glowing amber core, an expressive spectral face within glass, curved eaves, braided hanging loop and short red tassels, convincing constructed object volume, no square plain cardboard box, no text. Facing RIGHT, near-side three-quarter view. Whole body with separated limbs and all wing, horn and tail tips in frame, 8% empty transparent margin. Readable silhouette at small game size, believable anatomy and material weight, upper-left warm key light and cool shaded faces, richly varied angular planes. No simple cuboid toy, no Minecraft voxel model, no large uniform flat rectangular panels. Neutral walking-ready or stated airborne pose. No text, no flag, no scenery, no platform, no floor, no cast-shadow ellipse, no additional characters or detached particles. Truly transparent alpha background, sharp unblurred body edges.",
+    "panda": "Use case: stylized-concept. Asset: ONE isolated complete ordinary-enemy sprite for Monster Mash 2D side-scrolling game. The image reference is ONLY for professional rich faceted low-poly hand-painted shading, dark clean silhouette edge, angular/cubic cartoon identity and surface detail; do not copy the minotaur or weapon. Subject: a small JADE FOREST PANDA guardian ordinary enemy, natural four-legged giant-panda anatomy, ivory fluffy angular fur, black ears eye patches and strong black limbs, visible rounded bear muzzle and dark nose, modest single jade shoulder guard and bamboo harness, playful but combative alert low stance, substantially less armor and no huge crest compared with a boss. Facing RIGHT, near-side three-quarter view. Whole body with separated limbs and all wing, horn and tail tips in frame, 8% empty transparent margin. Readable silhouette at small game size, believable anatomy and material weight, upper-left warm key light and cool shaded faces, richly varied angular planes. No simple cuboid toy, no Minecraft voxel model, no large uniform flat rectangular panels. Neutral walking-ready or stated airborne pose. No text, no flag, no scenery, no platform, no floor, no cast-shadow ellipse, no additional characters or detached particles. Truly transparent alpha background, sharp unblurred body edges.",
+    "riverOtter": "Use case: stylized-concept. Asset: ONE isolated complete ordinary-enemy sprite for Monster Mash 2D side-scrolling game. The image reference is ONLY for professional rich faceted low-poly hand-painted shading, dark clean silhouette edge, angular/cubic cartoon identity and surface detail; do not copy the minotaur or weapon. Subject: a RIVER OTTER spirit ordinary enemy, recognizably sleek four-legged otter with long muscular torso, short webbed clawed paws, broad tapered tail, small rounded ears, cream throat and cheeks, dark wet walnut-brown fur with clear angular tufts, whiskered intelligent face and a single small jade neck charm, not a goat or bear. Facing RIGHT, near-side three-quarter view. Whole body with separated limbs and all wing, horn and tail tips in frame, 8% empty transparent margin. Readable silhouette at small game size, believable anatomy and material weight, upper-left warm key light and cool shaded faces, richly varied angular planes. No simple cuboid toy, no Minecraft voxel model, no large uniform flat rectangular panels. Neutral walking-ready or stated airborne pose. No text, no flag, no scenery, no platform, no floor, no cast-shadow ellipse, no additional characters or detached particles. Truly transparent alpha background, sharp unblurred body edges.",
+    "turtle": "Use case: stylized-concept. Asset: ONE isolated complete ordinary-enemy sprite for Monster Mash 2D side-scrolling game. The image reference is ONLY for professional rich faceted low-poly hand-painted shading, dark clean silhouette edge, angular/cubic cartoon identity and surface detail; do not copy the minotaur or weapon. Subject: an ARMORED RIVER TURTLE spirit ordinary enemy, a low believable turtle with thick domed moss-green shell divided into intricately shaded hexagonal scutes, sturdy four scaled legs with blunt claws, elongated alert head and short tail, brown and slate-green skin with bronze protective edge on shell, complete anatomy side view. Facing RIGHT, near-side three-quarter view. Whole body with separated limbs and all wing, horn and tail tips in frame, 8% empty transparent margin. Readable silhouette at small game size, believable anatomy and material weight, upper-left warm key light and cool shaded faces, richly varied angular planes. No simple cuboid toy, no Minecraft voxel model, no large uniform flat rectangular panels. Neutral walking-ready or stated airborne pose. No text, no flag, no scenery, no platform, no floor, no cast-shadow ellipse, no additional characters or detached particles. Truly transparent alpha background, sharp unblurred body edges.",
+    "scroll": "Use case: stylized-concept. Asset: ONE isolated complete ordinary-enemy sprite for Monster Mash 2D side-scrolling game. The image reference is ONLY for professional rich faceted low-poly hand-painted shading, dark clean silhouette edge, angular/cubic cartoon identity and surface detail; do not copy the minotaur or weapon. Subject: a LIVING ANCIENT SCROLL spirit ordinary enemy, curled ivory parchment body with dark carved wooden rollers, curling parchment edges become expressive arms, an original simple glowing abstract face in faint jade ink, short ribbonlike legs, visible fibrous paper, modest bronze fasteners and several abstract brushstroke motifs without readable writing, no letters or text. Facing RIGHT, near-side three-quarter view. Whole body with separated limbs and all wing, horn and tail tips in frame, 8% empty transparent margin. Readable silhouette at small game size, believable anatomy and material weight, upper-left warm key light and cool shaded faces, richly varied angular planes. No simple cuboid toy, no Minecraft voxel model, no large uniform flat rectangular panels. Neutral walking-ready or stated airborne pose. No text, no flag, no scenery, no platform, no floor, no cast-shadow ellipse, no additional characters or detached particles. Truly transparent alpha background, sharp unblurred body edges.",
+    "bambooRat": "Use case: stylized-concept. Asset: ONE isolated complete ordinary-enemy sprite for Monster Mash 2D side-scrolling game. The image reference is ONLY for professional rich faceted low-poly hand-painted shading, dark clean silhouette edge, angular/cubic cartoon identity and surface detail; do not copy the minotaur or weapon. Subject: a BAMBOO RAT spirit ordinary enemy, chunky short-legged rodent with rounded ears, blunt snout, two obvious ivory incisors, small grasping forepaws and a long nearly bare flexible tail, warm gray-brown coarse faceted fur, a few bamboo leaf scraps and a tiny bamboo shoulder pad, believable rodent anatomy, not a horned beast. Facing RIGHT, near-side three-quarter view. Whole body with separated limbs and all wing, horn and tail tips in frame, 8% empty transparent margin. Readable silhouette at small game size, believable anatomy and material weight, upper-left warm key light and cool shaded faces, richly varied angular planes. No simple cuboid toy, no Minecraft voxel model, no large uniform flat rectangular panels. Neutral walking-ready or stated airborne pose. No text, no flag, no scenery, no platform, no floor, no cast-shadow ellipse, no additional characters or detached particles. Truly transparent alpha background, sharp unblurred body edges.",
+    "koi": "Use case: stylized-concept. Asset: ONE isolated complete ordinary-enemy sprite for Monster Mash 2D side-scrolling game. The image reference is ONLY for professional rich faceted low-poly hand-painted shading, dark clean silhouette edge, angular/cubic cartoon identity and surface detail; do not copy the minotaur or weapon. Subject: a WATER-SPIRIT KOI ordinary enemy, recognizable elegant carp with long orange-white and dark blue patterned faceted scales, visible carp barbels at mouth, large flowing red-gold tail and pectoral fins, broad strong body in a forward swimming arc, luminous pale turquoise eyes, not a shark or snakehead fish. Facing RIGHT, near-side three-quarter view. Whole body with separated limbs and all wing, horn and tail tips in frame, 8% empty transparent margin. Readable silhouette at small game size, believable anatomy and material weight, upper-left warm key light and cool shaded faces, richly varied angular planes. No simple cuboid toy, no Minecraft voxel model, no large uniform flat rectangular panels. Neutral walking-ready or stated airborne pose. No text, no flag, no scenery, no platform, no floor, no cast-shadow ellipse, no additional characters or detached particles. Truly transparent alpha background, sharp unblurred body edges.",
+    "cloudLion": "Use case: stylized-concept. Asset: ONE isolated complete ordinary-enemy sprite for Monster Mash 2D side-scrolling game. The image reference is ONLY for professional rich faceted low-poly hand-painted shading, dark clean silhouette edge, angular/cubic cartoon identity and surface detail; do not copy the minotaur or weapon. Subject: an original FANTASY CLOUD LION ordinary enemy, muscular four-legged lion with massive layered curled gray-jade and gold mane, broad feline muzzle with whisker pits and visible nose, strong paws with claws, expressive amber eyes, long tail with thick tuft, carved cloud-like facets integrated into fur, no official or sacred statue reproduction, no horns or weapon. Facing RIGHT, near-side three-quarter view. Whole body with separated limbs and all wing, horn and tail tips in frame, 8% empty transparent margin. Readable silhouette at small game size, believable anatomy and material weight, upper-left warm key light and cool shaded faces, richly varied angular planes. No simple cuboid toy, no Minecraft voxel model, no large uniform flat rectangular panels. Neutral walking-ready or stated airborne pose. No text, no flag, no scenery, no platform, no floor, no cast-shadow ellipse, no additional characters or detached particles. Truly transparent alpha background, sharp unblurred body edges.",
+    "teaSprout": "Use case: stylized-concept. Asset: ONE isolated complete ordinary-enemy sprite for Monster Mash 2D side-scrolling game. The image reference is ONLY for professional rich faceted low-poly hand-painted shading, dark clean silhouette edge, angular/cubic cartoon identity and surface detail; do not copy the minotaur or weapon. Subject: a LIVING TEA SPROUT ordinary enemy, compact organic plant creature growing from a substantial twisting woody root body, glossy serrated tea leaves in pairs with clear veins and pointed tips, a few cream budding flowers, expressive amber eyes in a knotted bark face, short rooted feet, rich dark-green and sage leaf facets, no flower pot. Facing RIGHT, near-side three-quarter view. Whole body with separated limbs and all wing, horn and tail tips in frame, 8% empty transparent margin. Readable silhouette at small game size, believable anatomy and material weight, upper-left warm key light and cool shaded faces, richly varied angular planes. No simple cuboid toy, no Minecraft voxel model, no large uniform flat rectangular panels. Neutral walking-ready or stated airborne pose. No text, no flag, no scenery, no platform, no floor, no cast-shadow ellipse, no additional characters or detached particles. Truly transparent alpha background, sharp unblurred body edges.",
+    "dragonKite": "Use case: stylized-concept. Asset: ONE isolated complete ordinary-enemy sprite for Monster Mash 2D side-scrolling game. The image reference is ONLY for professional rich faceted low-poly hand-painted shading, dark clean silhouette edge, angular/cubic cartoon identity and surface detail; do not copy the minotaur or weapon. Subject: an ENCHANTED DRAGON KITE ordinary enemy, a coherent airborne handcrafted dragon-shaped kite creature with ribbed bamboo skeleton visible beneath richly shaded emerald and bronze paper membranes, expressive angular dragon face at front, fanned wing membranes, segmented long ribbon tail with paper fins, believable folded construction and 3D volume, not a real reptile or plain diamond with a face. Facing RIGHT, near-side three-quarter view. Whole body with separated limbs and all wing, horn and tail tips in frame, 8% empty transparent margin. Readable silhouette at small game size, believable anatomy and material weight, upper-left warm key light and cool shaded faces, richly varied angular planes. No simple cuboid toy, no Minecraft voxel model, no large uniform flat rectangular panels. Neutral walking-ready or stated airborne pose. No text, no flag, no scenery, no platform, no floor, no cast-shadow ellipse, no additional characters or detached particles. Truly transparent alpha background, sharp unblurred body edges.",
+    "stoneBell": "Use case: stylized-concept. Asset: ONE isolated complete ordinary-enemy sprite for Monster Mash 2D side-scrolling game. The image reference is ONLY for professional rich faceted low-poly hand-painted shading, dark clean silhouette edge, angular/cubic cartoon identity and surface detail; do not copy the minotaur or weapon. Subject: a LIVING ANCIENT STONE BELL guardian ordinary enemy, heavy weathered gray-green bell-shaped rocky body with a flared rim, bronze inset geometric trim, small expressive glowing eyes beneath a carved brow, two chunky articulated stone arms and squat clawed feet, suspended bronze clapper visible beneath, no religious symbols and no readable text. Facing RIGHT, near-side three-quarter view. Whole body with separated limbs and all wing, horn and tail tips in frame, 8% empty transparent margin. Readable silhouette at small game size, believable anatomy and material weight, upper-left warm key light and cool shaded faces, richly varied angular planes. No simple cuboid toy, no Minecraft voxel model, no large uniform flat rectangular panels. Neutral walking-ready or stated airborne pose. No text, no flag, no scenery, no platform, no floor, no cast-shadow ellipse, no additional characters or detached particles. Truly transparent alpha background, sharp unblurred body edges.",
+    "vnm_s2_04": "Usecase stylized-concept: ONE isolated full-body ordinary enemy sprite, uniquely designed for Monster Mash Earth chapter. Subject: Linh Xà Sương, a pale ivory and celadon mist serpent with a long thin sinuous body, translucent layered leaf-shaped frills along its neck, raised narrow viper head, small violet eyes, coiling tail fading softly into shaped vapor; fine snake scales, no bulky thorny forest snake spikes. Follow reference ONLY for rich faceted hand-painted low-poly cartoon style, angular cubic identity, believable anatomy, deeply shaded material, dark crisp contour and professional game readability. Create the named design as a new creature; no copying minotaur. Face RIGHT in near-side three-quarter view, whole body and all appendages in frame with transparent margin. Warm upper-left lighting, cool deep shaded faces, layered material detail. Maintain strong unique silhouette. Never simple stacked cuboid toy, Minecraft voxel model or flat rectangle panels. No text, labels, flags, extra characters, floor/platform, environment, cast-shadow ellipse or detached particles. Genuine transparent alpha background.",
+    "vnm_s4_07": "Usecase stylized-concept: ONE isolated full-body ordinary enemy sprite, uniquely designed for Monster Mash Earth chapter. Subject: Phong Linh Núi, an angular mountain wind spirit with a compact gray-blue face and a large continuous coiling storm body, floating connected ribbons of pale mist curl around embedded natural karst stone fragments; broad spiral lower body, no leafy head or leafy mane. Follow reference ONLY for rich faceted hand-painted low-poly cartoon style, angular cubic identity, believable anatomy, deeply shaded material, dark crisp contour and professional game readability. Create the named design as a new creature; no copying minotaur. Face RIGHT in near-side three-quarter view, whole body and all appendages in frame with transparent margin. Warm upper-left lighting, cool deep shaded faces, layered material detail. Maintain strong unique silhouette. Never simple stacked cuboid toy, Minecraft voxel model or flat rectangle panels. No text, labels, flags, extra characters, floor/platform, environment, cast-shadow ellipse or detached particles. Genuine transparent alpha background.",
+    "vnm_s5_02": "Usecase stylized-concept: ONE isolated full-body ordinary enemy sprite, uniquely designed for Monster Mash Earth chapter. Subject: Linh Điểu Sấm, an original bronze thunder raptor, deep indigo and aged bronze segmented feather wings, long forked two-part tail, angular crest with two short lightning-shaped golden feathers, pale blue lightning seams in overlapping wing plates, no detached lightning or particles. Follow reference ONLY for rich faceted hand-painted low-poly cartoon style, angular cubic identity, believable anatomy, deeply shaded material, dark crisp contour and professional game readability. Create the named design as a new creature; no copying minotaur. Face RIGHT in near-side three-quarter view, whole body and all appendages in frame with transparent margin. Warm upper-left lighting, cool deep shaded faces, layered material detail. Maintain strong unique silhouette. Never simple stacked cuboid toy, Minecraft voxel model or flat rectangle panels. No text, labels, flags, extra characters, floor/platform, environment, cast-shadow ellipse or detached particles. Genuine transparent alpha background.",
+    "vnm_s5_01": "Usecase stylized-concept: ONE isolated full-body ordinary enemy sprite, uniquely designed for Monster Mash Earth chapter. Subject: Vệ Binh Mây Đỏ, a tall humanoid ancient guardian with weathered red-brown stone chest, layered bronze armor, asymmetrical cloud-shaped crimson shoulder crests and carved stone fists; clear waist elbows knees, jade glowing eyes beneath an angular red cloud headdress. Follow reference ONLY for rich faceted hand-painted low-poly cartoon style, angular cubic identity, believable anatomy, deeply shaded material, dark crisp contour and professional game readability. Create the named design as a new creature; no copying minotaur. Face RIGHT in near-side three-quarter view, whole body and all appendages in frame with transparent margin. Warm upper-left lighting, cool deep shaded faces, layered material detail. Maintain strong unique silhouette. Never simple stacked cuboid toy, Minecraft voxel model or flat rectangle panels. No text, labels, flags, extra characters, floor/platform, environment, cast-shadow ellipse or detached particles. Genuine transparent alpha background.",
+    "chn_s1_05": "Usecase stylized-concept: ONE isolated full-body ordinary enemy sprite, uniquely designed for Monster Mash Earth chapter. Subject: Phong Linh Khe Núi, a thin elegant flowing wind spirit shaped like a narrow jade-gray cyclone with a mountain-bird masklike face, two trailing scarf-shaped mist arms, pointed curled tail, striated mineral facets in its broad collar, coherent body, no leafy lion head. Follow reference ONLY for rich faceted hand-painted low-poly cartoon style, angular cubic identity, believable anatomy, deeply shaded material, dark crisp contour and professional game readability. Create the named design as a new creature; no copying minotaur. Face RIGHT in near-side three-quarter view, whole body and all appendages in frame with transparent margin. Warm upper-left lighting, cool deep shaded faces, layered material detail. Maintain strong unique silhouette. Never simple stacked cuboid toy, Minecraft voxel model or flat rectangle panels. No text, labels, flags, extra characters, floor/platform, environment, cast-shadow ellipse or detached particles. Genuine transparent alpha background.",
+    "vnm_s5_03": "Usecase stylized-concept: ONE isolated full-body ordinary enemy sprite, uniquely designed for Monster Mash Earth chapter. Subject: Tượng Đá Ngũ Sắc, a broad defensive humanoid stone guardian, natural articulated bulky stone limbs and shoulders, chest made of tightly interlocking five-color minerals (jade, ochre, slate-blue, ivory, muted red), crown of short quartz facets; five colors in stone itself, not a colored box robot. Follow reference ONLY for rich faceted hand-painted low-poly cartoon style, angular cubic identity, believable anatomy, deeply shaded material, dark crisp contour and professional game readability. Create the named design as a new creature; no copying minotaur. Face RIGHT in near-side three-quarter view, whole body and all appendages in frame with transparent margin. Warm upper-left lighting, cool deep shaded faces, layered material detail. Maintain strong unique silhouette. Never simple stacked cuboid toy, Minecraft voxel model or flat rectangle panels. No text, labels, flags, extra characters, floor/platform, environment, cast-shadow ellipse or detached particles. Genuine transparent alpha background.",
+    "vnm_s5_04": "Usecase stylized-concept: ONE isolated full-body ordinary enemy sprite, uniquely designed for Monster Mash Earth chapter. Subject: Hỏa Linh Sơn Mạch, a stout powerful winged volcanic mountain firebird with dark obsidian-red layered feather armor, heavy hawklike skull and beak, a ridge-shaped fiery orange feather crest and a short heavy tail of glowing ember feathers, massive strong talons, distinctive from slender long-tailed phoenix. Follow reference ONLY for rich faceted hand-painted low-poly cartoon style, angular cubic identity, believable anatomy, deeply shaded material, dark crisp contour and professional game readability. Create the named design as a new creature; no copying minotaur. Face RIGHT in near-side three-quarter view, whole body and all appendages in frame with transparent margin. Warm upper-left lighting, cool deep shaded faces, layered material detail. Maintain strong unique silhouette. Never simple stacked cuboid toy, Minecraft voxel model or flat rectangle panels. No text, labels, flags, extra characters, floor/platform, environment, cast-shadow ellipse or detached particles. Genuine transparent alpha background.",
+    "chn_s2_04": "Usecase stylized-concept: ONE isolated full-body ordinary enemy sprite, uniquely designed for Monster Mash Earth chapter. Subject: Mộc Vệ Rừng Trúc, an enormous stout bamboo forest warden, broad bundled thick bamboo trunk and thick root legs, heavy interwoven bamboo shield-like forearms, a stern face of dark carved bamboo under a full arching canopy of deep green leaves, compact weighty anatomy rather than a lean humanoid. Follow reference ONLY for rich faceted hand-painted low-poly cartoon style, angular cubic identity, believable anatomy, deeply shaded material, dark crisp contour and professional game readability. Create the named design as a new creature; no copying minotaur. Face RIGHT in near-side three-quarter view, whole body and all appendages in frame with transparent margin. Warm upper-left lighting, cool deep shaded faces, layered material detail. Maintain strong unique silhouette. Never simple stacked cuboid toy, Minecraft voxel model or flat rectangle panels. No text, labels, flags, extra characters, floor/platform, environment, cast-shadow ellipse or detached particles. Genuine transparent alpha background.",
+    "chn_s4_03": "Usecase stylized-concept: ONE isolated full-body ordinary enemy sprite, uniquely designed for Monster Mash Earth chapter. Subject: Hạc Sương Giáng Kích, a white mist crane in a diving-ready gliding pose, long dark slender neck curved forward, spread silver-white wings swept rearward, very long ornate dark teal tail feathers, pale jade shoulder feather tips and red crown spot, tucked slender crane legs; not an eagle. Follow reference ONLY for rich faceted hand-painted low-poly cartoon style, angular cubic identity, believable anatomy, deeply shaded material, dark crisp contour and professional game readability. Create the named design as a new creature; no copying minotaur. Face RIGHT in near-side three-quarter view, whole body and all appendages in frame with transparent margin. Warm upper-left lighting, cool deep shaded faces, layered material detail. Maintain strong unique silhouette. Never simple stacked cuboid toy, Minecraft voxel model or flat rectangle panels. No text, labels, flags, extra characters, floor/platform, environment, cast-shadow ellipse or detached particles. Genuine transparent alpha background.",
+    "chn_s1_03": "Usecase stylized-concept: ONE isolated full-body ordinary enemy sprite, uniquely designed for Monster Mash Earth chapter. Subject: Bọ Trúc Giáp Ngọc, a very broad squat six-legged jade bamboo beetle with a thick polished jade carapace, large rounded but angular overlapping defensive plates, short powerful ivory mandibles, bronze edge bands and dark teal leg joints, small alert golden eyes; no long sawblade forelimbs. Follow reference ONLY for rich faceted hand-painted low-poly cartoon style, angular cubic identity, believable anatomy, deeply shaded material, dark crisp contour and professional game readability. Create the named design as a new creature; no copying minotaur. Face RIGHT in near-side three-quarter view, whole body and all appendages in frame with transparent margin. Warm upper-left lighting, cool deep shaded faces, layered material detail. Maintain strong unique silhouette. Never simple stacked cuboid toy, Minecraft voxel model or flat rectangle panels. No text, labels, flags, extra characters, floor/platform, environment, cast-shadow ellipse or detached particles. Genuine transparent alpha background.",
+    "chn_s2_05": "Usecase stylized-concept: ONE isolated full-body ordinary enemy sprite, uniquely designed for Monster Mash Earth chapter. Subject: Linh Xà Ngọc, a polished deep jade and pale ivory river snake with thick coiled body, broad smooth head, gold eye markings, subtle faceted jade scales, small carved bronze collar and a modest fanlike jade neck crest; elegant solid creature, no thorny spines or smoke. Follow reference ONLY for rich faceted hand-painted low-poly cartoon style, angular cubic identity, believable anatomy, deeply shaded material, dark crisp contour and professional game readability. Create the named design as a new creature; no copying minotaur. Face RIGHT in near-side three-quarter view, whole body and all appendages in frame with transparent margin. Warm upper-left lighting, cool deep shaded faces, layered material detail. Maintain strong unique silhouette. Never simple stacked cuboid toy, Minecraft voxel model or flat rectangle panels. No text, labels, flags, extra characters, floor/platform, environment, cast-shadow ellipse or detached particles. Genuine transparent alpha background.",
+    "chn_s1_04": "Usecase stylized-concept: ONE isolated full-body ordinary enemy sprite, uniquely designed for Monster Mash Earth chapter. Subject: Mầm Đá Thức Giấc, a little rock bud creature with a heavy cracked pale-gray stone seed body, pointed jade quartz emerging from crown, expressive carved dark face and squat rooted stone feet, tiny young moss-green leaves in cracks; it is a living stone bud, not a yellow bamboo shoot. Follow reference ONLY for rich faceted hand-painted low-poly cartoon style, angular cubic identity, believable anatomy, deeply shaded material, dark crisp contour and professional game readability. Create the named design as a new creature; no copying minotaur. Face RIGHT in near-side three-quarter view, whole body and all appendages in frame with transparent margin. Warm upper-left lighting, cool deep shaded faces, layered material detail. Maintain strong unique silhouette. Never simple stacked cuboid toy, Minecraft voxel model or flat rectangle panels. No text, labels, flags, extra characters, floor/platform, environment, cast-shadow ellipse or detached particles. Genuine transparent alpha background.",
+    "chn_s4_04": "Usecase stylized-concept: ONE isolated full-body ordinary enemy sprite, uniquely designed for Monster Mash Earth chapter. Subject: Bọ Tinh Thể Cổ, a squat ancient six-legged crystal scarab with a hard dark purple crystal carapace and many short jade quartz facets emerging from back, prominent bronze shovel-like horn and pale mandibles, thick armored legs, distinct silhouette with broad forward horn. Follow reference ONLY for rich faceted hand-painted low-poly cartoon style, angular cubic identity, believable anatomy, deeply shaded material, dark crisp contour and professional game readability. Create the named design as a new creature; no copying minotaur. Face RIGHT in near-side three-quarter view, whole body and all appendages in frame with transparent margin. Warm upper-left lighting, cool deep shaded faces, layered material detail. Maintain strong unique silhouette. Never simple stacked cuboid toy, Minecraft voxel model or flat rectangle panels. No text, labels, flags, extra characters, floor/platform, environment, cast-shadow ellipse or detached particles. Genuine transparent alpha background.",
+    "chn_s5_01": "Usecase stylized-concept: ONE isolated full-body ordinary enemy sprite, uniquely designed for Monster Mash Earth chapter. Subject: Vệ Binh Ngọc Tuyền, a lean upright ancient jade spring guardian with a narrow pale-stone masklike face, luminous green eyes, layered celadon and ivory stone armor, segmented slim bronze forearms and large carved jade shoulder guards shaped like falling water, grounded athletic stance with articulated knees and boots. Follow reference ONLY for rich faceted hand-painted low-poly cartoon style, angular cubic identity, believable anatomy, deeply shaded material, dark crisp contour and professional game readability. Create the named design as a new creature; no copying minotaur. Face RIGHT in near-side three-quarter view, whole body and all appendages in frame with transparent margin. Warm upper-left lighting, cool deep shaded faces, layered material detail. Maintain strong unique silhouette. Never simple stacked cuboid toy, Minecraft voxel model or flat rectangle panels. No text, labels, flags, extra characters, floor/platform, environment, cast-shadow ellipse or detached particles. Genuine transparent alpha background.",
+    "chn_s4_05": "Usecase stylized-concept: ONE isolated full-body ordinary enemy sprite, uniquely designed for Monster Mash Earth chapter. Subject: Tinh Linh Thác Ngọc, a slender vertical jade waterfall spirit, a smooth solid turquoise water torso and hoodlike crest above a dark expressive face, two waterfall-sheet arms reaching forward, curling foamy water tail below, sheets of clear water overlap in angular facets; distinct tall waterfall silhouette. Follow reference ONLY for rich faceted hand-painted low-poly cartoon style, angular cubic identity, believable anatomy, deeply shaded material, dark crisp contour and professional game readability. Create the named design as a new creature; no copying minotaur. Face RIGHT in near-side three-quarter view, whole body and all appendages in frame with transparent margin. Warm upper-left lighting, cool deep shaded faces, layered material detail. Maintain strong unique silhouette. Never simple stacked cuboid toy, Minecraft voxel model or flat rectangle panels. No text, labels, flags, extra characters, floor/platform, environment, cast-shadow ellipse or detached particles. Genuine transparent alpha background.",
+    "chn_s5_02": "Usecase stylized-concept: ONE isolated full-body ordinary enemy sprite, uniquely designed for Monster Mash Earth chapter. Subject: Hạc Bão Ngọc, a colossal storm crane-like raptor with elegant long neck and beak, broad layered deep teal and ivory wings, sweeping backward jade feather crest and long split golden-white tail feathers, compact hooked talons; head and body avian, not a standard brown eagle. Follow reference ONLY for rich faceted hand-painted low-poly cartoon style, angular cubic identity, believable anatomy, deeply shaded material, dark crisp contour and professional game readability. Create the named design as a new creature; no copying minotaur. Face RIGHT in near-side three-quarter view, whole body and all appendages in frame with transparent margin. Warm upper-left lighting, cool deep shaded faces, layered material detail. Maintain strong unique silhouette. Never simple stacked cuboid toy, Minecraft voxel model or flat rectangle panels. No text, labels, flags, extra characters, floor/platform, environment, cast-shadow ellipse or detached particles. Genuine transparent alpha background.",
+    "chn_s5_03": "Usecase stylized-concept: ONE isolated full-body ordinary enemy sprite, uniquely designed for Monster Mash Earth chapter. Subject: Cổ Mộc Hư Không, a sturdy ancient wooden void golem with broad natural trunk torso, huge knotted root arms, interlocking pale carved stone shoulder armor embedded in bark, jagged dark woody crest, purple light glowing from deep bark fissures, squat massive rooted legs, believable wood grain and root anatomy. Follow reference ONLY for rich faceted hand-painted low-poly cartoon style, angular cubic identity, believable anatomy, deeply shaded material, dark crisp contour and professional game readability. Create the named design as a new creature; no copying minotaur. Face RIGHT in near-side three-quarter view, whole body and all appendages in frame with transparent margin. Warm upper-left lighting, cool deep shaded faces, layered material detail. Maintain strong unique silhouette. Never simple stacked cuboid toy, Minecraft voxel model or flat rectangle panels. No text, labels, flags, extra characters, floor/platform, environment, cast-shadow ellipse or detached particles. Genuine transparent alpha background.",
+    "chn_s4_06": "Usecase stylized-concept: ONE isolated full-body ordinary enemy sprite, uniquely designed for Monster Mash Earth chapter. Subject: Mộc Nhân Cành Gai, a lean thorn-branch wooden humanoid with long clawed fingers and jointed branch limbs, dark twisted black-brown bark, sparse small leaves and sharp thorns along forearms and shoulders, hollow amber eyes under jagged bark brow, exposed twisting root feet, no broad oak canopy. Follow reference ONLY for rich faceted hand-painted low-poly cartoon style, angular cubic identity, believable anatomy, deeply shaded material, dark crisp contour and professional game readability. Create the named design as a new creature; no copying minotaur. Face RIGHT in near-side three-quarter view, whole body and all appendages in frame with transparent margin. Warm upper-left lighting, cool deep shaded faces, layered material detail. Maintain strong unique silhouette. Never simple stacked cuboid toy, Minecraft voxel model or flat rectangle panels. No text, labels, flags, extra characters, floor/platform, environment, cast-shadow ellipse or detached particles. Genuine transparent alpha background.",
+    "chn_s5_04": "Usecase stylized-concept: ONE isolated full-body ordinary enemy sprite, uniquely designed for Monster Mash Earth chapter. Subject: Hỏa Linh Trúc Đỏ, a slender scarlet bamboo firebird with a long neck, pointed beak, swept wings of sharp red and deep amber feather plates, elegant bamboo-leaf shaped long forked tail, bronze-gold edges, glowing eyes, wing and tail silhouettes like long tapered bamboo leaves. Follow reference ONLY for rich faceted hand-painted low-poly cartoon style, angular cubic identity, believable anatomy, deeply shaded material, dark crisp contour and professional game readability. Create the named design as a new creature; no copying minotaur. Face RIGHT in near-side three-quarter view, whole body and all appendages in frame with transparent margin. Warm upper-left lighting, cool deep shaded faces, layered material detail. Maintain strong unique silhouette. Never simple stacked cuboid toy, Minecraft voxel model or flat rectangle panels. No text, labels, flags, extra characters, floor/platform, environment, cast-shadow ellipse or detached particles. Genuine transparent alpha background.",
+    "chn_s4_07": "Usecase stylized-concept: ONE isolated full-body ordinary enemy sprite, uniquely designed for Monster Mash Earth chapter. Subject: Bóng Mực Hư Không, a liquid ink shadow creature with a broad hoodlike head formed from thick flowing black ink, two brushstroke-like clawed arms, pale violet glowing slit eyes, lower body a curling fluid ink coil with sharp tapered tips, coherent dark blue-black volume and subtle silver highlights, no humanoid armor or shoulder spikes. Follow reference ONLY for rich faceted hand-painted low-poly cartoon style, angular cubic identity, believable anatomy, deeply shaded material, dark crisp contour and professional game readability. Create the named design as a new creature; no copying minotaur. Face RIGHT in near-side three-quarter view, whole body and all appendages in frame with transparent margin. Warm upper-left lighting, cool deep shaded faces, layered material detail. Maintain strong unique silhouette. Never simple stacked cuboid toy, Minecraft voxel model or flat rectangle panels. No text, labels, flags, extra characters, floor/platform, environment, cast-shadow ellipse or detached particles. Genuine transparent alpha background.",
+    "chn_s5_05": "Usecase stylized-concept: ONE isolated full-body ordinary enemy sprite, uniquely designed for Monster Mash Earth chapter. Subject: Tinh Thể Ngọc Đen, a tall narrow dark jade and obsidian crystal sentinel with a broad diamond-shaped chest, pointed crown, angular long forearms and clawlike stone hands, two short solid legs, fine purple light inside deep green-black mineral planes, small violet eyes, no spherical orb shape. Follow reference ONLY for rich faceted hand-painted low-poly cartoon style, angular cubic identity, believable anatomy, deeply shaded material, dark crisp contour and professional game readability. Create the named design as a new creature; no copying minotaur. Face RIGHT in near-side three-quarter view, whole body and all appendages in frame with transparent margin. Warm upper-left lighting, cool deep shaded faces, layered material detail. Maintain strong unique silhouette. Never simple stacked cuboid toy, Minecraft voxel model or flat rectangle panels. No text, labels, flags, extra characters, floor/platform, environment, cast-shadow ellipse or detached particles. Genuine transparent alpha background.",
+    "chn_s4_08": "Usecase stylized-concept: ONE isolated full-body ordinary enemy sprite, uniquely designed for Monster Mash Earth chapter. Subject: Cầu Ngọc Sấm, a perfectly coherent floating round jade storm core encased in interlocking angular green jade mineral plates, single warm white luminous eye slit at front, bronze concentric girdle around equator, short connected crystal tips around outer rim; a spherical magical creature, no arms or legs, no floating disconnected pieces. Follow reference ONLY for rich faceted hand-painted low-poly cartoon style, angular cubic identity, believable anatomy, deeply shaded material, dark crisp contour and professional game readability. Create the named design as a new creature; no copying minotaur. Face RIGHT in near-side three-quarter view, whole body and all appendages in frame with transparent margin. Warm upper-left lighting, cool deep shaded faces, layered material detail. Maintain strong unique silhouette. Never simple stacked cuboid toy, Minecraft voxel model or flat rectangle panels. No text, labels, flags, extra characters, floor/platform, environment, cast-shadow ellipse or detached particles. Genuine transparent alpha background."
+  },
+  "assets": [
+    {
+      "key": "boss-buffalo",
+      "width": 912,
+      "height": 595,
+      "bytes": 137100,
+      "transparent": 240391,
+      "solid": 297548
+    },
+    {
+      "key": "boss-panda",
+      "width": 912,
+      "height": 630,
+      "bytes": 142710,
+      "transparent": 205223,
+      "solid": 366089
+    },
+    {
+      "key": "crab",
+      "width": 528,
+      "height": 310,
+      "bytes": 61200,
+      "transparent": 76516,
+      "solid": 84560
+    },
+    {
+      "key": "fish",
+      "width": 528,
+      "height": 325,
+      "bytes": 50360,
+      "transparent": 85168,
+      "solid": 84507
+    },
+    {
+      "key": "firefly",
+      "width": 528,
+      "height": 400,
+      "bytes": 49866,
+      "transparent": 127974,
+      "solid": 81030
+    },
+    {
+      "key": "snake",
+      "width": 528,
+      "height": 385,
+      "bytes": 59316,
+      "transparent": 101962,
+      "solid": 98913
+    },
+    {
+      "key": "mud",
+      "width": 528,
+      "height": 388,
+      "bytes": 68616,
+      "transparent": 89550,
+      "solid": 112224
+    },
+    {
+      "key": "treant",
+      "width": 460,
+      "height": 528,
+      "bytes": 87822,
+      "transparent": 123659,
+      "solid": 114217
+    },
+    {
+      "key": "bat",
+      "width": 528,
+      "height": 349,
+      "bytes": 37394,
+      "transparent": 110684,
+      "solid": 71649
+    },
+    {
+      "key": "beetle",
+      "width": 528,
+      "height": 329,
+      "bytes": 56644,
+      "transparent": 91463,
+      "solid": 79443
+    },
+    {
+      "key": "scarab",
+      "width": 528,
+      "height": 368,
+      "bytes": 56460,
+      "transparent": 99489,
+      "solid": 92628
+    },
+    {
+      "key": "wisp",
+      "width": 528,
+      "height": 417,
+      "bytes": 59204,
+      "transparent": 129254,
+      "solid": 87383
+    },
+    {
+      "key": "stoneSnake",
+      "width": 528,
+      "height": 385,
+      "bytes": 62930,
+      "transparent": 91326,
+      "solid": 109782
+    },
+    {
+      "key": "wind",
+      "width": 528,
+      "height": 428,
+      "bytes": 70918,
+      "transparent": 111242,
+      "solid": 111402
+    },
+    {
+      "key": "guardian",
+      "width": 528,
+      "height": 438,
+      "bytes": 80146,
+      "transparent": 100636,
+      "solid": 128088
+    },
+    {
+      "key": "bird",
+      "width": 528,
+      "height": 379,
+      "bytes": 68436,
+      "transparent": 107573,
+      "solid": 89300
+    },
+    {
+      "key": "sprout",
+      "width": 487,
+      "height": 528,
+      "bytes": 56368,
+      "transparent": 137223,
+      "solid": 117727
+    },
+    {
+      "key": "drum",
+      "width": 528,
+      "height": 401,
+      "bytes": 67072,
+      "transparent": 86839,
+      "solid": 122782
+    },
+    {
+      "key": "golem",
+      "width": 528,
+      "height": 439,
+      "bytes": 80052,
+      "transparent": 94210,
+      "solid": 134935
+    },
+    {
+      "key": "water",
+      "width": 528,
+      "height": 423,
+      "bytes": 80718,
+      "transparent": 94978,
+      "solid": 125415
+    },
+    {
+      "key": "goat",
+      "width": 528,
+      "height": 449,
+      "bytes": 68422,
+      "transparent": 108585,
+      "solid": 125503
+    },
+    {
+      "key": "phoenix",
+      "width": 528,
+      "height": 366,
+      "bytes": 68346,
+      "transparent": 111518,
+      "solid": 77891
+    },
+    {
+      "key": "eagle",
+      "width": 528,
+      "height": 361,
+      "bytes": 57198,
+      "transparent": 93460,
+      "solid": 94390
+    },
+    {
+      "key": "tree",
+      "width": 528,
+      "height": 448,
+      "bytes": 96978,
+      "transparent": 100868,
+      "solid": 130437
+    },
+    {
+      "key": "shadow",
+      "width": 528,
+      "height": 455,
+      "bytes": 63558,
+      "transparent": 135381,
+      "solid": 100333
+    },
+    {
+      "key": "crane",
+      "width": 528,
+      "height": 369,
+      "bytes": 40486,
+      "transparent": 116077,
+      "solid": 76153
+    },
+    {
+      "key": "moth",
+      "width": 528,
+      "height": 373,
+      "bytes": 54056,
+      "transparent": 98941,
+      "solid": 95988
+    },
+    {
+      "key": "crystal",
+      "width": 528,
+      "height": 421,
+      "bytes": 73676,
+      "transparent": 105710,
+      "solid": 113929
+    },
+    {
+      "key": "terrace",
+      "width": 528,
+      "height": 390,
+      "bytes": 68034,
+      "transparent": 81903,
+      "solid": 121743
+    },
+    {
+      "key": "lantern",
+      "width": 528,
+      "height": 491,
+      "bytes": 59416,
+      "transparent": 158922,
+      "solid": 97651
+    },
+    {
+      "key": "panda",
+      "width": 528,
+      "height": 357,
+      "bytes": 54824,
+      "transparent": 69201,
+      "solid": 117286
+    },
+    {
+      "key": "riverOtter",
+      "width": 528,
+      "height": 282,
+      "bytes": 38952,
+      "transparent": 79358,
+      "solid": 67560
+    },
+    {
+      "key": "turtle",
+      "width": 528,
+      "height": 343,
+      "bytes": 58822,
+      "transparent": 75915,
+      "solid": 103571
+    },
+    {
+      "key": "scroll",
+      "width": 528,
+      "height": 384,
+      "bytes": 55692,
+      "transparent": 110760,
+      "solid": 89447
+    },
+    {
+      "key": "bambooRat",
+      "width": 528,
+      "height": 349,
+      "bytes": 46866,
+      "transparent": 87219,
+      "solid": 94908
+    },
+    {
+      "key": "koi",
+      "width": 528,
+      "height": 352,
+      "bytes": 51502,
+      "transparent": 104039,
+      "solid": 79470
+    },
+    {
+      "key": "cloudLion",
+      "width": 528,
+      "height": 377,
+      "bytes": 71940,
+      "transparent": 81033,
+      "solid": 115579
+    },
+    {
+      "key": "teaSprout",
+      "width": 528,
+      "height": 463,
+      "bytes": 85786,
+      "transparent": 97716,
+      "solid": 143451
+    },
+    {
+      "key": "dragonKite",
+      "width": 528,
+      "height": 349,
+      "bytes": 55490,
+      "transparent": 108293,
+      "solid": 73078
+    },
+    {
+      "key": "stoneBell",
+      "width": 528,
+      "height": 420,
+      "bytes": 63290,
+      "transparent": 109876,
+      "solid": 109738
+    },
+    {
+      "key": "vnm_s2_04",
+      "width": 528,
+      "height": 379,
+      "bytes": 63156,
+      "transparent": 103338,
+      "solid": 93742
+    },
+    {
+      "key": "vnm_s4_07",
+      "width": 528,
+      "height": 451,
+      "bytes": 77868,
+      "transparent": 102322,
+      "solid": 132730
+    },
+    {
+      "key": "vnm_s5_02",
+      "width": 528,
+      "height": 383,
+      "bytes": 59786,
+      "transparent": 114316,
+      "solid": 84489
+    },
+    {
+      "key": "vnm_s5_01",
+      "width": 514,
+      "height": 528,
+      "bytes": 90370,
+      "transparent": 111055,
+      "solid": 157139
+    },
+    {
+      "key": "chn_s1_05",
+      "width": 528,
+      "height": 382,
+      "bytes": 53402,
+      "transparent": 116968,
+      "solid": 81839
+    },
+    {
+      "key": "vnm_s5_03",
+      "width": 528,
+      "height": 468,
+      "bytes": 87978,
+      "transparent": 92895,
+      "solid": 151503
+    },
+    {
+      "key": "vnm_s5_04",
+      "width": 528,
+      "height": 376,
+      "bytes": 68476,
+      "transparent": 85694,
+      "solid": 109679
+    },
+    {
+      "key": "chn_s2_04",
+      "width": 528,
+      "height": 418,
+      "bytes": 78584,
+      "transparent": 82047,
+      "solid": 135920
+    },
+    {
+      "key": "chn_s4_03",
+      "width": 528,
+      "height": 360,
+      "bytes": 53142,
+      "transparent": 102508,
+      "solid": 84111
+    },
+    {
+      "key": "chn_s1_03",
+      "width": 528,
+      "height": 373,
+      "bytes": 56914,
+      "transparent": 86975,
+      "solid": 108243
+    },
+    {
+      "key": "chn_s2_05",
+      "width": 528,
+      "height": 405,
+      "bytes": 53140,
+      "transparent": 95318,
+      "solid": 116449
+    },
+    {
+      "key": "chn_s1_04",
+      "width": 497,
+      "height": 528,
+      "bytes": 67696,
+      "transparent": 101349,
+      "solid": 159113
+    },
+    {
+      "key": "chn_s4_04",
+      "width": 528,
+      "height": 370,
+      "bytes": 59816,
+      "transparent": 90797,
+      "solid": 102452
+    },
+    {
+      "key": "chn_s5_01",
+      "width": 528,
+      "height": 491,
+      "bytes": 82864,
+      "transparent": 132602,
+      "solid": 123305
+    },
+    {
+      "key": "chn_s4_05",
+      "width": 528,
+      "height": 409,
+      "bytes": 71982,
+      "transparent": 117296,
+      "solid": 95643
+    },
+    {
+      "key": "chn_s5_02",
+      "width": 528,
+      "height": 386,
+      "bytes": 79940,
+      "transparent": 92353,
+      "solid": 107198
+    },
+    {
+      "key": "chn_s5_03",
+      "width": 528,
+      "height": 385,
+      "bytes": 73146,
+      "transparent": 83200,
+      "solid": 117010
+    },
+    {
+      "key": "chn_s4_06",
+      "width": 528,
+      "height": 412,
+      "bytes": 70314,
+      "transparent": 129443,
+      "solid": 83159
+    },
+    {
+      "key": "chn_s5_04",
+      "width": 528,
+      "height": 394,
+      "bytes": 73830,
+      "transparent": 116369,
+      "solid": 87277
+    },
+    {
+      "key": "chn_s4_07",
+      "width": 528,
+      "height": 379,
+      "bytes": 55706,
+      "transparent": 103380,
+      "solid": 92891
+    },
+    {
+      "key": "chn_s5_05",
+      "width": 528,
+      "height": 492,
+      "bytes": 75318,
+      "transparent": 127058,
+      "solid": 129054
+    },
+    {
+      "key": "chn_s4_08",
+      "width": 528,
+      "height": 511,
+      "bytes": 79128,
+      "transparent": 106389,
+      "solid": 161834
+    }
+  ]
+}

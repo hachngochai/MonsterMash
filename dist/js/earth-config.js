@@ -2,7 +2,7 @@
  * Only reviewed playable slices allocate enemy records. No cloned world filler. */
 (function(root){'use strict';
  const MM=root.MM=root.MM||{},countries=()=>MM.CountryRegistry.countries;
- const balance=Object.freeze({warning:1,cooldown:4,projectileSpeed:230,limits:{hazards:24,projectiles:40},heroDuration:12,heroCooldown:45,
+ const balance=Object.freeze({weaponDamageBonus:100,warning:1,cooldown:4,projectileSpeed:230,limits:{hazards:24,projectiles:40},heroDuration:12,heroCooldown:45,
   heroRangedDamage:20,heroRangedCooldown:.6,heroMountedDamage:40,heroMountedCooldown:.8,heroGuardDuration:2,heroDashRange:220,heroDashDuration:.35,heroProjectileSpeed:540,normalDamage:2,heavyDamage:3,bossDamage:2,
   quota:[12,15,18,20,15],maxAlive:[4,4,5,5,4],spawnInterval:[2.1,2,1.9,1.8,2],ammoCapacity:160,initialAmmo:100,ammoPerCrate:40,ammoInterval:4.5});
  const authored={

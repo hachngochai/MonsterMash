@@ -61,7 +61,14 @@
       g.aimMode = mode; g.updateAmmoUI?.(); g.updateUI?.();
       return true;
     },
-    profile(g, dir = g.player.dir || 1) {
+    damageBonus(g) {return g.level?.earth===true&&g.level.id>=351?(MM.EarthConfig?.balance?.weaponDamageBonus??100):0;},
+    attackDamage(g,base) {return Math.max(0,Number(base)||0)+this.damageBonus(g);},
+    profile(g,dir=g.player.dir||1) {
+      const profile=this.baseProfile(g,dir);
+      if(profile&&profile.damage>0&&ORDER.includes(profile.equipped)&&!['cosmicPalm','earthHero'].includes(profile.kind))return {...profile,damage:this.attackDamage(g,profile.damage),earthWeaponBonus:this.damageBonus(g)};
+      return profile;
+    },
+    baseProfile(g, dir = g.player.dir || 1) {
       const earth = MM.EarthRewards?.profile(g);if(earth)return earth;
       const essence = MM.CosmicRewards?.profile(g);if(essence)return essence;
       const id = this.current(g), p = g.player;
@@ -224,7 +231,7 @@
         if (!alive(e) || action.hit.has(e) || e.x + e.w / 2 < low || e.x - e.w / 2 > high
           || p.y <= e.y - e.h || p.y - p.h >= e.y) continue;
         action.hit.add(e);
-        const damage = action.empoweredUsed ? 2 : amplify(g, 2);
+        const base=this.attackDamage(g,2),damage=action.empoweredUsed?base:amplify(g,base);
         action.empoweredUsed = true;
         g.dealEnemyDamage?.(e, damage, {kind:'rollSlash', weaponId:'axes', dir:action.dir, melee:true, rollSlash:true});
       }

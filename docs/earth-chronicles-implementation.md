@@ -36,3 +36,11 @@ Normal mode requires completion of350, then each previous stage. China is the fi
 4. Measure endgame encounter lengths with all existing equipment; tune only new provisional values.
 5. Broader physical iPhone/Android checks and player review of the new cubic models.
 6. Final completion audit across351–1345. Registry generation alone never marks content complete.
+
+## Earth-only weapon buff
+
+At the user’s request, from351 onward in Earth stages, every weapon projectile/melee hit receives+100 base damage before the single-unit Blackening multiplier. This includes axes roll slash, scythe waves, Lightning Orb pulses, Easter Egg forms and weapons used by the Dream Book clone. Non-attacking weapon activations stay non-damaging; summons fromR and flag heroes are not equipment attacks. All ammunition/cooldown/target limits stay unchanged, including Lightning Orb paying actual HP removed. All1–350 stages and all planetary essences (including Moon/Sun palms) retain their authored damage and mechanics. The bonus is derived from the current map and is never written into stored equipment stats.
+
+## Detailed sprite pass
+
+The two authored campaigns use62 isolated faceted sprites:60 ordinary actors and2 bosses. A connected deforming surface drives walking feet, wings, flowing tails, head anticipation and recovery; no rectangular limb cuts. Separate variant sprites retain the different regional silhouettes instead of simply recoloring a family. Sprite loading is per-stage; reduced motion uses a static complete sprite. The native renderer remains a loading/error fallback and owns scenery. Collision dimensions and all AI timings remain in combat, independent of paint. Image generation used the built-in image_gen tool; the saved prompt set is in earth-sprite-prompts.json. Final WebP assets are in assets/sprites/earth-v2.

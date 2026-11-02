@@ -27,7 +27,7 @@
    s.clone={type:'dreamClone',x:clamp(p.x-dir*65),y:p.y,w:38,h:54,dir,health:C().cloneHealth,maxHealth:C().cloneHealth,life:C().cloneLife,weapon,attackNext:0,hurtNext:0};s.cloneCooldown=C().cloneCooldown;p.shotTimer=.35;g.burst?.(s.clone.x,s.clone.y-25,'#a7d7ff',20,'ring');return true;}
   if(!currentForm(g)){s.form=choose(g,FORMS,C().formWeights);s.formRemaining=C().formDuration;s.auraNext=s.clock+1;g.toast?.('PHỤC SINH · '+FORM_NAMES[s.form]+' · 20s');}
   const f=currentForm(g),weapon=profile(g,dir);p.dir=dir;p.shotTimer=p.shotCooldown=weapon.cooldown;p.weaponMode=f;
-  let boosted=false;const damage=base=>{if(boosted)return base;boosted=true;return MM.SkillManager?.consumeDamage?.(g,base)??base;};
+  let boosted=false;const damage=base=>{const value=MM.WeaponManager?.attackDamage?.(g,base)??base;if(boosted)return value;boosted=true;return MM.SkillManager?.consumeDamage?.(g,value)??value;};
   if(f==='glove')shot(g,'blessing',dir,damage(C().gloveDamage),{vx:dir*840,life:C().gloveRange/840,w:42,h:36,magic:true});
   if(f==='eggGun')shot(g,'eggShot',dir,damage(C().eggDamage),{radius:C().eggRadius,w:25,h:31,vy:-70,gravity:160});
   if(f==='clover')for(let i=0;i<C().cloverCount;i++){const a=(i-2)*.12;shot(g,'cloverShot',dir,damage(C().cloverDamage),{vx:Math.cos(a)*dir*650,vy:Math.sin(a)*650,w:17,h:17});}
@@ -58,12 +58,12 @@
   if(enabled(g,200)&&s.clock+EPS>=s.armorNext){s.armorRemaining=C().armorDuration;do{s.armorNext+=C().armorInterval;}while(s.armorNext<=s.clock);}
   s.formRemaining=Math.max(0,s.formRemaining-dt);if(s.formRemaining<=EPS){s.form=null;s.dash=null;}
   const f=currentForm(g);p.w=f==='moai'?70:38;p.h=f==='moai'?105:54;
-  if(f==='fire'&&s.clock+EPS>=s.auraNext){s.auraNext=s.clock+1;for(const e of g.enemies||[])if(alive(e)&&Math.hypot(e.x-p.x,(e.y-e.h*.5)-(p.y-p.h*.5))<=C().fireAuraRange)hit(g,e,C().fireAuraDamage,{kind:'resurrectionFire',magic:true});}
+  if(f==='fire'&&s.clock+EPS>=s.auraNext){s.auraNext=s.clock+1;for(const e of g.enemies||[])if(alive(e)&&Math.hypot(e.x-p.x,(e.y-e.h*.5)-(p.y-p.h*.5))<=C().fireAuraRange)hit(g,e,MM.WeaponManager?.attackDamage?.(g,C().fireAuraDamage)??C().fireAuraDamage,{kind:'resurrectionFire',magic:true});}
   if(s.dash){const d=s.dash,old=p.x;d.time+=dt;p.x=d.from+(d.to-d.from)*Math.min(1,d.time/d.duration);p.dir=d.dir;p.vx=0;
-   for(const e of g.enemies||[])if(alive(e)&&!d.hit.has(e)&&e.x+e.w/2>=Math.min(old,p.x)&&e.x-e.w/2<=Math.max(old,p.x)){d.hit.add(e);hit(g,e,e.boss?C().lightBossDamage:C().lightRegularDamage,{kind:'resurrectionDash',dir:d.dir,magic:true});}
+   for(const e of g.enemies||[])if(alive(e)&&!d.hit.has(e)&&e.x+e.w/2>=Math.min(old,p.x)&&e.x-e.w/2<=Math.max(old,p.x)){d.hit.add(e);hit(g,e,MM.WeaponManager?.attackDamage?.(g,e.boss?C().lightBossDamage:C().lightRegularDamage)??(e.boss?C().lightBossDamage:C().lightRegularDamage),{kind:'resurrectionDash',dir:d.dir,magic:true});}
    if(d.time>=d.duration)s.dash=null;}
   for(const a of [s.moai,s.clone])if(a)updateAlly(g,a,dt);if(s.moai?.health<=0)s.moai=null;if(s.clone&&(s.clone.health<=0||s.clone.life<=0))s.clone=null;
-  for(const z of s.zones){z.life-=dt;z.next-=dt;while(z.next<=0&&z.life>0){z.next+=C().meteorInterval;const x=clamp(z.x+(Number(g.random?.()??.5)-.5)*z.w),damage=z.firstDamage??C().meteorDamage;z.firstDamage=null;
+  for(const z of s.zones){z.life-=dt;z.next-=dt;while(z.next<=0&&z.life>0){z.next+=C().meteorInterval;const x=clamp(z.x+(Number(g.random?.()??.5)-.5)*z.w),damage=z.firstDamage??(MM.WeaponManager?.attackDamage?.(g,C().meteorDamage)??C().meteorDamage);z.firstDamage=null;
     if(s.projectiles.length<48)s.projectiles.push({type:'meteor',x,y:10,w:38,h:48,vx:0,vy:420,damage,dir:1,magic:true,radius:55,life:2,hit:new Set()});}}
   for(const q of s.projectiles){q.life-=dt;const ox=q.x,oy=q.y;q.vy+=(q.gravity||0)*dt;q.x+=q.vx*dt;q.y+=q.vy*dt;
    const candidates=(g.enemies||[]).filter(e=>alive(e)&&!q.hit.has(e)&&e.x+e.w/2>=Math.min(ox,q.x)-q.w/2&&e.x-e.w/2<=Math.max(ox,q.x)+q.w/2&&e.y>=Math.min(oy,q.y)-q.h&&e.y-e.h<=Math.max(oy,q.y));

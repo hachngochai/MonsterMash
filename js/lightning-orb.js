@@ -43,13 +43,13 @@
     const candidates=targets(g,dir);s.targets=[];
     for(const e of candidates){
       if(g.screen!=='playing'||g.player.ammo<=EPS)break;
-      const receipt={damage:0},damage=c.damage*(empowered?2:1);
+      const base=MM.WeaponManager?.attackDamage?.(g,c.damage)??c.damage,receipt={damage:0},damage=base*(empowered?2:1);
       const attack={kind:'lightningOrb',weaponId:'lightningOrb',dir,damageBudget:g.player.ammo,damageReceipt:receipt};
       g.dealEnemyDamage?.(e,damage,attack);
       const loss=Math.min(g.player.ammo,amount(receipt.damage));
       if(loss<=EPS)continue;
       // Darken is consumed by exactly one successful unit, never a blocked ray.
-      if(empowered){MM.SkillManager?.consumeDamage?.(g,c.damage);empowered=false;}
+      if(empowered){MM.SkillManager?.consumeDamage?.(g,base);empowered=false;}
       g.player.ammo=Math.max(0,g.player.ammo-loss);spent+=loss;used=true;
       if(eligible(e))s.targets.push(e);
     }
