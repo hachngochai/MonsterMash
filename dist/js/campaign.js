@@ -620,9 +620,9 @@
     hard: { health: 4, spawnMultiplier: 0.9, speedMultiplier: 1.13, enemyHealthMultiplier: 1.2, warningTime: 0.85, damageMultiplier: 1, ammoMultiplier: 0.85, pressureMultiplier: 1.1 }
   };
 
-  function getLevel(id) {
+  function getLevel(id, options) {
     const number = Number(id);
-    if(earth&&number>=351)return earth.getLevel(Math.trunc(number));
+    if (earth && number >= 351) return earth.getLevel(Math.trunc(number), options);
     const safeId = Number.isNaN(number) ? 1 : Math.max(1, Math.min(levels.length, Math.trunc(number)));
     return levels[safeId - 1];
   }
@@ -634,11 +634,15 @@
   }
 
   function createEnemy(type, level, difficulty, side, rng) {
-    const config = typeof level === 'object' && level && levels.includes(level) ? level : getLevel(level && level.id || level);
+    const suppliedLevel = !!level && typeof level === 'object';
+    const config = suppliedLevel && levels.includes(level)
+      ? level
+      : getLevel(suppliedLevel ? level.id : level, {testMode: suppliedLevel && level.prototype === true});
     const settings = tuning(difficulty);
     const boss = type === 'boss';
-    const enemyType = boss ? (config.bossArchetype || bossArchetypes[config.world]) : (Object.prototype.hasOwnProperty.call(enemyTypes, type) ? type : 'skeleton');
-    const stats = enemyTypes[enemyType];
+    const earthActor = config.earth ? earth?.getEnemy(boss ? config.bossArchetype : type) : null;
+    const enemyType = boss ? (config.bossArchetype || bossArchetypes[config.world]) : (earthActor || Object.prototype.hasOwnProperty.call(enemyTypes, type) ? type : 'skeleton');
+    const stats = earthActor || enemyTypes[enemyType];
     const archetype = stats.archetype || enemyType;
     const rawRandom = typeof rng === 'function' ? Number(rng()) : Math.random();
     const random = Number.isFinite(rawRandom) ? Math.max(0, Math.min(1, rawRandom)) : 0.5;

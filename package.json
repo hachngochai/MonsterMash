@@ -1,8 +1,8 @@
 {
   "name": "monster-mash",
-  "version": "5.1.1",
+  "version": "5.1.2",
   "private": true,
-  "description": "Monster Mash:350 legacy stages plus20 authored Earth country playtest stages",
+  "description": "Monster Mash: 350 legacy stages and playtests for all 195 Earth countries",
   "scripts": {
     "dev": "node scripts/serve.mjs",
     "build": "node scripts/build.mjs",

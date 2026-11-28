@@ -102,7 +102,7 @@
         this.mobileView = MM.MobileView ? new MM.MobileView(this, root) : null;
         this.bind(); this.buildMap(); this.syncSettings(); this.updateUI(); this.resize();
         if(this.testMode){
-          const badge=document.createElement('div');badge.className='test-mode-badge';badge.textContent=`BẢN TEST · ${Campaign.levels.length} MÀN · ĐÃ MỞ KHÓA TOÀN BỘ`;badge.setAttribute('role','status');
+          const badge=document.createElement('div');badge.className='test-mode-badge';badge.textContent=`BẢN TEST · ${this.campaignLevelCount} MÀN · ĐÃ MỞ KHÓA TOÀN BỘ`;badge.setAttribute('role','status');
           badge.title='Toàn bộ vũ khí và kỹ năng đã mở. Bản test không ghi đè tiến trình bản chính.';
           document.title='Monster Mash · Bản test công khai';
           document.querySelector('.app')?.append(badge);
@@ -113,13 +113,22 @@
         });
       }
     }
+    get campaignLevelCount() {
+      const earth = MM.EarthConfig;
+      return this.testMode && earth?.testIds
+        ? Campaign.levels.length - earth.playableIds.length + earth.testIds.length
+        : Campaign.levels.length;
+    }
     makePlayer(health = this.tuning.health) {
       const ammo=Math.max(1,Math.round((this.level.initialAmmo||3)*(this.tuning.ammoMultiplier||1)));
       return {x:W/2,y:GROUND,w:38,h:54,dir:1,vx:0,vy:0,grounded:true,health,maxHealth:this.tuning.health,ammo,maxAmmo:this.level.ammoCapacity||18,shieldTime:0,shieldHits:0,invulnerable:1.5,shotTimer:0,shotCooldown:.17,weaponMode:'normal',dryCooldown:0,jumpBuffer:0,coyote:.1,stunTime:0,stunGrace:0,stunStyle:'web',knockdownTime:0,rollTime:0,rollCooldown:0,rollDuration:.32,rollProgress:0,rollDir:1,petrifyTime:0,petrifyGrace:0,burnTime:0,burnTick:1};
     }
     persist() { if(MM.WorldSaveMigration)MM.WorldSaveMigration.sync(this);if(this.progression)this.save.progression=this.progression;Object.assign(this.save,MM.SaveManager?.cosmicSnapshot(this.save));if(this.testMode)return;try { this.storage?.setItem(SAVE_KEY,JSON.stringify(this.save)); } catch { /* Game remains playable without localStorage. */ } }
     start(id = this.save.resume, options = {}) {
-      if(Number(id)>=351&&(!MM.CountryProgression?.canEnter(this,Number(id)))){this.toast('Chiến dịch chưa mở hoặc đang phát triển');return false;}
+      if (Number(id) >= 351 && !MM.CountryProgression?.canEnter(this, Number(id))) {
+        this.toast('Chiến dịch chưa mở hoặc đang phát triển');
+        return false;
+      }
       MM.EarthTransition?.clear(this);
       const crossing={50:'forest',100:'cave',150:'whirlpool',200:'island'}[this.level.id];
       if(!options.skipCinematic&&options.carry&&this.screen==='won'&&id===this.level.id+1&&crossing&&this.canvas&&MM.ChapterTransition){
@@ -138,7 +147,7 @@
       if (retry && this.checkpoint) {
         this.score = this.checkpoint.score; this.totalKills = this.checkpoint.totalKills; this.shieldCount = this.checkpoint.shieldCount;
       } else if (!carry) { this.score = 0; this.totalKills = 0; this.shieldCount = 0; }
-      this.level = Campaign.getLevel(id); this.activeDifficulty = this.settings.difficulty; this.tuning = Campaign.tuning(this.activeDifficulty);
+      this.level = Campaign.getLevel(id,{testMode:this.testMode}); this.activeDifficulty = this.settings.difficulty; this.tuning = Campaign.tuning(this.activeDifficulty);
       this.abyssBossHits=0;this.abyssBossProjectiles=new WeakSet();
       if(retry&&this.checkpoint)this.abyssShieldKills=this.checkpoint.abyssShieldKills||0;
       else if(!carry||!wasAbyss||this.level.id<101||this.level.id>150)this.abyssShieldKills=0;
@@ -192,7 +201,7 @@
       this.bossHazards=[];this.bossEggs=[];this.golemZones=[];this.groundCracks=[];this.wolfZones=[];
       this.kongZones=[];this.bananaPeels=[];
       this.dragonZones=[];this.dragonShots=[];this.mythicZones=[];this.mythicShots=[];
-      this.level=Campaign.getLevel(this.save.resume);this.tuning=Campaign.tuning(this.settings.difficulty);this.player=this.makePlayer();
+      this.level=Campaign.getLevel(this.save.resume,{testMode:this.testMode});this.tuning=Campaign.tuning(this.settings.difficulty);this.player=this.makePlayer();
       MM.CosmicRewards?.reset(this);MM.CosmicCombat?.reset(this);
       this.levelKills=0;this.totalKills=0;this.abyssShieldKills=0;this.shieldCount=0;this.score=0;this.bossSpawned=false;this.bossDefeated=false;
       this.abyssBossHits=0;this.abyssBossProjectiles=new WeakSet();
@@ -896,7 +905,7 @@
       this.screen=won?'won':'lost';this.clearInputs();this.save.best=Math.max(this.save.best,this.score);
       if(won){if(!this.save.completed.includes(this.level.id))this.save.completed.push(this.level.id);this.save.resume=this.level.id<Campaign.levels.length?this.level.id+1:this.level.id;this.sound.play('win');}
       if(won)MM.EarthRewards?.grantVictory?.(this);
-      if(won&&MM.EarthConfig&&(this.level.id===350||this.level.earth))this.save.resume=MM.EarthConfig.getLevel(this.level.id+1)?this.level.id+1:this.level.id;
+      if(won&&MM.EarthConfig&&(this.level.id===350||this.level.earth))this.save.resume=Campaign.getLevel(this.level.id+1,{testMode:this.testMode})?this.level.id+1:this.level.id;
       this.persist();
       MM.AbyssCombat?.reset(this);MM.IslandCombat?.reset(this);MM.ResurrectionRewards?.reset(this);
       MM.UnderwaterMode?.stop(this);
@@ -950,18 +959,22 @@
     toast(message,time=2.5) { this.toastTime=time;if(!this.headless){this.ui['toast'].textContent=message;this.ui['toast'].hidden=false;} }
     banner(title,subtitle,time=3) {this.bannerTime=time;if(!this.headless){const node=this.ui['stage-banner'];node.textContent=title;const small=document.createElement('small');small.textContent=subtitle;node.append(small);node.hidden=false;}}
     showResult() {
-      const final=this.screen==='won'&&this.level.id===Campaign.levels.length, paused=this.screen==='paused', won=this.screen==='won';
+      const final=this.screen==='won'&&this.level.id===this.campaignLevelCount, paused=this.screen==='paused', won=this.screen==='won';
       this.ui['result-kicker'].textContent=paused?'NGHỈ MỘT NHỊP':won?'BÌNH MINH GẦN HƠN MỘT CHÚT':'THỢ SĂN LUÔN CÓ CƠ HỘI THỨ HAI';
       this.ui['result-emblem'].textContent=paused?'Ⅱ':final?'♛':won?'✦':'☾';
       this.ui['result-title'].textContent=paused?'Cuộc săn tạm dừng':final?'Bình minh trở lại.':won?'Màn '+this.level.id+' hoàn thành':'Đêm này chưa kết thúc.';
-      this.ui['result-description'].textContent=paused?'Hít thở một chút. Khi sẵn sàng, trở lại cuộc săn.':final?`Bạn đã vượt qua cả ${Campaign.levels.length} màn. Hành trình được lưu và tất cả vùng đất đang chờ bạn trở lại.`:won?(this.level.boss?'Boss đã bị hạ. ':'')+'Qua màn hồi máu, giữ khiên và đạn còn lại; nhận một lượng đạn khởi đầu cho màn mới.':'Bắn chính xác, nhặt hòm AMMO rơi và quan sát dấu báo kỹ năng. Nhảy hoặc dùng khiên khi bị vây.';
+      this.ui['result-description'].textContent=paused?'Hít thở một chút. Khi sẵn sàng, trở lại cuộc săn.':final?`Bạn đã vượt qua cả ${this.campaignLevelCount} màn. Hành trình được lưu và tất cả vùng đất đang chờ bạn trở lại.`:won?(this.level.boss?'Boss đã bị hạ. ':'')+'Qua màn hồi máu, giữ khiên và đạn còn lại; nhận một lượng đạn khởi đầu cho màn mới.':'Bắn chính xác, nhặt hòm AMMO rơi và quan sát dấu báo kỹ năng. Nhảy hoặc dùng khiên khi bị vây.';
       this.ui['result-stats'].innerHTML=`<span><b>${String(this.score).padStart(5,'0')}</b>ĐIỂM SỐ</span><span><b>${this.levelKills}/${this.level.target}</b>ĐỊCH ĐÃ HẠ</span><span><b>${Math.floor(this.levelTime)}s</b>THỜI GIAN</span>`;
       this.ui['result-primary'].innerHTML=(paused?'Trở lại cuộc săn':final?'Săn lại từ đầu':won?'Màn tiếp theo':'Thử lại màn này')+' <span>→</span>';
       this.resultAction=paused?()=>this.togglePause():final?()=>this.start(1):won?()=>this.start(this.level.id+1,{carry:true}):()=>this.start(this.level.id,{retry:true});
       this.ui['result-overlay'].hidden=false;
       MM.StoryUI?.result(this);
-      if(won&&this.level.earth){const c=MM.CountryRegistry.get(this.level.countryId);this.ui['result-description'].textContent=this.level.boss?'Năng lượng Hư Không đã tan biến. Quốc kỳ '+c.displayName+' và hình thái '+c.hero.name+' được mở khóa. Trang bị cờ tại bản đồ Trái Đất rồi nhấn J để hóa thân.':this.level.story;if(this.level.boss){const image=document.createElement('img');image.className='earth-win-flag';image.src=c.flagAsset;image.alt='Quốc kỳ '+c.displayName;this.ui['result-description'].append(image);}}
-      if(won&&MM.EarthConfig&&(this.level.earth||this.level.id===350)){const next=MM.EarthConfig.getLevel(this.level.id+1);this.ui['result-kicker'].textContent=this.level.earth?'TRÁI ĐẤT PHỤC HƯNG':'CỔNG HỒI QUY';this.ui['result-title'].textContent=this.level.boss&&this.level.earth?'Linh thú đã được giải phóng':this.level.name;this.ui['result-primary'].textContent=next?'Màn tiếp theo →':'Bản đồ Trái Đất →';this.resultAction=next?()=>this.start(next.id,{carry:true}):()=>{this.goHome();MM.EarthWorldMap.open(this);};}
+      if (won && this.level.prototype) {
+        this.ui['result-description'].textContent = this.level.boss
+          ? 'Đã hạ linh thú trong bản thử. Thành tích được tính trong phiên này.'
+          : this.level.story;
+      } else if(won&&this.level.earth){const c=MM.CountryRegistry.get(this.level.countryId);this.ui['result-description'].textContent=this.level.boss?'Năng lượng Hư Không đã tan biến. Quốc kỳ '+c.displayName+' và hình thái '+c.hero.name+' được mở khóa. Trang bị cờ tại bản đồ Trái Đất rồi nhấn J để hóa thân.':this.level.story;if(this.level.boss){const image=document.createElement('img');image.className='earth-win-flag';image.src=c.flagAsset;image.alt='Quốc kỳ '+c.displayName;this.ui['result-description'].append(image);}}
+      if(won&&MM.EarthConfig&&(this.level.earth||this.level.id===350)){const next=Campaign.getLevel(this.level.id+1,{testMode:this.testMode});this.ui['result-kicker'].textContent=this.level.earth?'TRÁI ĐẤT PHỤC HƯNG':'CỔNG HỒI QUY';this.ui['result-title'].textContent=this.level.boss&&this.level.earth?'Linh thú đã được giải phóng':this.level.name;this.ui['result-primary'].textContent=next?'Màn tiếp theo →':'Bản đồ Trái Đất →';this.resultAction=next?()=>this.start(next.id,{carry:true}):()=>{this.goHome();MM.EarthWorldMap.open(this,this.level.countryId);};}
     }
     openDialog(id) {if(this.screen==='playing')this.togglePause();this.clearInputs();this.ui[id].showModal();}
     syncSettings() {
@@ -986,7 +999,8 @@
         this.progression?.rewards?.join(','),this.weaponPicker?.open,this.selectedStory].join('|');
       if(this.hudSignature===hudSignature)return;
       this.hudSignature=hudSignature;
-      const campaignLabels={'campaign-total':Campaign.levels.length,'hero-level-total':Campaign.levels.length,'hero-world-total':Campaign.worlds.length,'campaign-range':`001—${String(Campaign.levels.length).padStart(3,'0')}`,'campaign-title':`${Campaign.levels.length} đêm trong bóng tối.`};
+      const count = this.campaignLevelCount;
+      const campaignLabels={'campaign-total':count,'hero-level-total':count,'hero-world-total':Campaign.worlds.length,'campaign-range':`001—${String(count).padStart(3,'0')}`,'campaign-title':`${count} đêm trong bóng tối.`};
       Object.entries(campaignLabels).forEach(([id,text])=>{if(this.ui[id])this.ui[id].textContent=text;});
       const home=this.screen==='home',p=this.player;document.body.className=home?'home':'playing';
       document.body.dataset.controls=this.settings.controls;
@@ -1004,7 +1018,7 @@
       document.querySelector('[data-control="shield"]').classList.toggle('ready',this.shieldCount>0);
       this.ui['fullscreen-button'].disabled=!['home','playing'].includes(this.screen)&&!document.fullscreenElement;
       this.ui['score-label'].innerHTML=`${home?'KỶ LỤC':'ĐIỂM'} <b>${String(home?this.save.best:this.score).padStart(5,'0')}</b>`;this.ui['status-label'].textContent=home?'SẴN SÀNG CHO CUỘC SĂN':this.screen==='paused'?'CUỘC SĂN TẠM DỪNG':this.screen==='won'?'MÀN ĐÃ HOÀN THÀNH':this.screen==='lost'?'SẴN SÀNG THỬ LẠI':this.level.boss?'ĐÊM CỦA KẺ GIỮ CỔNG':'CUỘC SĂN ĐANG DIỄN RA';
-      this.ui['start-label'].textContent=this.save.resume>1?'Tiếp tục · Màn '+this.save.resume:'Bắt đầu cuộc săn';this.ui['save-label'].textContent=this.save.completed.length?`${this.save.completed.length} / ${Campaign.levels.length} MÀN ĐÃ HOÀN THÀNH`:'CHƯA CÓ HÀNH TRÌNH';
+      this.ui['start-label'].textContent=this.save.resume>1?'Tiếp tục · Màn '+this.save.resume:'Bắt đầu cuộc săn';this.ui['save-label'].textContent=this.save.completed.length?`${this.save.completed.length} / ${this.campaignLevelCount} MÀN ĐÃ HOÀN THÀNH`:'CHƯA CÓ HÀNH TRÌNH';
       this.ui['pause-button'].disabled=home;this.ui['shield-button'].disabled=home;
       MM.StoryUI?.sync(this);
       MM.Atlas3D?.sync(this);

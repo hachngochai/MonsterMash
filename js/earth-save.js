@@ -10,7 +10,11 @@
    completedAt:isRecord(source.completedAt)?Object.fromEntries(flags.filter(id=>typeof source.completedAt[id]==='string').map(id=>[id,source.completedAt[id]])):{}};
  }
  const available=g=>g.testMode===true||(g.save?.completed||[]).includes(350);
- function canEnter(g,id){const level=MM.EarthConfig.getLevel(id);if(!level||!available(g))return false;if(g.testMode)return true;return (g.save.completed||[]).includes(id-1);}
+ function canEnter(g,id){
+  if(!available(g))return false;
+  const stage=MM.EarthConfig.getLevel(id,{testMode:g.testMode===true});
+  return !!stage&&(g.testMode===true||(g.save.completed||[]).includes(stage.id-1));
+ }
  function sync(g){g.save.earth=normalize(g.save.earth,g.save.completed);return g.save.earth;}
  function migrate(raw){return {...raw,earth:normalize(raw,raw?.completed||[])};}
  MM.WorldSaveMigration={normalize,migrate,sync};MM.CountryProgression={available,canEnter,completed:(g,id)=>{const c=MM.CountryRegistry.get(id);return c?(g.save.completed||[]).filter(n=>n>=c.firstMap&&n<=c.lastMap).length:0;}};

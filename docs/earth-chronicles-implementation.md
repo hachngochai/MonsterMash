@@ -1,12 +1,12 @@
-# Trái Đất Phục Hưng · foundation playtest5.1.1
+# Trái Đất Phục Hưng · playtest 5.1.2
 
-This is the first implemented slice of the requested351–1345 roadmap. It is NOT a claim that195 campaigns are complete.
+The 195-country playtest covers stages 351–1325. The two polar regions are tracked separately.
 
 ## Authored and testable now
 
 - All1–350 legacy stage data, weapons, boss rewards and exact99/999/2000 essence values remain intact.
 - Returning from the Black Hole restores the original everyday hunter outfit on Earth. The unlocked astronaut suit and jetpack remain available in cosmic stages; flag hero transformations still return to the everyday outfit when they end.
--195 stable ISO3 campaign records in the supplied order. IDs use351 +5*countryIndex.975 country stages and20 polar stages are reserved metadata, not generated filler gameplay.
+-195 stable ISO3 campaign records in the supplied order. IDs use351 +5*countryIndex.975 country stages are selectable in the public playtest. The 20 polar stages remain in planning.
 - A lazy-loaded world map from Natural Earth geometry and sourced country labels; region/continent filters, country list, search, small-country selection, zoom and separate neutral disputed-zone overlay. Data provenance and licenses live in `assets/earth/SOURCES.md`.
 - Real combat content for China351–355, Japan356–360, Korea361–365 and Vietnam376–380:116 ordinary-actor designs across four countries,5–8 enemy roles per stage, detailed articulated sprite art and distinct scenery. Variants change appendages and attack behavior, not just color.
 - Each final stage has a real ordinary-enemy prelude. China boss40,000HP; Japan boss40,400HP; Korea boss40,800HP; Vietnam boss42,000HP. Phases100–70%,70–35%,35–0%, four warned attacks and limited three-second physical wards that magic can bypass.
@@ -22,7 +22,7 @@ HP formulas and hero12s/45s are from the prompt. Quotas12/15/18/20/15, caps4/4/5
 
 Normal mode requires completion of350, then each previous stage. China is the first release slice. Japan and Korea are now authored; North Korea and Mongolia remain planned, so Vietnam is available for review through `?test=all&earth=VNM` until that path is authored. Test links do not overwrite regular saves and do not fabricate permanent flags; defeat a boss to exercise its reward, or use the isolated art/hero room.
 
-191 other country campaigns and both polar regions are explicitly planned and cannot start, even in test-all mode. They need individual ecological/cultural research, distinct models, bosses, heroes, flags and gameplay validation. Polar rewards are seals, never flags. No territory extension is silently added to the195 count.
+The 191 other country campaigns use their workbook stage concepts and combat designs in test-all mode. They share procedural scene and creature rendering, and test victories count only for the session. Dedicated art, flag and hero rewards remain part of the authored campaign workflow. Both polar regions stay unavailable.
 
 ## Integration points
 
@@ -51,7 +51,7 @@ All20 currently authored stages use unique generated scene plates and3 transpare
 
 ## Global design workbook
 
-The full195-country workbook is now in data/earth/country-designs.json, generated from individually written five-scene/material/guardian/hero seeds in country-concepts.tsv. It tracks975 planned stages,195 boss/hero concepts and5846 ordinary-actor design records. This does not unlock or claim completed gameplay for draft countries. The art/research/flag/combat release gates remain explicit. A UNESCO DataHub factual metadata snapshot provides source-linked heritage references for173 campaign units; other country-specific research and fauna validation remain pending. No UNESCO descriptive prose or photographs are copied. tests/earth-design-preview.html provides a searchable review room for every country.
+The full195-country workbook is now in data/earth/country-designs.json, generated from individually written five-scene/material/guardian/hero seeds in country-concepts.tsv. It tracks975 planned stages,195 boss/hero concepts and5846 ordinary-actor design records. The test runtime compiles a compact data bundle from this workbook. The standard campaign still uses its authored release gates. A UNESCO DataHub factual metadata snapshot provides source-linked heritage references for173 campaign units; other country-specific research and fauna validation remain pending. No UNESCO descriptive prose or photographs are copied. tests/earth-design-preview.html provides a searchable review room for every country.
 
 ## Japan authored slice
 

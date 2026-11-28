@@ -53,11 +53,82 @@
   e.earthState=mode;e.earthDuration=e.earthTimer=span;e.startX=e.x;e.startY=e.y;
   e.rushTarget=clamp(e.targetX,e.w/2+16,W-e.w/2-16);e.rushHit=false;
  }
+
+ function fan(g,e,type,shots,spread,speed,damage){
+  const middle=(shots-1)/2;
+  for(let i=0;i<shots;i++){
+   const q=projectile(g,e,type,{damage});
+   if(!q)break;
+   const angle=Math.atan2(q.vy,q.vx)+(i-middle)*spread;
+   q.vx=Math.cos(angle)*speed;
+   q.vy=Math.sin(angle)*speed;
+  }
+ }
+ function summonPrototypeMinion(g,e){
+  if(typeof g.spawn!=='function'||(g.enemies||[]).filter(other=>alive(other)&&other.earthSummoner).length>=3)return;
+  if((g.enemies||[]).some(other=>alive(other)&&other.earthSummoner===e))return;
+  const type=g.level.types.find(id=>{
+   const candidate=MM.EarthConfig.getEnemy(id);
+   return id!==kind(e)&&candidate&&['swarm','melee','projectile'].includes(candidate.ability);
+  });
+  if(!type)return;
+  const child=g.spawn(type,e.dir<0?1:-1);
+  if(!child)return;
+  child.x=clamp(e.x+e.dir*65,child.w/2+16,W-child.w/2-16);
+  child.earthSummoner=e;
+  child.earthMinionLife=8;
+  child.minion=true;
+  child.warning=.8;
+  child.maxHealth=child.health=Math.max(1,Math.round(child.maxHealth*.55));
+ }
+ function prototypeBossCast(g,e){
+  const d=design(e),{earthSkill:skill,earthPhase:phase,targetX:x}=e,damage=d.damage;
+  switch(skill){
+   case 'prototype-swoop':startRush(e,'swoop',1.15);break;
+   case 'prototype-pounce':startRush(e,'leap',.95);break;
+   case 'prototype-charge':startRush(e,'dash',.92);break;
+   case 'prototype-feather-fan':fan(g,e,'feather',phase+2,.16,220+phase*22,damage);break;
+   case 'prototype-flame-fan':fan(g,e,'burst',phase+2,.21,190+phase*18,damage);break;
+   case 'prototype-waterjet':fan(g,e,'moon-disc',phase+2,.12,240+phase*20,damage);break;
+   case 'prototype-crystal-fan':fan(g,e,'shard',phase+2,.18,225+phase*21,damage);break;
+   case 'prototype-rake':hazard(g,e,'porcelain-rake',x,F,170,110,{damage,dir:e.dir,warning:.56,life:.44});break;
+   case 'prototype-trample':
+    hazard(g,e,'shockwave',e.x,F,115,36,{damage,vx:e.dir*185,warning:.6,life:2.4});
+    break;
+   case 'prototype-ground-rift':
+    for(const step of [-1,0,1]){
+     const position=clamp(x+step*155,45,W-45);
+     hazard(g,e,'rice-rise',position,F,64,128,{damage,warning:.64+Math.abs(step)*.27,life:.68});
+    }
+    break;
+   case 'prototype-ward':e.earthWard=2+((d.variant||0)%3)*.2;break;
+   case 'prototype-windfall':
+   case 'prototype-eruption':
+   case 'prototype-tides':{
+    const safe=(e.earthCycle+d.variant)%5;
+    const type=skill==='prototype-windfall'?'wind':skill==='prototype-tides'?'moon-seal':'void-tempest';
+    for(let lane=0;lane<5;lane++){
+     if(lane===safe)continue;
+     hazard(g,e,type,96+lane*192,F,105+d.variant*4,184+10*d.variant,{
+      damage:3,warning:1.18+lane*.12,life:.76,force:type==='wind'?((lane<safe?1:-1)*100):0
+     });
+    }
+    break;
+   }
+  }
+ }
+
  function ordinaryCast(g,e){
   const d=design(e),x=e.targetX,damage=d.damage||1;
   switch(d.ability){
    case 'charge':startRush(e,'dash');return;
-   case 'leap':startRush(e,e.airborne&&d.countryId==='JPN'?'swoop':'leap',1);return;
+   case 'leap':startRush(e,e.airborne&&(d.prototype||d.countryId==='JPN')?'swoop':'leap',1);return;
+   case 'swarm':fan(g,e,'shard',3,.22,210,damage);break;
+   case 'summon':summonPrototypeMinion(g,e);break;
+   case 'elite':hazard(g,e,'porcelain-rake',clamp(x,88,W-88),F,152,105,{damage,dir:e.dir,warning:.65,life:.48});break;
+   case 'melee':
+    if(d.prototype&&e.airborne){startRush(e,'swoop',1.1);return;}
+    hazard(g,e,'blade',e.x+e.dir*55,e.y,110,80,{damage,warning:.35});break;
    case 'projectile':projectile(g,e,d.projectile||'shard',{damage});break;
    case 'burst':for(let i=-1;i<=1;i++)projectile(g,e,'burst',{damage,vy:i*75});break;
    case 'ambush':startRush(e,'ambush',.8);hazard(g,e,'ambush',x,F,90,65,{damage,warning:.8,life:.3});return;
@@ -73,6 +144,7 @@
   }
  }
  function bossCast(g,e){
+  if(design(e).prototype){prototypeBossCast(g,e);return;}
   const skill=e.earthSkill,x=e.targetX,phase=e.earthPhase,damage=2;
   switch(skill){
    case 'moon-pounce':startRush(e,'leap',.95);return;
@@ -96,6 +168,10 @@
   if(!active(g)||!owns(e))return false;
   if(g.screen!=='playing')return true;
   dt=Math.max(0,Math.min(.1,finite(dt)));if(!e.earthState)setup(g,e);if(!alive(e))return true;
+  if(e.earthSummoner){
+   e.earthMinionLife-=dt;
+   if(e.earthSummoner.dead||e.earthMinionLife<=EPS){e.dead=true;return true;}
+  }
   e.age=finite(e.age)+dt;e.hit=Math.max(0,finite(e.hit)-dt);e.earthWard=Math.max(0,e.earthWard-dt);e.earthContact=Math.max(0,e.earthContact-dt);
   if(e.phase==='warning'){e.warning-=dt;if(e.warning<=0)e.phase='active';return true;}
   if(MM.SkillManager?.frozen?.(e)||e.cosmicFrozen>0){e.cosmicFrozen=Math.max(0,finite(e.cosmicFrozen)-dt);return true;}
