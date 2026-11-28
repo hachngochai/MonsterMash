@@ -5,6 +5,17 @@
   351:{key:'chn-351',floor:.75,canopy:'chn-canopy',air:'mist',glow:'#d5e6ca'},352:{key:'chn-352',floor:.745,canopy:'chn-canopy',air:'river',glow:'#d9f0da'},353:{key:'chn-353',floor:.675,canopy:'chn-canopy',air:'dust',glow:'#ead197'},354:{key:'chn-354',floor:.75,canopy:'chn-canopy',air:'mist',glow:'#e6e8cc'},355:{key:'chn-355',floor:.71,canopy:'chn-canopy',air:'jade',glow:'#9ae3c4'},
   356:{key:'jpn-356',floor:.667,canopy:'chn-canopy',air:'mist',glow:'#e8d8ad'},357:{key:'jpn-357',floor:.665,canopy:'chn-canopy',air:'pollen',glow:'#e8d6ac'},358:{key:'jpn-358',floor:.625,canopy:null,air:'moon',glow:'#bfd7ef'},359:{key:'jpn-359',floor:.60,canopy:'chn-canopy',air:'river',glow:'#e7d8c0'},360:{key:'jpn-360',floor:.665,canopy:'chn-canopy',air:'jade',glow:'#c2e2e0'},
   361:{key:'kor-361',floor:.65,canopy:'kor-canopy',air:'mist',glow:'#dbe5d4'},362:{key:'kor-362',floor:.66,canopy:'kor-canopy',air:'pollen',glow:'#bee4cf'},363:{key:'kor-363',floor:.64,canopy:null,air:'jade',glow:'#c2e5ef'},364:{key:'kor-364',floor:.65,canopy:null,air:'river',glow:'#e9d8bf'},365:{key:'kor-365',floor:.66,canopy:null,air:'moon',glow:'#c7e7ff'},
+  366:{"key":"prk-366","floor":0.727,"canopy":null,"air":"mist","glow":"#d5eaff","note":"Thác băng bên sườn núi đón ánh bình minh."},
+  367:{"key":"prk-367","floor":0.725,"canopy":null,"air":"pollen","glow":"#d2e6c1","note":"Thân linh sam già bao quanh một lối đá phủ rêu."},
+  368:{"key":"prk-368","floor":0.734,"canopy":null,"air":"river","glow":"#edc699","note":"Ruộng bậc đá và kênh hứng mưa dưới chiều đồng."},
+  369:{"key":"prk-369","floor":0.726,"canopy":null,"air":"river","glow":"#8ee5c9","note":"Cột bazan kẹp dòng thác xanh giữa khe núi."},
+  370:{"key":"prk-370","floor":0.721,"canopy":null,"air":"mist","glow":"#f2d1e9","note":"Cổng gạc hươu trên sân đá nhìn xuống biển mây."},
+  595:{"key":"egy-595","floor":0.732,"canopy":null,"air":"river","glow":"#f5cc8d","note":"Đĩa Mặt Trời trên bờ Nile, sau dải lau giấy và cột đá."},
+  865:{"key":"deu-865","floor":0.736,"canopy":null,"air":"pollen","glow":"#efc089","note":"Cây sồi mùa thu ôm vòng di tích trên sườn rừng."},
+  1085:{"key":"usa-1085","floor":0.737,"canopy":null,"air":"mist","glow":"#d5e8ec","note":"Cổng đại bàng dưới vách granite và thác cao."},
+  1200:{"key":"bra-1200","floor":0.727,"canopy":null,"air":"pollen","glow":"#aedd8e","note":"Rễ cây khổng lồ phủ lối ven vùng rừng ngập nước."},
+  1260:{"key":"aus-1260","floor":0.721,"canopy":null,"air":"dust","glow":"#ffd3a2","note":"Bạch đàn và bậc đá sa thạch đỏ uốn quanh bồn cạn."},
+  1325:{"key":"mhl-1325","floor":0.696,"canopy":null,"air":"river","glow":"#8ce5e3","note":"Vòm vỏ ốc xà cừ ở mép một đầm san hô dưới trời sao."},
   376:{key:'vnm-376',floor:.72,canopy:'vnm-canopy',air:'river',glow:'#f4d893'},377:{key:'vnm-377',floor:.76,canopy:'vnm-canopy',air:'pollen',glow:'#ecd794'},378:{key:'vnm-378',floor:.72,canopy:'vnm-canopy',air:'mist',glow:'#d5e6e8'},379:{key:'vnm-379',floor:.67,canopy:'vnm-canopy',air:'dust',glow:'#e8ca88'},380:{key:'vnm-380',floor:.72,canopy:'vnm-canopy',air:'jade',glow:'#e8c98a'}
  });
  const keys=[...new Set(Object.values(scenes).flatMap(s=>[s.key,s.canopy].filter(Boolean)))],images=new Map(),loads=new Map(),poses=new WeakMap();

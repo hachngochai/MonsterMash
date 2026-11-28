@@ -129,7 +129,8 @@
    return id;
   });
   const boss=index===stages.length-1?makePrototypeBoss(c,profile):null;
-  const stage={id,name:environment,biome:environment,prototypeScene:environment,material,types,countryId:c.countryId,stage:index+1,
+  const name=MM.EarthScenographyData?.get(id)?.localName||environment;
+  const stage={id,name,biome:environment,prototypeScene:environment,material,types,countryId:c.countryId,stage:index+1,
    prototype:true,...(boss?{prototypeBoss:boss.id}:{})};
   prototypeStages.set(id,stage);
   return stage;

@@ -1,9 +1,122 @@
-<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="stylesheet" href="../assets/fonts/fonts.css?v=5.1.2"><style>*{box-sizing:border-box}body{margin:0;background:#0b1d22;color:#e7dec5;font:13px "Noto Sans",sans-serif;padding:24px}main{max-width:1180px;margin:auto}h1{font:700 clamp(24px,4vw,39px) "Noto Serif",Georgia,serif;margin:8px 0 12px}p{line-height:1.6;color:#adc3b5}.kicker{letter-spacing:2px;font-size:10px;color:#d7b675}nav,.controls{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}button,a,select{font:500 12px "Noto Sans",sans-serif;color:#e1d8b9;border:1px solid #73907c66;border-radius:5px;background:#203b3d;padding:10px 13px;text-decoration:none;cursor:pointer}button[aria-pressed=true]{border-color:#e3bc79;background:#58573b;color:#fff0bd}canvas{display:block;width:100%;height:auto;max-height:70dvh;object-fit:contain;background:#10272d;border:1px solid #698a7455;border-radius:10px}label{display:inline-flex;align-items:center;gap:5px;color:#b4c7b8}.status{font-size:12px;color:#e1ca94}input[type=range]{width:min(500px,70vw)}@media(max-height:500px){body{padding:12px}h1{font-size:24px}canvas{max-height:85dvh}}</style><main><title>Trái Đất · Phòng tạo hình</title><p class="kicker">MONSTER MASH · THE EARTH CHRONICLES</p><h1>Linh thú · Tạo hình chi tiết.</h1><p>Sprite mới giữ nét góc cạnh, có giải phẫu, lông, mai giáp và chất liệu riêng. Phòng xem tạo hình dùng trực tiếp renderer của game, không ghi tiến độ.</p><nav><button id="chn">Trung Quốc · 351–355</button><button id="jpn">Nhật Bản · 356–360</button><button id="kor">Hàn Quốc · 361–365</button><button id="vnm">Việt Nam · 376–380</button><a id="play" href="../?test=all&earth=VNM">Chơi thử chiến dịch ↗</a><a href="earth-design-preview.html#JPN">Thiết kế195 quốc gia ↗</a><a href="earth-transition-preview.html">Cổng hồi quy ↗</a></nav><div class="controls" id="stages"></div><canvas id="view" width="960" height="540" aria-label="Quái và linh thú của chiến dịch Trái Đất"></canvas><div class="controls"><button id="pause">Tạm dừng</button><button id="hero">Xem hóa thân anh hùng</button><label>Trạng thái<select id="pose"><option value="walk">Di chuyển</option><option value="tell">Lấy đà</option><option value="dash">Lao tới</option><option value="rest">Thu đòn</option></select></label><label>Pha boss<select id="phase"><option value="1">1 · Thức tỉnh</option><option value="2">2 · Hư Không</option><option value="3">3 · Giải phóng</option></select></label><label><input type="checkbox" id="reduced">Giảm chuyển động</label></div><p id="status" class="status"></p><p id="creatures"></p></main><script src="../js/typography.js?v=5.1.2"></script><script src="../js/earth-registry.js?v=5.1.2"></script><script src="../js/earth-config.js?v=5.1.2"></script><script src="../js/renderer.js?v=5.1.2"></script><script src="../js/earth-sprite-manifest.js?v=5.1.2"></script><script src="../js/earth-art.js?v=5.1.2"></script><script src="../js/earth-scenery.js?v=5.1.2"></script><script src="../js/earth-renderer.js?v=5.1.2"></script><script src="../js/earth-transition.js?v=5.1.2"></script><script>
-const canvas=document.getElementById('view'),c=canvas.getContext('2d');let country='VNM',stage=0,time=0,last=0,paused=false,showHero=false;const actors=new Map();function actor(d,values){if(!actors.has(d.id))actors.set(d.id,{...d});return Object.assign(actors.get(d.id),values);}
-const g={level:MM.EarthConfig.getLevel(376),time:0,screen:'playing',settings:{effects:true,reducedMotion:false},player:{x:85,y:438,w:38,h:54,dir:1,vx:90,health:5,ammo:40,grounded:true},progression:{equipped:'gun',rewards:[]},earth:{hazards:[],projectiles:[]},earthHero:{remaining:0,countryId:'VNM',guard:0,projectiles:[],flashes:[]}};
-function select(id,index=0){document.getElementById('play').href='../?test=all&earth='+id;country=id;stage=index;const co=MM.CountryRegistry.get(id);g.level=MM.EarthConfig.getLevel(co.firstMap+index);g.earthHero.countryId=id;MM.EarthArt.preloadLevel(g.level);MM.EarthScenery.preloadLevel(g.level);document.getElementById('kor').setAttribute('aria-pressed',String(id==='KOR'));document.getElementById('jpn').setAttribute('aria-pressed',String(id==='JPN'));document.getElementById('chn').setAttribute('aria-pressed',String(id==='CHN'));document.getElementById('vnm').setAttribute('aria-pressed',String(id==='VNM'));const buttons=document.getElementById('stages');buttons.replaceChildren();for(let i=0;i<5;i++){const l=MM.EarthConfig.getLevel(co.firstMap+i),b=document.createElement('button');b.textContent=i===4?'Boss · '+l.id:l.id+' · '+l.name;b.setAttribute('aria-pressed',String(index===i));b.onclick=()=>select(id,i);buttons.append(b);}document.getElementById('creatures').textContent=g.level.types.map(t=>MM.EarthConfig.enemies[t].name).join(' · ');document.getElementById('status').textContent=co.displayName+' · '+g.level.name+(g.level.boss?' · '+g.level.bossHealth.toLocaleString('vi-VN')+' HP':' · '+g.level.types.length+' tạo hình');location.hash=id+'-'+g.level.id;}
-document.getElementById('kor').onclick=()=>select('KOR');document.getElementById('jpn').onclick=()=>select('JPN');document.getElementById('chn').onclick=()=>select('CHN');document.getElementById('vnm').onclick=()=>select('VNM');document.getElementById('pause').onclick=event=>{paused=!paused;event.target.textContent=paused?'Tiếp tục':'Tạm dừng';};document.getElementById('hero').onclick=()=>{showHero=!showHero;g.player.x=showHero?150:85;document.getElementById('hero').setAttribute('aria-pressed',String(showHero));};document.getElementById('reduced').onchange=event=>g.settings.reducedMotion=event.target.checked;
-function frame(now){const dt=last?Math.min(.04,(now-last)/1000):0;last=now;if(!paused)time+=dt;g.time=time;MM.EarthRenderer.drawBackground(c,g,time);const pose=document.getElementById('pose').value,phase=Number(document.getElementById('phase').value);if(g.level.boss){const d=MM.EarthConfig.bosses[g.level.bossArchetype],e=actor(d,{archetype:d.id,boss:true,health:d.health,maxHealth:d.health,x:690+Math.sin(time*.8)*50,y:d.airborne?(d.flightHeight||330):438,dir:-1,phase:'active',earthClock:time,earthState:pose,earthPhase:phase,castProgress:(Math.sin(time*2)+1)/2,earthWard:pose==='rest'?1:0});MM.EarthRenderer.drawEnemy(c,g,e,time);}else{const types=g.level.types;for(let i=0;i<types.length;i++){const d=MM.EarthConfig.enemies[types[i]],fly=d.airborne===true||/bird|bat|eagle|firefly|wisp|crane|moth|phoenix/.test(d.shape);const e=actor(d,{archetype:d.id,x:230+i*650/types.length+Math.sin(time*1.3+i)*9,y:fly?350:438,dir:-1,phase:'active',health:d.health,earthClock:time,earthState:pose,earthPhase:phase,castProgress:(Math.sin(time*2)+1)/2});MM.EarthRenderer.drawEnemy(c,g,e,time);}}
-g.earthHero.remaining=showHero?12:0;g.earthHero.guard=showHero?1:0;if(!MM.EarthRenderer.drawHero(c,g,time))MM.Renderer.drawHunter(c,g.player,time,true,g);requestAnimationFrame(frame);}
-const hash=location.hash.slice(1).split('-'),id=['CHN','JPN','KOR','VNM'].includes(hash[0])?hash[0]:'VNM',co=MM.CountryRegistry.get(id),index=Math.max(0,Math.min(4,Number(hash[1])-co.firstMap||0));select(id,index);(MM.Typography?.ready||Promise.resolve()).then(()=>requestAnimationFrame(frame));
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="stylesheet" href="../assets/fonts/fonts.css?v=5.1.3"><style>*{box-sizing:border-box}body{margin:0;background:#0b1d22;color:#e7dec5;font:13px "Noto Sans",sans-serif;padding:24px}main{max-width:1180px;margin:auto}h1{font:700 clamp(24px,4vw,39px) "Noto Serif",Georgia,serif;margin:8px 0 12px}p{line-height:1.6;color:#adc3b5}.kicker{letter-spacing:2px;font-size:10px;color:#d7b675}nav,.controls{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}button,a,select,input[type=search]{font:500 12px "Noto Sans",sans-serif;color:#e1d8b9;border:1px solid #73907c66;border-radius:5px;background:#203b3d;padding:10px 13px;text-decoration:none;cursor:pointer}button[aria-pressed=true]{border-color:#e3bc79;background:#58573b;color:#fff0bd}canvas{display:block;width:100%;height:auto;max-height:70dvh;object-fit:contain;background:#10272d;border:1px solid #698a7455;border-radius:10px}label{display:inline-flex;align-items:center;gap:5px;color:#b4c7b8}.status{font-size:12px;color:#e1ca94}input[type=range]{width:min(500px,70vw)}@media(max-height:500px){body{padding:12px}h1{font-size:24px}canvas{max-height:85dvh}}</style><main><title>Trái Đất · Phòng tạo hình</title><p class="kicker">MONSTER MASH · THE EARTH CHRONICLES</p><h1>Phòng tạo hình Trái Đất</h1><p>Xem bối cảnh và linh thú từng màn. Mở màn tương ứng để chơi thử.</p><nav><button id="chn">Trung Quốc · 351–355</button><button id="jpn">Nhật Bản · 356–360</button><button id="kor">Hàn Quốc · 361–365</button><button id="vnm">Việt Nam · 376–380</button><a id="play" href="../?test=all&earth=VNM">Chơi thử chiến dịch ↗</a><a href="earth-design-preview.html#JPN">Thiết kế195 quốc gia ↗</a><a href="earth-transition-preview.html">Cổng hồi quy ↗</a></nav><form id="room-form" class="controls"><label>Màn hoặc quốc gia <input id="room-search" type="search" list="room-countries" placeholder="Ví dụ: 1325, MHL, Ai Cập" required></label><datalist id="room-countries"></datalist><button type="submit">Xem</button></form><div class="controls" id="stages"></div><canvas id="view" width="960" height="540" aria-label="Quái và linh thú của chiến dịch Trái Đất"></canvas><div class="controls"><button id="pause">Tạm dừng</button><button id="hero">Xem hóa thân anh hùng</button><label>Trạng thái<select id="pose"><option value="walk">Di chuyển</option><option value="tell">Lấy đà</option><option value="dash">Lao tới</option><option value="rest">Thu đòn</option></select></label><label>Pha boss<select id="phase"><option value="1">1 · Thức tỉnh</option><option value="2">2 · Hư Không</option><option value="3">3 · Giải phóng</option></select></label><label><input type="checkbox" id="reduced">Giảm chuyển động</label></div><p id="status" class="status"></p><p id="scene-note" hidden></p><p id="creatures"></p></main><script src="../js/typography.js?v=5.1.3"></script><script src="../js/earth-registry.js?v=5.1.3"></script><script src="../js/earth-prototype-designs.js?v=5.1.3"></script><script src="../js/earth-scenography-data.js?v=5.1.3"></script><script src="../js/earth-config.js?v=5.1.3"></script><script src="../js/renderer.js?v=5.1.3"></script><script src="../js/earth-sprite-manifest.js?v=5.1.3"></script><script src="../js/earth-art.js?v=5.1.3"></script><script src="../js/earth-scenery.js?v=5.1.3"></script><script src="../js/earth-scenography.js?v=5.1.3"></script><script src="../js/earth-prototype-creature-art.js?v=5.1.3"></script><script src="../js/earth-renderer.js?v=5.1.3"></script><script src="../js/earth-transition.js?v=5.1.3"></script><script>
+const canvas = document.getElementById('view');
+const c = canvas.getContext('2d');
+const player = {x:85,y:438,w:38,h:54,dir:1,vx:90,health:5,ammo:40,grounded:true};
+const g = {
+  level: null, time:0, screen:'playing', settings:{effects:true,reducedMotion:false},
+  player, progression:{equipped:'gun',rewards:[]}, earth:{hazards:[],projectiles:[]},
+  earthHero:{remaining:0,countryId:'VNM',guard:0,projectiles:[],flashes:[]}
+};
+const actors = new Map();
+const $ = id => document.getElementById(id);
+let time = 0, last = 0, paused = false, showHero = false;
+function actor(design, values) {
+  if (!actors.has(design.id)) actors.set(design.id, {...design});
+  return Object.assign(actors.get(design.id), values);
+}
+function select(id, index = 0) {
+  const country = MM.CountryRegistry.get(id);
+  if (!country) return false;
+  const level = MM.EarthConfig.getLevel(country.firstMap + index, {testMode:true});
+  if (!level) return false;
+  g.level = level;
+  g.earthHero.countryId = country.countryId;
+  actors.clear();
+  if (level.prototype && showHero) toggleHero(false);
+  $('hero').hidden = !!level.prototype;
+  MM.EarthArt.preloadLevel(level);
+  MM.EarthScenery.preloadLevel(level);
+  $('play').href = '../?test=all&earth=' + level.id + '&v=5.1.3';
+  for (const key of ['CHN','JPN','KOR','VNM']) {
+    $(key.toLowerCase()).setAttribute('aria-pressed', String(country.countryId===key));
+  }
+  const list = $('stages');
+  list.replaceChildren();
+  for (let slot=0; slot<5; slot++) {
+    const map = MM.EarthConfig.getLevel(country.firstMap+slot,{testMode:true});
+    const button = document.createElement('button');
+    button.textContent = map.id + ' · ' + (map.boss?'Boss · ':'') + map.name;
+    button.setAttribute('aria-pressed', String(index===slot));
+    button.onclick = () => select(country.countryId,slot);
+    list.append(button);
+  }
+  const boss = level.boss && MM.EarthConfig.getEnemy(level.bossArchetype);
+  const plan = MM.EarthScenographyData?.get(level.id);
+  $('status').textContent = country.displayName + ' · ' + level.name +
+    (boss?' · '+boss.name+' · '+boss.health.toLocaleString('vi-VN')+' HP':'');
+  $('creatures').textContent = level.types.map(type=>MM.EarthConfig.getEnemy(type).name).join(' · ');
+  const note = MM.EarthScenery.scenes[level.id]?.note || plan?.note;
+  $('scene-note').textContent = note || '';
+  $('scene-note').hidden = !note;
+  $('room-search').value = '';
+  $('room-search').setCustomValidity('');
+  const hash = '#'+country.countryId+'-'+level.id;
+  if (location.hash !== hash) history.replaceState(null,'',hash);
+  return true;
+}
+function toggleHero(next = !showHero) {
+  showHero = next;
+  player.x = showHero ? 150 : 85;
+  $('hero').setAttribute('aria-pressed', String(showHero));
+}
+const fold = value => value.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[đĐ]/g,'d').toLowerCase().trim();
+const countries = MM.CountryRegistry.countries;
+for (const country of countries) {
+  const option = document.createElement('option');
+  option.value = country.displayName;
+  option.label = country.countryId+' · '+country.firstMap+'–'+country.lastMap;
+  $('room-countries').append(option);
+}
+$('room-form').onsubmit = event => {
+  event.preventDefault();
+  const input = $('room-search');
+  const query = fold(input.value);
+  const exactStage = Number(query.replace(/^man\s+/,''));
+  const country = Number.isInteger(exactStage) && exactStage>=351
+    ? MM.CountryRegistry.forLevel(exactStage)
+    : MM.CountryRegistry.get(query) || countries.find(co=>fold(co.displayName)===query);
+  if (country && select(country.countryId, exactStage>=351?exactStage-country.firstMap:0)) return;
+  input.setCustomValidity('Nhập số màn từ 351 đến 1325, tên hoặc mã quốc gia.');
+  input.reportValidity();
+};
+$('room-search').oninput = event => event.target.setCustomValidity('');
+for (const id of ['CHN','JPN','KOR','VNM']) $(id.toLowerCase()).onclick = () => select(id);
+$('pause').onclick = event => {
+  paused = !paused;
+  event.target.textContent = paused?'Tiếp tục':'Tạm dừng';
+};
+$('hero').onclick = () => toggleHero();
+$('reduced').onchange = event => g.settings.reducedMotion = event.target.checked;
+
+function frame(now) {
+  const dt = last?Math.min(.04,(now-last)/1000):0;
+  last = now;
+  if(!paused) time += dt;
+  g.time = time;
+  g.screen = paused?'paused':'playing';
+  MM.EarthRenderer.drawBackground(c,g,time);
+  const pose = $('pose').value, phase = Number($('phase').value);
+  const boss = g.level.boss && MM.EarthConfig.getEnemy(g.level.bossArchetype);
+  const designs = boss ? [boss] : g.level.types.map(type=>MM.EarthConfig.getEnemy(type));
+  for (let i=0;i<designs.length;i++) {
+    const design = designs[i];
+    const airborne = design.airborne===true || (!boss && /bird|bat|eagle|firefly|wisp|crane|moth|phoenix/.test(design.shape));
+    const x = boss?690+Math.sin(time*.8)*50:230+i*650/designs.length+Math.sin(time*1.3+i)*9;
+    const e = actor(design,{
+      archetype:design.id,boss:!!boss,health:design.health,maxHealth:design.health,phase:'active',
+      x,y:airborne?(design.flightHeight||350):438,dir:-1,earthClock:time,earthState:pose,earthPhase:phase,
+      castProgress:(Math.sin(time*2)+1)/2,earthWard:boss&&pose==='rest'?1:0
+    });
+    MM.EarthRenderer.drawEnemy(c,g,e,time);
+  }
+  g.earthHero.remaining = showHero ? 12 : 0;
+  g.earthHero.guard = showHero ? 1 : 0;
+  if(!MM.EarthRenderer.drawHero(c,g,time)) MM.Renderer.drawHunter(c,player,time,true,g);
+  requestAnimationFrame(frame);
+}
+const [countryId,stageId] = location.hash.slice(1).split('-');
+const chosen = MM.CountryRegistry.get(countryId) || MM.CountryRegistry.forLevel(Number(countryId)) || MM.CountryRegistry.get('VNM');
+const stage = Number(stageId||countryId);
+select(chosen.countryId, stage>=chosen.firstMap&&stage<=chosen.lastMap?stage-chosen.firstMap:0);
+(MM.Typography?.ready||Promise.resolve()).then(()=>requestAnimationFrame(frame));
 </script></html>

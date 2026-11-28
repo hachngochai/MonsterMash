@@ -1,0 +1,192 @@
+{
+  "mode": "Built-in ImageGen",
+  "jobs": [
+    {
+      "id": 366,
+      "key": "prk-366",
+      "prompt": "Tundra mountain pass inspired by the Korean peninsula's northern highlands. A panoramic fluted snowy wall and a blue icefall descending off center left, wind-carved stone in side lighting. Low sunlight breaks over the right skyline; snowy shrubs and windblown powder; a broad uninterrupted flat snow-dusted blue-gray slate footpath; winter blue with a thin apricot horizon. Use case: illustration-story. Asset type: a finished single landscape background for a 2D side-view action game. Render as wide 16:9. Detailed illustrated adventure game style, strongly painted natural rock shapes with textured brushwork, intricate local environmental details in the distance/framing and restrained contrast in the center where sprites are drawn. Cinematic multilayer depth, substantial atmosphere, deliberate focal architecture without a generic floor or repeated hills. IMPORTANT: a clear wide flat horizontal footpath across the full width, with its NEAR lower edge precisely at 73% of image height and a solid textured foreground underneath filling bottom 27%. Level side perspective and art only. No text, watermark, framing borders, people, monsters, combat graphics or interface.",
+      "output": {
+        "file": "assets/backgrounds/earth-v2/prk-366.webp",
+        "width": 1600,
+        "height": 900,
+        "bytes": 387508,
+        "type": "scene",
+        "id": 366
+      }
+    },
+    {
+      "id": 367,
+      "key": "prk-367",
+      "prompt": "Intimate old fir forest hollow inspired by Korean highlands. Immense crimson fir trunks near both edges rise out of soft green moss with a broken rocky stream far behind them. Cool sage and blue among the trunks, sparse warm shafts through interlaced needles, orange fungi on roots, a horizontal mossy stone fight path in front. Use case: illustration-story. Asset type: a finished single landscape background for a 2D side-view action game. Render as wide 16:9. Detailed illustrated adventure game style, strongly painted natural rock shapes with textured brushwork, intricate local environmental details in the distance/framing and restrained contrast in the center where sprites are drawn. Cinematic multilayer depth, substantial atmosphere, deliberate focal architecture without a generic floor or repeated hills. IMPORTANT: a clear wide flat horizontal footpath across the full width, with its NEAR lower edge precisely at 73% of image height and a solid textured foreground underneath filling bottom 27%. Level side perspective and art only. No text, watermark, framing borders, people, monsters, combat graphics or interface.",
+      "output": {
+        "file": "assets/backgrounds/earth-v2/prk-367.webp",
+        "width": 1600,
+        "height": 900,
+        "bytes": 471416,
+        "type": "scene",
+        "id": 367
+      }
+    },
+    {
+      "id": 368,
+      "key": "prk-368",
+      "prompt": "Highland stone terraces after rain. Distinct stepped dry-laid basalt walls form broad alternating bands, narrow water channels reflect pale apricot clouds, tiny herb plots and warm brush grass, distant mountains only atmospheric. A sheltered corridor of dressed stone forms the continuous flat front combat path. Copper gold and slate, cloudy dusk. Use case: illustration-story. Asset type: a finished single landscape background for a 2D side-view action game. Render as wide 16:9. Detailed illustrated adventure game style, strongly painted natural rock shapes with textured brushwork, intricate local environmental details in the distance/framing and restrained contrast in the center where sprites are drawn. Cinematic multilayer depth, substantial atmosphere, deliberate focal architecture without a generic floor or repeated hills. IMPORTANT: a clear wide flat horizontal footpath across the full width, with its NEAR lower edge precisely at 73% of image height and a solid textured foreground underneath filling bottom 27%. Level side perspective and art only. No text, watermark, framing borders, people, monsters, combat graphics or interface.",
+      "output": {
+        "file": "assets/backgrounds/earth-v2/prk-368.webp",
+        "width": 1600,
+        "height": 900,
+        "bytes": 440644,
+        "type": "scene",
+        "id": 368
+      }
+    },
+    {
+      "id": 369,
+      "key": "prk-369",
+      "prompt": "Frosty basalt gorge, steep naturally jointed column cliffs on BOTH sides leading the eye to a low bright turquoise waterfall in the distance. Teal channel behind the foreground, alternating ochre mineral stains and charcoal columns, dim green ambient light, wet horizontal black stone shelf as fight floor. Strong cave-like framing, zero decorative temple pillars. Use case: illustration-story. Asset type: a finished single landscape background for a 2D side-view action game. Render as wide 16:9. Detailed illustrated adventure game style, strongly painted natural rock shapes with textured brushwork, intricate local environmental details in the distance/framing and restrained contrast in the center where sprites are drawn. Cinematic multilayer depth, substantial atmosphere, deliberate focal architecture without a generic floor or repeated hills. IMPORTANT: a clear wide flat horizontal footpath across the full width, with its NEAR lower edge precisely at 73% of image height and a solid textured foreground underneath filling bottom 27%. Level side perspective and art only. No text, watermark, framing borders, people, monsters, combat graphics or interface.",
+      "output": {
+        "file": "assets/backgrounds/earth-v2/prk-369.webp",
+        "width": 1600,
+        "height": 900,
+        "bytes": 406942,
+        "type": "scene",
+        "id": 369
+      }
+    },
+    {
+      "id": 370,
+      "key": "prk-370",
+      "prompt": "Fantasy sanctuary in cloud seas in a northern Korean highland dawn. A scenic large oval basalt gate with restrained antler motifs and two weathered carved stone deer on the upper left of a remote hazy terrace, little copper lamps, a huge sea of clouds under jagged ridge teeth. Violet and palest warm gold. Wide clean stone fighting terrace in front with horizontal path. Use case: illustration-story. Asset type: a finished single landscape background for a 2D side-view action game. Render as wide 16:9. Detailed illustrated adventure game style, strongly painted natural rock shapes with textured brushwork, intricate local environmental details in the distance/framing and restrained contrast in the center where sprites are drawn. Cinematic multilayer depth, substantial atmosphere, deliberate focal architecture without a generic floor or repeated hills. IMPORTANT: a clear wide flat horizontal footpath across the full width, with its NEAR lower edge precisely at 73% of image height and a solid textured foreground underneath filling bottom 27%. Level side perspective and art only. No text, watermark, framing borders, people, monsters, combat graphics or interface.",
+      "output": {
+        "file": "assets/backgrounds/earth-v2/prk-370.webp",
+        "width": 1600,
+        "height": 900,
+        "bytes": 352104,
+        "type": "scene",
+        "id": 370
+      }
+    },
+    {
+      "id": 595,
+      "key": "egy-595",
+      "prompt": "Fantasy Nile sun sanctuary in an Egyptian river basin at dawn. One massive sandstone solar disk held between partially crumbled wing-shaped pylons in the far background on the RIGHT, a long blue Nile water ribbon winding past papyrus and small colonnades, mesas in warm haze. Polished horizontal sandstone embankment as clear fight floor. Cool teal water and terracotta-pink morning, avoid generic desert dunes. Use case: illustration-story. Asset type: a finished single landscape background for a 2D side-view action game. Render as wide 16:9. Detailed illustrated adventure game style, strongly painted natural rock shapes with textured brushwork, intricate local environmental details in the distance/framing and restrained contrast in the center where sprites are drawn. Cinematic multilayer depth, substantial atmosphere, deliberate focal architecture without a generic floor or repeated hills. IMPORTANT: a clear wide flat horizontal footpath across the full width, with its NEAR lower edge precisely at 73% of image height and a solid textured foreground underneath filling bottom 27%. Level side perspective and art only. No text, watermark, framing borders, people, monsters, combat graphics or interface.",
+      "output": {
+        "file": "assets/backgrounds/earth-v2/egy-595.webp",
+        "width": 1600,
+        "height": 900,
+        "bytes": 389516,
+        "type": "scene",
+        "id": 595
+      }
+    },
+    {
+      "id": 865,
+      "key": "deu-865",
+      "prompt": "Fantasy woodland crown in Germany. An enormous wind-twisted autumn oak growing through the broken circular stone crown of an old hilltop watchtower on the LEFT, deep beech ravine behind, mist in amber shafts. Rust-red leaves above, deep green-black trunks and a horizontal weathered masonry fight walkway in front. No mountains or orientalist architecture. Use case: illustration-story. Asset type: a finished single landscape background for a 2D side-view action game. Render as wide 16:9. Detailed illustrated adventure game style, strongly painted natural rock shapes with textured brushwork, intricate local environmental details in the distance/framing and restrained contrast in the center where sprites are drawn. Cinematic multilayer depth, substantial atmosphere, deliberate focal architecture without a generic floor or repeated hills. IMPORTANT: a clear wide flat horizontal footpath across the full width, with its NEAR lower edge precisely at 73% of image height and a solid textured foreground underneath filling bottom 27%. Level side perspective and art only. No text, watermark, framing borders, people, monsters, combat graphics or interface.",
+      "output": {
+        "file": "assets/backgrounds/earth-v2/deu-865.webp",
+        "width": 1600,
+        "height": 900,
+        "bytes": 501954,
+        "type": "scene",
+        "id": 865
+      }
+    },
+    {
+      "id": 1085,
+      "key": "usa-1085",
+      "prompt": "Fantasy bald-eagle sky sanctuary inspired by the North American granite ranges and their conifer valleys. Vast curved glacial granite cliff and a long thin distant waterfall across a deep gorge, one Bronze Eagle lintel and cairn high on the RIGHT with torn weather pennants. Cold blue afternoon with clear strong contrast. Foreground canyon rock footpath exactly horizontal across the arena. Use case: illustration-story. Asset type: a finished single landscape background for a 2D side-view action game. Render as wide 16:9. Detailed illustrated adventure game style, strongly painted natural rock shapes with textured brushwork, intricate local environmental details in the distance/framing and restrained contrast in the center where sprites are drawn. Cinematic multilayer depth, substantial atmosphere, deliberate focal architecture without a generic floor or repeated hills. IMPORTANT: a clear wide flat horizontal footpath across the full width, with its NEAR lower edge precisely at 73% of image height and a solid textured foreground underneath filling bottom 27%. Level side perspective and art only. No text, watermark, framing borders, people, monsters, combat graphics or interface.",
+      "output": {
+        "file": "assets/backgrounds/earth-v2/usa-1085.webp",
+        "width": 1600,
+        "height": 900,
+        "bytes": 441682,
+        "type": "scene",
+        "id": 1085
+      }
+    },
+    {
+      "id": 1200,
+      "key": "bra-1200",
+      "prompt": "Fantasy Amazon crown: colossally buttressed kapok fig enclosed by twisting hanging vines bearing deep-jade seed pods, tropical canopy layered into a distant forest flooded with water and lavender dawn fog, winding river reflections far behind the arena. Escarpment of dark soil and wood roots under an even sandstone trail for the fight. Deep emerald and plum; no pyramids or fabricated historic culture. Use case: illustration-story. Asset type: a finished single landscape background for a 2D side-view action game. Render as wide 16:9. Detailed illustrated adventure game style, strongly painted natural rock shapes with textured brushwork, intricate local environmental details in the distance/framing and restrained contrast in the center where sprites are drawn. Cinematic multilayer depth, substantial atmosphere, deliberate focal architecture without a generic floor or repeated hills. IMPORTANT: a clear wide flat horizontal footpath across the full width, with its NEAR lower edge precisely at 73% of image height and a solid textured foreground underneath filling bottom 27%. Level side perspective and art only. No text, watermark, framing borders, people, monsters, combat graphics or interface.",
+      "output": {
+        "file": "assets/backgrounds/earth-v2/bra-1200.webp",
+        "width": 1600,
+        "height": 900,
+        "bytes": 440782,
+        "type": "scene",
+        "id": 1200
+      }
+    },
+    {
+      "id": 1260,
+      "key": "aus-1260",
+      "prompt": "Original fantasy red-sand sanctuary inspired by central Australia's layered red sandstone country, with a group of weather-eroded red escarpments and deep dusty shadow, silver spinifex and one pale ghost gum twisting over a lens-shaped dry rock pool. Warm low side light and a wide uninterrupted horizontal warm-gray sandstone walking ledge. No fabricated rock art or recreations of sacred sites. Use case: illustration-story. Asset type: a finished single landscape background for a 2D side-view action game. Render as wide 16:9. Detailed illustrated adventure game style, strongly painted natural rock shapes with textured brushwork, intricate local environmental details in the distance/framing and restrained contrast in the center where sprites are drawn. Cinematic multilayer depth, substantial atmosphere, deliberate focal architecture without a generic floor or repeated hills. IMPORTANT: a clear wide flat horizontal footpath across the full width, with its NEAR lower edge precisely at 73% of image height and a solid textured foreground underneath filling bottom 27%. Level side perspective and art only. No text, watermark, framing borders, people, monsters, combat graphics or interface.",
+      "output": {
+        "file": "assets/backgrounds/earth-v2/aus-1260.webp",
+        "width": 1600,
+        "height": 900,
+        "bytes": 411328,
+        "type": "scene",
+        "id": 1260
+      }
+    },
+    {
+      "id": 1325,
+      "key": "mhl-1325",
+      "prompt": "Fantasy horizon-wave sanctuary inspired by low coral atolls of the Marshall Islands. Low ring of palm-covered sand and dark coral rubble encloses an extraordinarily calm shallow lagoon: absolutely no high mountains. In the far right a unique arch formed of giant overlapping nautilus shell plates rises out over the ocean, pearl colors under night stars and mint bioluminescent water. Subdued open center and a broad continuous low shell limestone fight platform, aqua clear water behind. Use case: illustration-story. Asset type: a finished single landscape background for a 2D side-view action game. Render as wide 16:9. Detailed illustrated adventure game style, strongly painted natural rock shapes with textured brushwork, intricate local environmental details in the distance/framing and restrained contrast in the center where sprites are drawn. Cinematic multilayer depth, substantial atmosphere, deliberate focal architecture without a generic floor or repeated hills. IMPORTANT: a clear wide flat horizontal footpath across the full width, with its NEAR lower edge precisely at 73% of image height and a solid textured foreground underneath filling bottom 27%. Level side perspective and art only. No text, watermark, framing borders, people, monsters, combat graphics or interface.",
+      "output": {
+        "file": "assets/backgrounds/earth-v2/mhl-1325.webp",
+        "width": 1600,
+        "height": 900,
+        "bytes": 372688,
+        "type": "scene",
+        "id": 1325
+      }
+    },
+    {
+      "key": "prk_guardian",
+      "prompt": "A majestic northern Korean highland fantasy guardian in the form of a mountain deer, not a horse. Convincing deer posture with long articulated legs, four split hooves, muscular shoulders, gray-brown winter coat and a short tail. Broad open branching antlers like dark basalt grown through with pale frost, mineral armor plates at shoulders and narrow green-gold fissures. Windblown fur and snow on its back, bright copper iris, entirely self-contained silhouette. Side profile facing right with slight three-quarter view. Use case: stylized-concept. Asset type: one isolated boss sprite for a 2D fantasy game, detailed painterly adventure style with angular light and weathered facets, strong readable anatomy at small sizes, colors slightly desaturated with a distinctive clean outline. Single whole character centered with margins, genuine transparent alpha outside the subject and between limbs, no terrain, no shadow, no fog, no floating background objects or text. Broad horizontal framing.",
+      "output": {
+        "file": "assets/sprites/earth-v2/prk_guardian.webp",
+        "width": 869,
+        "height": 840,
+        "bytes": 237996,
+        "type": "sprite"
+      }
+    },
+    {
+      "key": "mhl_guardian",
+      "prompt": "A powerful fantasy sea turtle guardian, inspired by a marine green turtle, with low near-horizontal anatomically believable posture. FOUR long ocean turtle flippers, no square legs, not a tortoise, broad green beak and detailed expressive eye. Egg-shaped shell of large ridged overlapping shell scutes, midnight lapis and sea jade edged subtly iridescent pearl, small natural coral details near its back, pearlescent veins. Swimming toward RIGHT in side profile with faint overhead perspective. Whole flippers and shell in frame. Use case: stylized-concept. Asset type: one isolated boss sprite for a 2D fantasy game, detailed painterly adventure style with angular light and weathered facets, strong readable anatomy at small sizes, colors slightly desaturated with a distinctive clean outline. Single whole character centered with margins, genuine transparent alpha outside the subject and between limbs, no terrain, no shadow, no fog, no floating background objects or text. Broad horizontal framing.",
+      "output": {
+        "file": "assets/sprites/earth-v2/mhl_guardian.webp",
+        "width": 1000,
+        "height": 501,
+        "bytes": 170136,
+        "type": "sprite"
+      }
+    },
+    {
+      "key": "bra_guardian",
+      "prompt": "Amazonian fantasy jaguar guardian, a formidable low-slung big cat with distinctly thick head and wide nose, powerful jointed paws and long curling tail, cream gold pelt and distinctly shaped dark jaguar rosettes. Ancient dark jade shoulder armor shaped by roots, a subtle violet reflected light, emerald eyes. Completely clear crouched side profile facing right with a touch of three-quarter angle. Use case: stylized-concept. Asset type: one isolated boss sprite for a 2D fantasy game, detailed painterly adventure style with angular light and weathered facets, strong readable anatomy at small sizes, colors slightly desaturated with a distinctive clean outline. Single whole character centered with margins, genuine transparent alpha outside the subject and between limbs, no terrain, no shadow, no fog, no floating background objects or text. Broad horizontal framing.",
+      "output": {
+        "file": "assets/sprites/earth-v2/bra_guardian.webp",
+        "width": 1000,
+        "height": 493,
+        "bytes": 214640,
+        "type": "sprite"
+      }
+    },
+    {
+      "key": "egy_guardian",
+      "prompt": "Stone falcon guardian, a believable peregrine-like falcon with hooked beak, long pointed wings and swept tail feathers, fully extended in flying strike pose, facing right. Carved sandstone layers with weathered gold foil crownlike trim, dark teal and muted lapis feather accents, bright natural eye on unmoving profile. Egyptian sun motifs on breast plate restrained, original fantasy design rather than archaeological artifact. Use case: stylized-concept. Asset type: one isolated boss sprite for a 2D fantasy game, detailed painterly adventure style with angular light and weathered facets, strong readable anatomy at small sizes, colors slightly desaturated with a distinctive clean outline. Single whole character centered with margins, genuine transparent alpha outside the subject and between limbs, no terrain, no shadow, no fog, no floating background objects or text. Broad horizontal framing.",
+      "output": {
+        "file": "assets/sprites/earth-v2/egy_guardian.webp",
+        "width": 1000,
+        "height": 507,
+        "bytes": 184766,
+        "type": "sprite"
+      }
+    }
+  ]
+}

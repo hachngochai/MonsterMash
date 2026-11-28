@@ -1,4 +1,4 @@
-# Trái Đất Phục Hưng · playtest 5.1.2
+# Trái Đất Phục Hưng · playtest 5.1.3
 
 The 195-country playtest covers stages 351–1325. The two polar regions are tracked separately.
 
@@ -22,7 +22,7 @@ HP formulas and hero12s/45s are from the prompt. Quotas12/15/18/20/15, caps4/4/5
 
 Normal mode requires completion of350, then each previous stage. China is the first release slice. Japan and Korea are now authored; North Korea and Mongolia remain planned, so Vietnam is available for review through `?test=all&earth=VNM` until that path is authored. Test links do not overwrite regular saves and do not fabricate permanent flags; defeat a boss to exercise its reward, or use the isolated art/hero room.
 
-The 191 other country campaigns use their workbook stage concepts and combat designs in test-all mode. They share procedural scene and creature rendering, and test victories count only for the session. Dedicated art, flag and hero rewards remain part of the authored campaign workflow. Both polar regions stay unavailable.
+The 191 other country campaigns use their workbook stage concepts and combat designs in test-all mode. Each stage has a named visual composition. Scenes reuse drawing techniques and anatomy profiles, while their terrain, silhouettes, lighting, foreground and placement follow the scene direction for that stage. Test victories count only for the session. Dedicated art, flag and hero rewards remain part of the authored campaign workflow. Both polar regions stay unavailable.
 
 ## Integration points
 

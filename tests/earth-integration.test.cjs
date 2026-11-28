@@ -1,11 +1,12 @@
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm');
 const legacy=['abyss-config','underwater-config','middle-sea-config','predator-sea-config','deep-sea-config','final-sea-config','island-config','cosmic-config','cosmic-balance','campaign','bosses','golem','wolves','kong','dragons','mythic','abyss-combat','underwater','merfolk','underwater-enemies','boss160','middle-sea-enemies','boss170','predator-sea-enemies','boss-180','deep-sea-enemies','boss190','final-sea-enemies','boss200','save-manager','boss-manager','map-manager','skill-manager','lightning-orb','weapon-manager','input-manager','key-bindings','island-combat','resurrection-rewards','cosmic-combat','cosmic-rewards','ufo-transition','story','game'];
-function fixture(earth=true,raw=null){let value=raw?JSON.stringify(raw):null;const scope=vm.createContext({});const modules=legacy.slice();if(earth){modules.splice(modules.indexOf('campaign'),0,'earth-registry','earth-prototype-designs','earth-config','earth-save');modules.splice(modules.indexOf('game'),0,'earth-combat','earth-rewards','earth-transition');}for(const name of modules)vm.runInContext(fs.readFileSync('js/'+name+'.js','utf8'),scope,{filename:name});const MM=scope.MM,g=new MM.Game({headless:true,testMode:true,random:()=>.5,storage:{getItem:()=>value,setItem(k,v){value=v;}}});return {MM,g,read:()=>value&&JSON.parse(value)};}
+function fixture(earth=true,raw=null){let value=raw?JSON.stringify(raw):null;const scope=vm.createContext({});const modules=legacy.slice();if(earth){modules.splice(modules.indexOf('campaign'),0,'earth-registry','earth-prototype-designs','earth-scenography-data','earth-config','earth-save');modules.splice(modules.indexOf('game'),0,'earth-combat','earth-rewards','earth-transition');}for(const name of modules)vm.runInContext(fs.readFileSync('js/'+name+'.js','utf8'),scope,{filename:name});const MM=scope.MM,g=new MM.Game({headless:true,testMode:true,random:()=>.5,storage:{getItem:()=>value,setItem(k,v){value=v;}}});return {MM,g,read:()=>value&&JSON.parse(value)};}
 function target(g,type=g.level.types[0]){const e=g.spawn(type,1);Object.assign(e,{phase:'active',warning:0,x:650,y:438,earthNext:999});return e;}
 test('195-country registry reserves exact stable ranges; only authored content is playable',()=>{const {MM}=fixture();assert.equal(MM.CountryRegistry.countries.length,195);assert.equal(new Set(MM.CountryRegistry.countries.map(c=>c.countryId)).size,195);for(const [i,c] of MM.CountryRegistry.countries.entries()){assert.equal(c.countryIndex,i);assert.equal(c.firstMap,351+5*i);assert.equal(c.lastMap,355+5*i);}assert.equal(MM.CountryRegistry.get('VNM').firstMap,376);assert.equal(MM.CountryRegistry.get('EGY').firstMap,591);assert.equal(MM.CountryRegistry.get('DEU').firstMap,861);assert.equal(MM.CountryRegistry.get('USA').firstMap,1081);assert.equal(MM.CountryRegistry.get('AUS').firstMap,1256);assert.equal(MM.CountryRegistry.countries.filter(c=>c.status==='playable').length,4);assert.equal(MM.EarthConfig.playableIds.length,20);assert.equal(MM.GameplayValidator.earth().ok,true);});
 test('all 195 countries expose five combat stages and a unique guardian in test mode', () => {
   const {MM, g} = fixture();
   const seenBosses = new Set();
+  const mapCompositions = new Set();
   assert.equal(g.campaignLevelCount, 1325);
   assert.equal(MM.EarthConfig.testIds.length, 975);
   assert.equal(MM.EarthConfig.prototypeIds.length, 955);
@@ -17,6 +18,15 @@ test('all 195 countries expose five combat stages and a unique guardian in test 
       assert.equal(level.countryId, country.countryId);
       assert.equal(level.boss, id === country.lastMap);
       assert.equal(Boolean(level.prototype), country.status !== 'playable');
+      const scene = MM.EarthScenographyData.get(id);
+      if (level.prototype) {
+        assert.equal(scene.countryId, country.countryId);
+        assert.equal(scene.concept, level.prototypeScene);
+        assert.equal(scene.localName, level.name);
+        const composition = [scene.material,scene.terrain,scene.landmark,scene.arrangement,scene.light,scene.anchor,scene.scale,scene.horizon,scene.foreground,scene.accents,scene.weather].join('|');
+        assert.ok(!mapCompositions.has(composition), String(id));
+        mapCompositions.add(composition);
+      } else assert.equal(scene, null);
       assert.ok(level.types.length >= 5);
       for (const type of level.types) {
         const actor = MM.EarthConfig.getEnemy(type);
@@ -36,6 +46,7 @@ test('all 195 countries expose five combat stages and a unique guardian in test 
     }
   }
   assert.equal(seenBosses.size, 195);
+  assert.equal(mapCompositions.size, 955);
   assert.equal(g.start(1326), false);
   assert.equal(g.start(1345), false);
 });

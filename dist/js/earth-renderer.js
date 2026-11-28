@@ -150,7 +150,8 @@
   }
  }
  const naturalBounds={crab:[140,83],fish:[150,88],firefly:[145,109],snake:[128,47],mud:[88,73],treant:[113,146],beetle:[110,112],bat:[144,112],wisp:[67,97],sprout:[83,112],wind:[95,110],goat:[132,120],eagle:[154,117],scarab:[110,105],stoneSnake:[130,57],guardian:[110,143],bird:[144,105],drum:[99,91],golem:[110,115],phoenix:[144,122],water:[75,110],tree:[123,147],shadow:[63,106],crystal:[86,109],buffalo:[144,119],panda:[140,124],turtle:[144,87],crane:[162,106],moth:[145,109],lantern:[77,105],scroll:[85,94],terrace:[110,118],riverOtter:[140,89],bambooRat:[140,105],cloudLion:[145,110],dragonKite:[141,107],stoneBell:[88,108],koi:[150,88],teaSprout:[88,112]};
- function drawEnemy(c,g,e,time=0){if(!g.level?.earth)return false;const d=resolve(e);if(!d)return false;if(!d.prototype&&MM.EarthArt?.draw(c,g,e,time))return true;
+ function drawEnemy(c,g,e,time=0){if(!g.level?.earth)return false;const d=resolve(e);if(!d)return false;if(MM.EarthArt?.draw(c,g,e,time))return true;
+  if(d.prototype&&MM.EarthPrototypeCreatureArt?.draw(c,g,e,d,time))return true;
   const moving=g.settings?.effects!==false&&!g.settings?.reducedMotion,t=moving?(Number.isFinite(e.earthClock)?e.earthClock:time):0,p0=palettes[d.countryId||g.level.countryId]||palettes.VNM;
   const p={...p0},material=materials[d.shape];if(material){[p.body,p.light,p.dark]=material;}if(d.prototype){Object.assign(p,prototypeEnemyPalette(d));}else if(e.boss){p.body=d.shape==='buffalo'?'#b5983e':'#79a489';p.light=d.shape==='buffalo'?'#f0d989':'#dbdfc1';p.gold='#eac972';}
   const tell=e.earthState==='tell',dash=e.earthState==='dash',phase=e.earthPhase||1,warning=tell?Math.sin(clamp(e.castProgress||0)*Math.PI)*.09:0;
@@ -487,7 +488,11 @@
   return true;
  }
 
- function drawBackground(c,g,time=0){if(!g.level?.earth)return false;if(g.level.prototype===true)return drawPrototypeBackground(c,g,time);if(MM.EarthScenery?.draw(c,g,time))return true;const co=country(g),id=co?.countryId||g.level.countryId||'VNM',p=palettes[id]||palettes.VNM,stage=((g.level.id-(co?.firstMap||g.level.id))%5+5)%5;
+ function drawBackground(c,g,time=0){if(!g.level?.earth)return false;if(MM.EarthScenery?.draw(c,g,time))return true;
+  if(g.level.prototype===true){
+   if(MM.EarthScenography?.draw(c,g,time))return true;
+   return drawPrototypeBackground(c,g,time);
+  }const co=country(g),id=co?.countryId||g.level.countryId||'VNM',p=palettes[id]||palettes.VNM,stage=((g.level.id-(co?.firstMap||g.level.id))%5+5)%5;
   const scene=g.level.earthScene||g.level.biome||(['river','bamboo','karst','courtyard','sanctuary'][stage]),sceneIndex=['delta','river'].includes(scene)?0:scene==='bamboo'?1:scene==='karst'?2:3,moving=g.settings?.effects!==false&&!g.settings?.reducedMotion,t=moving&&Number.isFinite(time)?time:0;
   c.save();const sky=c.createLinearGradient(0,0,0,H);sky.addColorStop(0,stage>2?'#1b4446':'#65958e');sky.addColorStop(.65,stage>2?'#759780':'#b3c5a0');sky.addColorStop(1,'#d6d0a0');rect(c,0,0,W,H,sky);
   // Far landscape is assembled from stair-stepped geological silhouettes.

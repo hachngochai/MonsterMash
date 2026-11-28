@@ -9,3 +9,5 @@ A family asset serves its first authored actor; later regional variants use thei
 Japan adds32 creature sprites and one fictional hero. Together the three countries have94 actor sprites and one hero sprite. Japan prompt set and asset dimensions: docs/japan-art-prompts.json.
 
 Korea361–365 adds25 original ordinary-actor sprites, one Moon-Seal White Tiger boss, one fictional Moon Keeper hero and5 unique scene plates with a pine canopy overlay. Built-in image_gen prompt set and processing metadata: docs/korea-art-prompts.json. The art uses fantasy celadon/cobalt/ivory materials; it is not a historical reconstruction or an official mascot claim.
+
+The Earth map art pass adds 11 illustrated landscapes and four alpha guardian sprites using built-in ImageGen. Scene subjects, prompts and bundled asset metadata are in docs/earth-map-art.json.
