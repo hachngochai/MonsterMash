@@ -5,3 +5,5 @@
 Final prompts and asset dimensions: docs/earth-background-prompts.json. Technical processing: resize and WebP encoding only. The game aligns each calibrated image walk plane to y438 at uniform scale; background art never defines collision. Near foliage, mist, pollen and reflection effects use the existing scene clock and respect reduced motion. All art ships locally.
 
 Japan adds5 scene plates (356–360), giving15 authored scene plates total. Its source notes and prompts are in docs/japan-art-prompts.json and the country source registry. The moon garden is original fantasy scenery.
+
+Korea361–365 adds25 original ordinary-actor sprites, one Moon-Seal White Tiger boss, one fictional Moon Keeper hero and5 unique scene plates with a pine canopy overlay. Built-in image_gen prompt set and processing metadata: docs/korea-art-prompts.json. The art uses fantasy celadon/cobalt/ivory materials; it is not a historical reconstruction or an official mascot claim.

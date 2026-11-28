@@ -1,0 +1,729 @@
+{
+  "country": "KOR",
+  "version": 1,
+  "mode": "built-in image_gen",
+  "roster": [
+    [
+      "Đỉnh Hoa Cương Trong Mây",
+      "granite",
+      [
+        [
+          "Hổ Con Thạch Giáp",
+          "tiger",
+          "leap",
+          "normal",
+          "A juvenile ivory tiger with charcoal stripes, short compact muscular body, four paws, curled tail and cracked celadon shoulder armor."
+        ],
+        [
+          "Sơn Dương Nham Ấn",
+          "goat",
+          "charge",
+          "normal",
+          "A nimble mountain goat with swept curved dark horns, cloven hooves, layered silver-gray fur and granite/celadon head crest."
+        ],
+        [
+          "Bọ Giáp Hoa Cương",
+          "beetle",
+          "guard",
+          "defender",
+          "A broad armored stag beetle, six articulated legs, chunky granite-and-celadon wing carapace and raised branching mandibles."
+        ],
+        [
+          "Xà Thạch Lam",
+          "stoneSnake",
+          "ambush",
+          "normal",
+          "A low coiled stone serpent, broad alert snake head, articulated blue-gray granite scales, pale celadon belly and a tapering tail."
+        ],
+        [
+          "Hạc Gió Sơn Lĩnh",
+          "crane",
+          "projectile",
+          "normal",
+          "An elegant gray-white crane spirit with slim dark beak, red crown, layered open wings and restrained jade ceramic breast armor."
+        ]
+      ]
+    ],
+    [
+      "Rừng Thông Sương Biếc",
+      "pine",
+      [
+        [
+          "Hươu Thông Ngọc",
+          "deer",
+          "charge",
+          "normal",
+          "A lean woodland deer with branching pinewood antlers, four cloven hooves, layered dark tawny fur and celadon forehead plates."
+        ],
+        [
+          "Hồ Ly Tán Thông",
+          "fox",
+          "leap",
+          "normal",
+          "A lively russet fox with four slender legs, fluffy silver-tipped curled tail, dark paws and celadon shoulder beads, alert forest posture."
+        ],
+        [
+          "Bướm Sương Nguyệt",
+          "moth",
+          "projectile",
+          "small",
+          "A lunar moth spirit with two broad outspread faceted pale-celadon wings, small fuzzy thorax, six fine legs and cobalt crescent wing markings."
+        ],
+        [
+          "Mộc Vệ Thông Cổ",
+          "tree",
+          "wall",
+          "elite",
+          "An ancient walking pine guardian, thick twisted bark torso, articulated rooted legs, needle clusters, one broad shield arm and small celadon heart."
+        ],
+        [
+          "Mầm Tùng Phát Quang",
+          "teaSprout",
+          "burst",
+          "small",
+          "A compact pine-cone sprout creature with two knotted root feet, overlapping woody cone petals and a bright mint-blue crystalline heart."
+        ]
+      ]
+    ],
+    [
+      "Sân Men Ngọc",
+      "ceramic",
+      [
+        [
+          "Giáp Vệ Thanh Từ",
+          "guardian",
+          "melee",
+          "normal",
+          "An original humanoid ceramic guardian with articulated celadon armor plates, cobalt joints, two broad clawed hands and sturdy planted feet; no real religious statue."
+        ],
+        [
+          "Hồ Điệp Men Ngọc",
+          "moth",
+          "wind",
+          "small",
+          "A distinct ornate ceramic butterfly spirit with four segmented jade-and-cobalt wings, graceful antennae, a slender dark thorax and tiny white feet."
+        ],
+        [
+          "Rùa Men Nứt",
+          "turtle",
+          "guard",
+          "defender",
+          "A heavy low turtle with four stubby articulated feet, a domed celadon-glazed cracked ceramic shell, cobalt engraved plates and an alert reptile head."
+        ],
+        [
+          "Ảnh Linh Bạch Từ",
+          "shadow",
+          "teleport",
+          "normal",
+          "An original ethereal porcelain wisp with a tapering curling smoke tail, two connected flowing ribbon arms and a small angular ivory face with violet eyes."
+        ],
+        [
+          "Chuông Sương Lam",
+          "windBell",
+          "shockwave",
+          "small",
+          "An original floating bell-shaped ceramic spirit, celadon round shell, cobalt metal suspension loop, short dangling articulated clapper and wispy pale-blue ribbon arms; no text or religious motifs."
+        ]
+      ]
+    ],
+    [
+      "Cửa Sông Lau Bạc",
+      "estuary",
+      [
+        [
+          "Cua Lau Thiết Giáp",
+          "crab",
+          "melee",
+          "defender",
+          "A low broad marsh crab with two unequal pincers, eight distinct walking legs, a mottled blue-gray shell and celadon-glazed armored rims."
+        ],
+        [
+          "Rái Cá Thủy Ngọc",
+          "riverOtter",
+          "leap",
+          "normal",
+          "A sleek playful river otter spirit with four visible webbed paws, long counterweight tail, layered dark brown fur and glossy mint-jade back plates."
+        ],
+        [
+          "Thủy Linh Triều Xanh",
+          "water",
+          "slow",
+          "normal",
+          "A coherent estuary water elemental with broad liquid forearms, tapering wave-like lower body, a cracked celadon core and transparent blue-green flowing edges."
+        ],
+        [
+          "Linh Điểu Lau Sậy",
+          "bird",
+          "burst",
+          "normal",
+          "A marsh bird guardian with long reed-colored neck, blue-gray spread wings, two articulated thin legs and small celadon/copper breast plates."
+        ],
+        [
+          "Cổ Mộc Cửa Sông",
+          "driftwoodGolem",
+          "wall",
+          "elite",
+          "A broad walking driftwood guardian with knotted sea-worn torso, two asymmetric branch arms, rooted legs, reeds and small pale celadon growths."
+        ]
+      ]
+    ],
+    [
+      "Nguyệt Môn Bạch Hổ",
+      "moon-gate",
+      [
+        [
+          "Hổ Vệ Nguyệt Quang",
+          "tiger",
+          "charge",
+          "normal",
+          "A compact adult dark-striped silver tiger with four paws and curled tail, pale blue eyes, layered ivory fur, cobalt forehead crest and angular moonstone shoulder armor, distinct from the large boss."
+        ],
+        [
+          "Tinh Thể Bạch Ngọc",
+          "crystal",
+          "burst",
+          "elite",
+          "A hovering cluster of sharply faceted ivory and mint moon crystals forming one coherent armored creature with a central dark core, violet eyes and two small floating stone hands."
+        ],
+        [
+          "Vệ Binh Nguyệt Ấn",
+          "guardian",
+          "guard",
+          "defender",
+          "A stocky ivory-and-cobalt ceramic knight spirit with a crescent chest stone, one broad layered shield arm, clawed other hand and sturdy articulated legs, original fictional armor."
+        ],
+        [
+          "Hạc Đêm Hư Không",
+          "crane",
+          "wind",
+          "normal",
+          "A distinct nocturnal crane spirit with outspread indigo-and-ivory feather wings, two slender legs, long silver beak, celadon breastplate and violet void feather fissures."
+        ],
+        [
+          "Hồ Ly Sương Ấn",
+          "fox",
+          "ambush",
+          "normal",
+          "A low silver-blue fox with four dark paws, layered flowing fur, huge curled indigo tail, tiny celadon armor scales and pale violet eyes, stalking pose."
+        ]
+      ]
+    ]
+  ],
+  "jobs": [
+    {
+      "id": "boss-tiger",
+      "type": "sprite",
+      "transparent": true,
+      "file": "assets/sprites/earth-v2/boss-tiger.webp",
+      "prompt": "Use case: stylized-concept. Asset type: isolated alpha 2D game boss sprite for Monster Mash. Reference image is STYLE ONLY, do not reproduce the bird. Create ONE original Moon-Seal White Tiger guardian, a powerful believable four-legged tiger, three-quarter side view facing RIGHT. Full entire creature, all four paws and long sweeping tail visible. Detailed layered ivory fur with angular charcoal tiger stripes, muscular shoulders, articulated paws and claws, expressive tiger face. Celadon glazed ceramic shoulder and foreleg armor with fine crackle, cobalt inlays, restrained silver edges and abstract crescent engravings. Small violet void fissures in the armor and glowing violet eyes. Deliberately faceted hand-painted fantasy illustration, rich small material details and crisp dark contours, same polish and rendering as the reference game sprite; anatomical form, not Minecraft cubes. Dynamic low stalking pose suitable for surface deformation walking. Transparent alpha background, no floor, no cast shadow, no opaque glow background, no scene, no text, no flag, no UI, no sheets or multiple views. Leave 8 percent clear padding around the silhouette; no clipping of tail or paws. Fictional creature, no official national mascot claim.",
+      "output": {
+        "file": "assets/sprites/earth-v2/boss-tiger.webp",
+        "width": 1100,
+        "height": 521,
+        "bytes": 215528,
+        "alpha": true
+      }
+    },
+    {
+      "id": "kor_s1_01",
+      "type": "sprite",
+      "transparent": true,
+      "prompt": "Use case: stylized-concept. Asset type: ONE isolated alpha 2D game creature sprite. Reference image is STYLE ONLY. Detailed angular hand-painted fantasy concept art, convincing anatomy, crisp dark outlines, layered fur/feathers/bark/stone and tiny material detail, matching Monster Mash's existing sprites. Full creature, three-quarter side view facing RIGHT; all limbs and tail in frame, 8 percent transparent margin. Coherent articulated body suitable for gentle mesh animation. Celadon, cobalt and ivory accents, restrained violet void glow. Actual transparent alpha background. No scenery, no floor, no cast shadow, no opaque glow field, no text, no flag, no UI, no multiple views, not Minecraft blocks. Subject: A juvenile ivory tiger with charcoal stripes, short compact muscular body, four paws, curled tail and cracked celadon shoulder armor.",
+      "file": "assets/sprites/earth-v2/kor_s1_01.webp",
+      "reference": "assets/sprites/earth-v2/boss-crane.webp",
+      "output": {
+        "file": "assets/sprites/earth-v2/kor_s1_01.webp",
+        "width": 480,
+        "height": 328,
+        "bytes": 67654,
+        "alpha": true
+      }
+    },
+    {
+      "id": "kor_s1_02",
+      "type": "sprite",
+      "transparent": true,
+      "prompt": "Use case: stylized-concept. Asset type: ONE isolated alpha 2D game creature sprite. Reference image is STYLE ONLY. Detailed angular hand-painted fantasy concept art, convincing anatomy, crisp dark outlines, layered fur/feathers/bark/stone and tiny material detail, matching Monster Mash's existing sprites. Full creature, three-quarter side view facing RIGHT; all limbs and tail in frame, 8 percent transparent margin. Coherent articulated body suitable for gentle mesh animation. Celadon, cobalt and ivory accents, restrained violet void glow. Actual transparent alpha background. No scenery, no floor, no cast shadow, no opaque glow field, no text, no flag, no UI, no multiple views, not Minecraft blocks. Subject: A nimble mountain goat with swept curved dark horns, cloven hooves, layered silver-gray fur and granite/celadon head crest.",
+      "file": "assets/sprites/earth-v2/kor_s1_02.webp",
+      "reference": "assets/sprites/earth-v2/boss-crane.webp",
+      "output": {
+        "file": "assets/sprites/earth-v2/kor_s1_02.webp",
+        "width": 480,
+        "height": 402,
+        "bytes": 76594,
+        "alpha": true
+      }
+    },
+    {
+      "id": "kor_s1_03",
+      "type": "sprite",
+      "transparent": true,
+      "prompt": "Use case: stylized-concept. Asset type: ONE isolated alpha 2D game creature sprite. Reference image is STYLE ONLY. Detailed angular hand-painted fantasy concept art, convincing anatomy, crisp dark outlines, layered fur/feathers/bark/stone and tiny material detail, matching Monster Mash's existing sprites. Full creature, three-quarter side view facing RIGHT; all limbs and tail in frame, 8 percent transparent margin. Coherent articulated body suitable for gentle mesh animation. Celadon, cobalt and ivory accents, restrained violet void glow. Actual transparent alpha background. No scenery, no floor, no cast shadow, no opaque glow field, no text, no flag, no UI, no multiple views, not Minecraft blocks. Subject: A broad armored stag beetle, six articulated legs, chunky granite-and-celadon wing carapace and raised branching mandibles.",
+      "file": "assets/sprites/earth-v2/kor_s1_03.webp",
+      "reference": "assets/sprites/earth-v2/boss-crane.webp",
+      "output": {
+        "file": "assets/sprites/earth-v2/kor_s1_03.webp",
+        "width": 480,
+        "height": 314,
+        "bytes": 67970,
+        "alpha": true
+      }
+    },
+    {
+      "id": "kor_s1_04",
+      "type": "sprite",
+      "transparent": true,
+      "prompt": "Use case: stylized-concept. Asset type: ONE isolated alpha 2D game creature sprite. Reference image is STYLE ONLY. Detailed angular hand-painted fantasy concept art, convincing anatomy, crisp dark outlines, layered fur/feathers/bark/stone and tiny material detail, matching Monster Mash's existing sprites. Full creature, three-quarter side view facing RIGHT; all limbs and tail in frame, 8 percent transparent margin. Coherent articulated body suitable for gentle mesh animation. Celadon, cobalt and ivory accents, restrained violet void glow. Actual transparent alpha background. No scenery, no floor, no cast shadow, no opaque glow field, no text, no flag, no UI, no multiple views, not Minecraft blocks. Subject: A low coiled stone serpent, broad alert snake head, articulated blue-gray granite scales, pale celadon belly and a tapering tail.",
+      "file": "assets/sprites/earth-v2/kor_s1_04.webp",
+      "reference": "assets/sprites/earth-v2/boss-crane.webp",
+      "output": {
+        "file": "assets/sprites/earth-v2/kor_s1_04.webp",
+        "width": 480,
+        "height": 328,
+        "bytes": 69346,
+        "alpha": true
+      }
+    },
+    {
+      "id": "kor_s1_05",
+      "type": "sprite",
+      "transparent": true,
+      "prompt": "Use case: stylized-concept. Asset type: ONE isolated alpha 2D game creature sprite. Reference image is STYLE ONLY. Detailed angular hand-painted fantasy concept art, convincing anatomy, crisp dark outlines, layered fur/feathers/bark/stone and tiny material detail, matching Monster Mash's existing sprites. Full creature, three-quarter side view facing RIGHT; all limbs and tail in frame, 8 percent transparent margin. Coherent articulated body suitable for gentle mesh animation. Celadon, cobalt and ivory accents, restrained violet void glow. Actual transparent alpha background. No scenery, no floor, no cast shadow, no opaque glow field, no text, no flag, no UI, no multiple views, not Minecraft blocks. Subject: An elegant gray-white crane spirit with slim dark beak, red crown, layered open wings and restrained jade ceramic breast armor.",
+      "file": "assets/sprites/earth-v2/kor_s1_05.webp",
+      "reference": "assets/sprites/earth-v2/boss-crane.webp",
+      "output": {
+        "file": "assets/sprites/earth-v2/kor_s1_05.webp",
+        "width": 480,
+        "height": 321,
+        "bytes": 77640,
+        "alpha": true
+      }
+    },
+    {
+      "id": "kor_s2_01",
+      "type": "sprite",
+      "transparent": true,
+      "prompt": "Use case: stylized-concept. Asset type: ONE isolated alpha 2D game creature sprite. Reference image is STYLE ONLY. Detailed angular hand-painted fantasy concept art, convincing anatomy, crisp dark outlines, layered fur/feathers/bark/stone and tiny material detail, matching Monster Mash's existing sprites. Full creature, three-quarter side view facing RIGHT; all limbs and tail in frame, 8 percent transparent margin. Coherent articulated body suitable for gentle mesh animation. Celadon, cobalt and ivory accents, restrained violet void glow. Actual transparent alpha background. No scenery, no floor, no cast shadow, no opaque glow field, no text, no flag, no UI, no multiple views, not Minecraft blocks. Subject: A lean woodland deer with branching pinewood antlers, four cloven hooves, layered dark tawny fur and celadon forehead plates.",
+      "file": "assets/sprites/earth-v2/kor_s2_01.webp",
+      "reference": "assets/sprites/earth-v2/boss-crane.webp",
+      "output": {
+        "file": "assets/sprites/earth-v2/kor_s2_01.webp",
+        "width": 480,
+        "height": 421,
+        "bytes": 79978,
+        "alpha": true
+      }
+    },
+    {
+      "id": "kor_s2_02",
+      "type": "sprite",
+      "transparent": true,
+      "prompt": "Use case: stylized-concept. Asset type: ONE isolated alpha 2D game creature sprite. Reference image is STYLE ONLY. Detailed angular hand-painted fantasy concept art, convincing anatomy, crisp dark outlines, layered fur/feathers/bark/stone and tiny material detail, matching Monster Mash's existing sprites. Full creature, three-quarter side view facing RIGHT; all limbs and tail in frame, 8 percent transparent margin. Coherent articulated body suitable for gentle mesh animation. Celadon, cobalt and ivory accents, restrained violet void glow. Actual transparent alpha background. No scenery, no floor, no cast shadow, no opaque glow field, no text, no flag, no UI, no multiple views, not Minecraft blocks. Subject: A lively russet fox with four slender legs, fluffy silver-tipped curled tail, dark paws and celadon shoulder beads, alert forest posture.",
+      "file": "assets/sprites/earth-v2/kor_s2_02.webp",
+      "reference": "assets/sprites/earth-v2/boss-crane.webp",
+      "output": {
+        "file": "assets/sprites/earth-v2/kor_s2_02.webp",
+        "width": 480,
+        "height": 341,
+        "bytes": 64810,
+        "alpha": true
+      }
+    },
+    {
+      "id": "kor_s2_03",
+      "type": "sprite",
+      "transparent": true,
+      "prompt": "Use case: stylized-concept. Asset type: ONE isolated alpha 2D game creature sprite. Reference image is STYLE ONLY. Detailed angular hand-painted fantasy concept art, convincing anatomy, crisp dark outlines, layered fur/feathers/bark/stone and tiny material detail, matching Monster Mash's existing sprites. Full creature, three-quarter side view facing RIGHT; all limbs and tail in frame, 8 percent transparent margin. Coherent articulated body suitable for gentle mesh animation. Celadon, cobalt and ivory accents, restrained violet void glow. Actual transparent alpha background. No scenery, no floor, no cast shadow, no opaque glow field, no text, no flag, no UI, no multiple views, not Minecraft blocks. Subject: A lunar moth spirit with two broad outspread faceted pale-celadon wings, small fuzzy thorax, six fine legs and cobalt crescent wing markings.",
+      "file": "assets/sprites/earth-v2/kor_s2_03.webp",
+      "reference": "assets/sprites/earth-v2/boss-crane.webp",
+      "output": {
+        "file": "assets/sprites/earth-v2/kor_s2_03.webp",
+        "width": 480,
+        "height": 309,
+        "bytes": 72106,
+        "alpha": true
+      }
+    },
+    {
+      "id": "kor_s2_04",
+      "type": "sprite",
+      "transparent": true,
+      "prompt": "Use case: stylized-concept. Asset type: ONE isolated alpha 2D game creature sprite. Reference image is STYLE ONLY. Detailed angular hand-painted fantasy concept art, convincing anatomy, crisp dark outlines, layered fur/feathers/bark/stone and tiny material detail, matching Monster Mash's existing sprites. Full creature, three-quarter side view facing RIGHT; all limbs and tail in frame, 8 percent transparent margin. Coherent articulated body suitable for gentle mesh animation. Celadon, cobalt and ivory accents, restrained violet void glow. Actual transparent alpha background. No scenery, no floor, no cast shadow, no opaque glow field, no text, no flag, no UI, no multiple views, not Minecraft blocks. Subject: An ancient walking pine guardian, thick twisted bark torso, articulated rooted legs, needle clusters, one broad shield arm and small celadon heart.",
+      "file": "assets/sprites/earth-v2/kor_s2_04.webp",
+      "reference": "assets/sprites/earth-v2/boss-crane.webp",
+      "output": {
+        "file": "assets/sprites/earth-v2/kor_s2_04.webp",
+        "width": 480,
+        "height": 385,
+        "bytes": 112740,
+        "alpha": true
+      },
+      "revisions": [
+        {
+          "mode": "built-in image_gen edit",
+          "prompt": "Replace the bird/tree hybrid with a true ancient pine treant: gnarled pine trunk, bark face, branching wooden arms, two root legs, pine-bough crown, a wooden shield and a small celadon heart. Keep detailed angular hand-painted style and a clean transparent background.",
+          "selected": true
+        }
+      ]
+    },
+    {
+      "id": "kor_s2_05",
+      "type": "sprite",
+      "transparent": true,
+      "prompt": "Use case: stylized-concept. Asset type: ONE isolated alpha 2D game creature sprite. Reference image is STYLE ONLY. Detailed angular hand-painted fantasy concept art, convincing anatomy, crisp dark outlines, layered fur/feathers/bark/stone and tiny material detail, matching Monster Mash's existing sprites. Full creature, three-quarter side view facing RIGHT; all limbs and tail in frame, 8 percent transparent margin. Coherent articulated body suitable for gentle mesh animation. Celadon, cobalt and ivory accents, restrained violet void glow. Actual transparent alpha background. No scenery, no floor, no cast shadow, no opaque glow field, no text, no flag, no UI, no multiple views, not Minecraft blocks. Subject: A compact pine-cone sprout creature with two knotted root feet, overlapping woody cone petals and a bright mint-blue crystalline heart.",
+      "file": "assets/sprites/earth-v2/kor_s2_05.webp",
+      "reference": "assets/sprites/earth-v2/boss-crane.webp",
+      "output": {
+        "file": "assets/sprites/earth-v2/kor_s2_05.webp",
+        "width": 433,
+        "height": 480,
+        "bytes": 82630,
+        "alpha": true
+      },
+      "revisions": [
+        {
+          "mode": "built-in image_gen edit",
+          "prompt": "Redesign the supplied creature into a compact living PINE CONE enemy for the same fantasy game. Its ENTIRE torso and head are one rounded pine-cone silhouette made of layered angular wooden scales. A tiny expressive face is embedded directly between the cone scales. One small celadon glowing core inside the cone, two very short root feet, tiny twig arms and a sprig of pine needles. Remove the bird/lizard anatomy entirely: no separate animal head, no long neck, no feathered chest, no wings, no talons, no long tail. Detailed angular hand-painted game art, warm woody scales, mint celadon highlights, dark cobalt recesses. Three-quarter side view facing right, entire silhouette centered with clear margin, one single character. Genuine clean transparent background, no surrounding mist, aura, drop shadow, floor, ground or text.",
+          "selected": true
+        }
+      ]
+    },
+    {
+      "id": "kor_s3_01",
+      "type": "sprite",
+      "transparent": true,
+      "prompt": "Use case: stylized-concept. Asset type: ONE isolated alpha 2D game creature sprite. Reference image is STYLE ONLY. Detailed angular hand-painted fantasy concept art, convincing anatomy, crisp dark outlines, layered fur/feathers/bark/stone and tiny material detail, matching Monster Mash's existing sprites. Full creature, three-quarter side view facing RIGHT; all limbs and tail in frame, 8 percent transparent margin. Coherent articulated body suitable for gentle mesh animation. Celadon, cobalt and ivory accents, restrained violet void glow. Actual transparent alpha background. No scenery, no floor, no cast shadow, no opaque glow field, no text, no flag, no UI, no multiple views, not Minecraft blocks. Subject: An original humanoid ceramic guardian with articulated celadon armor plates, cobalt joints, two broad clawed hands and sturdy planted feet; no real religious statue.",
+      "file": "assets/sprites/earth-v2/kor_s3_01.webp",
+      "reference": "assets/sprites/earth-v2/boss-crane.webp",
+      "output": {
+        "file": "assets/sprites/earth-v2/kor_s3_01.webp",
+        "width": 480,
+        "height": 449,
+        "bytes": 97912,
+        "alpha": true
+      }
+    },
+    {
+      "id": "kor_s3_02",
+      "type": "sprite",
+      "transparent": true,
+      "prompt": "Use case: stylized-concept. Asset type: ONE isolated alpha 2D game creature sprite. Reference image is STYLE ONLY. Detailed angular hand-painted fantasy concept art, convincing anatomy, crisp dark outlines, layered fur/feathers/bark/stone and tiny material detail, matching Monster Mash's existing sprites. Full creature, three-quarter side view facing RIGHT; all limbs and tail in frame, 8 percent transparent margin. Coherent articulated body suitable for gentle mesh animation. Celadon, cobalt and ivory accents, restrained violet void glow. Actual transparent alpha background. No scenery, no floor, no cast shadow, no opaque glow field, no text, no flag, no UI, no multiple views, not Minecraft blocks. Subject: A distinct ornate ceramic butterfly spirit with four segmented jade-and-cobalt wings, graceful antennae, a slender dark thorax and tiny white feet.",
+      "file": "assets/sprites/earth-v2/kor_s3_02.webp",
+      "reference": "assets/sprites/earth-v2/boss-crane.webp",
+      "output": {
+        "file": "assets/sprites/earth-v2/kor_s3_02.webp",
+        "width": 480,
+        "height": 337,
+        "bytes": 80680,
+        "alpha": true
+      }
+    },
+    {
+      "id": "kor_s3_03",
+      "type": "sprite",
+      "transparent": true,
+      "prompt": "Use case: stylized-concept. Asset type: ONE isolated alpha 2D game creature sprite. Reference image is STYLE ONLY. Detailed angular hand-painted fantasy concept art, convincing anatomy, crisp dark outlines, layered fur/feathers/bark/stone and tiny material detail, matching Monster Mash's existing sprites. Full creature, three-quarter side view facing RIGHT; all limbs and tail in frame, 8 percent transparent margin. Coherent articulated body suitable for gentle mesh animation. Celadon, cobalt and ivory accents, restrained violet void glow. Actual transparent alpha background. No scenery, no floor, no cast shadow, no opaque glow field, no text, no flag, no UI, no multiple views, not Minecraft blocks. Subject: A heavy low turtle with four stubby articulated feet, a domed celadon-glazed cracked ceramic shell, cobalt engraved plates and an alert reptile head.",
+      "file": "assets/sprites/earth-v2/kor_s3_03.webp",
+      "reference": "assets/sprites/earth-v2/boss-crane.webp",
+      "output": {
+        "file": "assets/sprites/earth-v2/kor_s3_03.webp",
+        "width": 480,
+        "height": 294,
+        "bytes": 60324,
+        "alpha": true
+      }
+    },
+    {
+      "id": "kor_s3_04",
+      "type": "sprite",
+      "transparent": true,
+      "prompt": "Use case: stylized-concept. Asset type: ONE isolated alpha 2D game creature sprite. Reference image is STYLE ONLY. Detailed angular hand-painted fantasy concept art, convincing anatomy, crisp dark outlines, layered fur/feathers/bark/stone and tiny material detail, matching Monster Mash's existing sprites. Full creature, three-quarter side view facing RIGHT; all limbs and tail in frame, 8 percent transparent margin. Coherent articulated body suitable for gentle mesh animation. Celadon, cobalt and ivory accents, restrained violet void glow. Actual transparent alpha background. No scenery, no floor, no cast shadow, no opaque glow field, no text, no flag, no UI, no multiple views, not Minecraft blocks. Subject: An original ethereal porcelain wisp with a tapering curling smoke tail, two connected flowing ribbon arms and a small angular ivory face with violet eyes.",
+      "file": "assets/sprites/earth-v2/kor_s3_04.webp",
+      "reference": "assets/sprites/earth-v2/boss-crane.webp",
+      "output": {
+        "file": "assets/sprites/earth-v2/kor_s3_04.webp",
+        "width": 480,
+        "height": 397,
+        "bytes": 89502,
+        "alpha": true
+      }
+    },
+    {
+      "id": "kor_s3_05",
+      "type": "sprite",
+      "transparent": true,
+      "prompt": "Use case: stylized-concept. Asset type: ONE isolated alpha 2D game creature sprite. Reference image is STYLE ONLY. Detailed angular hand-painted fantasy concept art, convincing anatomy, crisp dark outlines, layered fur/feathers/bark/stone and tiny material detail, matching Monster Mash's existing sprites. Full creature, three-quarter side view facing RIGHT; all limbs and tail in frame, 8 percent transparent margin. Coherent articulated body suitable for gentle mesh animation. Celadon, cobalt and ivory accents, restrained violet void glow. Actual transparent alpha background. No scenery, no floor, no cast shadow, no opaque glow field, no text, no flag, no UI, no multiple views, not Minecraft blocks. Subject: An original floating bell-shaped ceramic spirit, celadon round shell, cobalt metal suspension loop, short dangling articulated clapper and wispy pale-blue ribbon arms; no text or religious motifs.",
+      "file": "assets/sprites/earth-v2/kor_s3_05.webp",
+      "reference": "assets/sprites/earth-v2/boss-crane.webp",
+      "output": {
+        "file": "assets/sprites/earth-v2/kor_s3_05.webp",
+        "width": 480,
+        "height": 431,
+        "bytes": 64364,
+        "alpha": true
+      }
+    },
+    {
+      "id": "kor_s4_01",
+      "type": "sprite",
+      "transparent": true,
+      "prompt": "Use case: stylized-concept. Asset type: ONE isolated alpha 2D game creature sprite. Reference image is STYLE ONLY. Detailed angular hand-painted fantasy concept art, convincing anatomy, crisp dark outlines, layered fur/feathers/bark/stone and tiny material detail, matching Monster Mash's existing sprites. Full creature, three-quarter side view facing RIGHT; all limbs and tail in frame, 8 percent transparent margin. Coherent articulated body suitable for gentle mesh animation. Celadon, cobalt and ivory accents, restrained violet void glow. Actual transparent alpha background. No scenery, no floor, no cast shadow, no opaque glow field, no text, no flag, no UI, no multiple views, not Minecraft blocks. Subject: A low broad marsh crab with two unequal pincers, eight distinct walking legs, a mottled blue-gray shell and celadon-glazed armored rims.",
+      "file": "assets/sprites/earth-v2/kor_s4_01.webp",
+      "reference": "assets/sprites/earth-v2/boss-crane.webp",
+      "output": {
+        "file": "assets/sprites/earth-v2/kor_s4_01.webp",
+        "width": 480,
+        "height": 266,
+        "bytes": 62202,
+        "alpha": true
+      }
+    },
+    {
+      "id": "kor_s4_02",
+      "type": "sprite",
+      "transparent": true,
+      "prompt": "Use case: stylized-concept. Asset type: ONE isolated alpha 2D game creature sprite. Reference image is STYLE ONLY. Detailed angular hand-painted fantasy concept art, convincing anatomy, crisp dark outlines, layered fur/feathers/bark/stone and tiny material detail, matching Monster Mash's existing sprites. Full creature, three-quarter side view facing RIGHT; all limbs and tail in frame, 8 percent transparent margin. Coherent articulated body suitable for gentle mesh animation. Celadon, cobalt and ivory accents, restrained violet void glow. Actual transparent alpha background. No scenery, no floor, no cast shadow, no opaque glow field, no text, no flag, no UI, no multiple views, not Minecraft blocks. Subject: A sleek playful river otter spirit with four visible webbed paws, long counterweight tail, layered dark brown fur and glossy mint-jade back plates.",
+      "file": "assets/sprites/earth-v2/kor_s4_02.webp",
+      "reference": "assets/sprites/earth-v2/boss-crane.webp",
+      "output": {
+        "file": "assets/sprites/earth-v2/kor_s4_02.webp",
+        "width": 480,
+        "height": 231,
+        "bytes": 34712,
+        "alpha": true
+      },
+      "revisions": [
+        {
+          "mode": "built-in image_gen edit",
+          "prompt": "Keep this exact detailed brown otter creature and its celadon armor, face, anatomy and pose. Remove ALL surrounding gray or brown glow, fog, soft haze, cast shadow, drop shadow and ground pixels. This must be a clean isolated GAME SPRITE with genuine transparent alpha outside the animal silhouette and in the gaps between legs. No vignette or backdrop. Preserve every whisker, tail tip, four webbed paws and armor detail, whole body with margin, facing right. Slightly simplify tiny fur texture for legibility at small in-game size without changing the handsome otter design.",
+          "selected": true
+        }
+      ]
+    },
+    {
+      "id": "kor_s4_03",
+      "type": "sprite",
+      "transparent": true,
+      "prompt": "Use case: stylized-concept. Asset type: ONE isolated alpha 2D game creature sprite. Reference image is STYLE ONLY. Detailed angular hand-painted fantasy concept art, convincing anatomy, crisp dark outlines, layered fur/feathers/bark/stone and tiny material detail, matching Monster Mash's existing sprites. Full creature, three-quarter side view facing RIGHT; all limbs and tail in frame, 8 percent transparent margin. Coherent articulated body suitable for gentle mesh animation. Celadon, cobalt and ivory accents, restrained violet void glow. Actual transparent alpha background. No scenery, no floor, no cast shadow, no opaque glow field, no text, no flag, no UI, no multiple views, not Minecraft blocks. Subject: A coherent estuary water elemental with broad liquid forearms, tapering wave-like lower body, a cracked celadon core and transparent blue-green flowing edges.",
+      "file": "assets/sprites/earth-v2/kor_s4_03.webp",
+      "reference": "assets/sprites/earth-v2/boss-crane.webp",
+      "output": {
+        "file": "assets/sprites/earth-v2/kor_s4_03.webp",
+        "width": 480,
+        "height": 325,
+        "bytes": 80508,
+        "alpha": true
+      }
+    },
+    {
+      "id": "kor_s4_04",
+      "type": "sprite",
+      "transparent": true,
+      "prompt": "Use case: stylized-concept. Asset type: ONE isolated alpha 2D game creature sprite. Reference image is STYLE ONLY. Detailed angular hand-painted fantasy concept art, convincing anatomy, crisp dark outlines, layered fur/feathers/bark/stone and tiny material detail, matching Monster Mash's existing sprites. Full creature, three-quarter side view facing RIGHT; all limbs and tail in frame, 8 percent transparent margin. Coherent articulated body suitable for gentle mesh animation. Celadon, cobalt and ivory accents, restrained violet void glow. Actual transparent alpha background. No scenery, no floor, no cast shadow, no opaque glow field, no text, no flag, no UI, no multiple views, not Minecraft blocks. Subject: A marsh bird guardian with long reed-colored neck, blue-gray spread wings, two articulated thin legs and small celadon/copper breast plates.",
+      "file": "assets/sprites/earth-v2/kor_s4_04.webp",
+      "reference": "assets/sprites/earth-v2/boss-crane.webp",
+      "output": {
+        "file": "assets/sprites/earth-v2/kor_s4_04.webp",
+        "width": 480,
+        "height": 325,
+        "bytes": 79638,
+        "alpha": true
+      }
+    },
+    {
+      "id": "kor_s4_05",
+      "type": "sprite",
+      "transparent": true,
+      "prompt": "Use case: stylized-concept. Asset type: ONE isolated alpha 2D game creature sprite. Reference image is STYLE ONLY. Detailed angular hand-painted fantasy concept art, convincing anatomy, crisp dark outlines, layered fur/feathers/bark/stone and tiny material detail, matching Monster Mash's existing sprites. Full creature, three-quarter side view facing RIGHT; all limbs and tail in frame, 8 percent transparent margin. Coherent articulated body suitable for gentle mesh animation. Celadon, cobalt and ivory accents, restrained violet void glow. Actual transparent alpha background. No scenery, no floor, no cast shadow, no opaque glow field, no text, no flag, no UI, no multiple views, not Minecraft blocks. Subject: A broad walking driftwood guardian with knotted sea-worn torso, two asymmetric branch arms, rooted legs, reeds and small pale celadon growths.",
+      "file": "assets/sprites/earth-v2/kor_s4_05.webp",
+      "reference": "assets/sprites/earth-v2/boss-crane.webp",
+      "output": {
+        "file": "assets/sprites/earth-v2/kor_s4_05.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 83304,
+        "alpha": true
+      }
+    },
+    {
+      "id": "kor_s5_01",
+      "type": "sprite",
+      "transparent": true,
+      "prompt": "Use case: stylized-concept. Asset type: ONE isolated alpha 2D game creature sprite. Reference image is STYLE ONLY. Detailed angular hand-painted fantasy concept art, convincing anatomy, crisp dark outlines, layered fur/feathers/bark/stone and tiny material detail, matching Monster Mash's existing sprites. Full creature, three-quarter side view facing RIGHT; all limbs and tail in frame, 8 percent transparent margin. Coherent articulated body suitable for gentle mesh animation. Celadon, cobalt and ivory accents, restrained violet void glow. Actual transparent alpha background. No scenery, no floor, no cast shadow, no opaque glow field, no text, no flag, no UI, no multiple views, not Minecraft blocks. Subject: A compact adult dark-striped silver tiger with four paws and curled tail, pale blue eyes, layered ivory fur, cobalt forehead crest and angular moonstone shoulder armor, distinct from the large boss.",
+      "file": "assets/sprites/earth-v2/kor_s5_01.webp",
+      "reference": "assets/sprites/earth-v2/boss-crane.webp",
+      "output": {
+        "file": "assets/sprites/earth-v2/kor_s5_01.webp",
+        "width": 480,
+        "height": 316,
+        "bytes": 67014,
+        "alpha": true
+      }
+    },
+    {
+      "id": "kor_s5_02",
+      "type": "sprite",
+      "transparent": true,
+      "prompt": "Use case: stylized-concept. Asset type: ONE isolated alpha 2D game creature sprite. Reference image is STYLE ONLY. Detailed angular hand-painted fantasy concept art, convincing anatomy, crisp dark outlines, layered fur/feathers/bark/stone and tiny material detail, matching Monster Mash's existing sprites. Full creature, three-quarter side view facing RIGHT; all limbs and tail in frame, 8 percent transparent margin. Coherent articulated body suitable for gentle mesh animation. Celadon, cobalt and ivory accents, restrained violet void glow. Actual transparent alpha background. No scenery, no floor, no cast shadow, no opaque glow field, no text, no flag, no UI, no multiple views, not Minecraft blocks. Subject: A hovering cluster of sharply faceted ivory and mint moon crystals forming one coherent armored creature with a central dark core, violet eyes and two small floating stone hands.",
+      "file": "assets/sprites/earth-v2/kor_s5_02.webp",
+      "reference": "assets/sprites/earth-v2/boss-crane.webp",
+      "output": {
+        "file": "assets/sprites/earth-v2/kor_s5_02.webp",
+        "width": 480,
+        "height": 343,
+        "bytes": 95110,
+        "alpha": true
+      }
+    },
+    {
+      "id": "kor_s5_03",
+      "type": "sprite",
+      "transparent": true,
+      "prompt": "Use case: stylized-concept. Asset type: ONE isolated alpha 2D game creature sprite. Reference image is STYLE ONLY. Detailed angular hand-painted fantasy concept art, convincing anatomy, crisp dark outlines, layered fur/feathers/bark/stone and tiny material detail, matching Monster Mash's existing sprites. Full creature, three-quarter side view facing RIGHT; all limbs and tail in frame, 8 percent transparent margin. Coherent articulated body suitable for gentle mesh animation. Celadon, cobalt and ivory accents, restrained violet void glow. Actual transparent alpha background. No scenery, no floor, no cast shadow, no opaque glow field, no text, no flag, no UI, no multiple views, not Minecraft blocks. Subject: A stocky ivory-and-cobalt ceramic knight spirit with a crescent chest stone, one broad layered shield arm, clawed other hand and sturdy articulated legs, original fictional armor.",
+      "file": "assets/sprites/earth-v2/kor_s5_03.webp",
+      "reference": "assets/sprites/earth-v2/boss-crane.webp",
+      "output": {
+        "file": "assets/sprites/earth-v2/kor_s5_03.webp",
+        "width": 480,
+        "height": 448,
+        "bytes": 98084,
+        "alpha": true
+      }
+    },
+    {
+      "id": "kor_s5_04",
+      "type": "sprite",
+      "transparent": true,
+      "prompt": "Use case: stylized-concept. Asset type: ONE isolated alpha 2D game creature sprite. Reference image is STYLE ONLY. Detailed angular hand-painted fantasy concept art, convincing anatomy, crisp dark outlines, layered fur/feathers/bark/stone and tiny material detail, matching Monster Mash's existing sprites. Full creature, three-quarter side view facing RIGHT; all limbs and tail in frame, 8 percent transparent margin. Coherent articulated body suitable for gentle mesh animation. Celadon, cobalt and ivory accents, restrained violet void glow. Actual transparent alpha background. No scenery, no floor, no cast shadow, no opaque glow field, no text, no flag, no UI, no multiple views, not Minecraft blocks. Subject: A distinct nocturnal crane spirit with outspread indigo-and-ivory feather wings, two slender legs, long silver beak, celadon breastplate and violet void feather fissures.",
+      "file": "assets/sprites/earth-v2/kor_s5_04.webp",
+      "reference": "assets/sprites/earth-v2/boss-crane.webp",
+      "output": {
+        "file": "assets/sprites/earth-v2/kor_s5_04.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 83028,
+        "alpha": true
+      }
+    },
+    {
+      "id": "kor_s5_05",
+      "type": "sprite",
+      "transparent": true,
+      "prompt": "Use case: stylized-concept. Asset type: ONE isolated alpha 2D game creature sprite. Reference image is STYLE ONLY. Detailed angular hand-painted fantasy concept art, convincing anatomy, crisp dark outlines, layered fur/feathers/bark/stone and tiny material detail, matching Monster Mash's existing sprites. Full creature, three-quarter side view facing RIGHT; all limbs and tail in frame, 8 percent transparent margin. Coherent articulated body suitable for gentle mesh animation. Celadon, cobalt and ivory accents, restrained violet void glow. Actual transparent alpha background. No scenery, no floor, no cast shadow, no opaque glow field, no text, no flag, no UI, no multiple views, not Minecraft blocks. Subject: A low silver-blue fox with four dark paws, layered flowing fur, huge curled indigo tail, tiny celadon armor scales and pale violet eyes, stalking pose.",
+      "file": "assets/sprites/earth-v2/kor_s5_05.webp",
+      "reference": "assets/sprites/earth-v2/boss-crane.webp",
+      "output": {
+        "file": "assets/sprites/earth-v2/kor_s5_05.webp",
+        "width": 480,
+        "height": 292,
+        "bytes": 58168,
+        "alpha": true
+      }
+    },
+    {
+      "id": "kor-361",
+      "type": "scene",
+      "transparent": false,
+      "file": "assets/backgrounds/earth-v2/kor-361.webp",
+      "reference": "assets/backgrounds/earth-v2/jpn-356.webp",
+      "prompt": "Use case: stylized-concept. Asset type: a wide 16:9 horizontal side-scrolling 2D game environment plate. Reference image is STYLE AND CAMERA only; create a wholly new Korean fantasy environment. Rich detailed angular hand-painted faceted illustration, believable layered stone and vegetation, clear near/mid/far depth, coherent light and fine surface details. A continuous horizontal unobstructed walk plane at 70 percent of image height across the full image; the bottom 30 percent shows its detailed foreground rock face. Open readable combat space above the walk plane, with scenic elements behind, never obstacles on the walk line. Entire image filled edge to edge, no letterbox. No characters, creatures, UI, lettering, flags, logos or platforms crossing the central fighting space. Scene: Sunrise granite ridges inspired by Seoraksan: jagged irregular pale stone spires, deep layered mist-filled valleys, old windswept pines, rust-gold autumn shrubs, a distant waterfall, blue mountains. Muted gold and cool blue atmosphere.",
+      "output": {
+        "file": "assets/backgrounds/earth-v2/kor-361.webp",
+        "width": 1600,
+        "height": 900,
+        "bytes": 469322,
+        "alpha": false
+      }
+    },
+    {
+      "id": "kor-362",
+      "type": "scene",
+      "transparent": false,
+      "file": "assets/backgrounds/earth-v2/kor-362.webp",
+      "reference": "assets/backgrounds/earth-v2/jpn-356.webp",
+      "prompt": "Use case: stylized-concept. Asset type: a wide 16:9 horizontal side-scrolling 2D game environment plate. Reference image is STYLE AND CAMERA only; create a wholly new Korean fantasy environment. Rich detailed angular hand-painted faceted illustration, believable layered stone and vegetation, clear near/mid/far depth, coherent light and fine surface details. A continuous horizontal unobstructed walk plane at 70 percent of image height across the full image; the bottom 30 percent shows its detailed foreground rock face. Open readable combat space above the walk plane, with scenic elements behind, never obstacles on the walk line. Entire image filled edge to edge, no letterbox. No characters, creatures, UI, lettering, flags, logos or platforms crossing the central fighting space. Scene: A deep Korean pine woodland with twisted detailed trunks, needle clusters, mossy granite boulders, a clear narrow stream and layered emerald/celadon blue mist. Warm shafts of morning sunlight through a believable dense canopy.",
+      "output": {
+        "file": "assets/backgrounds/earth-v2/kor-362.webp",
+        "width": 1600,
+        "height": 900,
+        "bytes": 562466,
+        "alpha": false
+      }
+    },
+    {
+      "id": "kor-363",
+      "type": "scene",
+      "transparent": false,
+      "file": "assets/backgrounds/earth-v2/kor-363.webp",
+      "reference": "assets/backgrounds/earth-v2/jpn-356.webp",
+      "prompt": "Use case: stylized-concept. Asset type: a wide 16:9 horizontal side-scrolling 2D game environment plate. Reference image is STYLE AND CAMERA only; create a wholly new Korean fantasy environment. Rich detailed angular hand-painted faceted illustration, believable layered stone and vegetation, clear near/mid/far depth, coherent light and fine surface details. A continuous horizontal unobstructed walk plane at 70 percent of image height across the full image; the bottom 30 percent shows its detailed foreground rock face. Open readable combat space above the walk plane, with scenic elements behind, never obstacles on the walk line. Entire image filled edge to edge, no letterbox. No characters, creatures, UI, lettering, flags, logos or platforms crossing the central fighting space. Scene: An original fantasy celadon ceramic courtyard: pale glazed stone terraces, cobalt geometric inlays, broken abstract ceramic archways, dark tiled curved-eave roof silhouettes in the distance, subtle blue lantern light and pines. Rich Korean ceramic material inspiration, no exact real monument or religious symbols.",
+      "output": {
+        "file": "assets/backgrounds/earth-v2/kor-363.webp",
+        "width": 1600,
+        "height": 900,
+        "bytes": 487278,
+        "alpha": false
+      }
+    },
+    {
+      "id": "kor-364",
+      "type": "scene",
+      "transparent": false,
+      "file": "assets/backgrounds/earth-v2/kor-364.webp",
+      "reference": "assets/backgrounds/earth-v2/jpn-356.webp",
+      "prompt": "Use case: stylized-concept. Asset type: a wide 16:9 horizontal side-scrolling 2D game environment plate. Reference image is STYLE AND CAMERA only; create a wholly new Korean fantasy environment. Rich detailed angular hand-painted faceted illustration, believable layered stone and vegetation, clear near/mid/far depth, coherent light and fine surface details. A continuous horizontal unobstructed walk plane at 70 percent of image height across the full image; the bottom 30 percent shows its detailed foreground rock face. Open readable combat space above the walk plane, with scenic elements behind, never obstacles on the walk line. Entire image filled edge to edge, no letterbox. No characters, creatures, UI, lettering, flags, logos or platforms crossing the central fighting space. Scene: A Korean reed estuary inspired by Getbol tidal flats: silvery reeds, winding shallow channels reflecting muted sunset, distant mudflat islands and hazy blue hills. A dry continuous foreground stone embankment acts as the walking floor, detailed cracked rock face below it.",
+      "output": {
+        "file": "assets/backgrounds/earth-v2/kor-364.webp",
+        "width": 1600,
+        "height": 900,
+        "bytes": 391368,
+        "alpha": false
+      }
+    },
+    {
+      "id": "kor-365",
+      "type": "scene",
+      "transparent": false,
+      "file": "assets/backgrounds/earth-v2/kor-365.webp",
+      "reference": "assets/backgrounds/earth-v2/jpn-356.webp",
+      "prompt": "Use case: stylized-concept. Asset type: a wide 16:9 horizontal side-scrolling 2D game environment plate. Reference image is STYLE AND CAMERA only; create a wholly new Korean fantasy environment. Rich detailed angular hand-painted faceted illustration, believable layered stone and vegetation, clear near/mid/far depth, coherent light and fine surface details. A continuous horizontal unobstructed walk plane at 70 percent of image height across the full image; the bottom 30 percent shows its detailed foreground rock face. Open readable combat space above the walk plane, with scenic elements behind, never obstacles on the walk line. Entire image filled edge to edge, no letterbox. No characters, creatures, UI, lettering, flags, logos or platforms crossing the central fighting space. Scene: A fictional Moon Gate White Tiger arena: large luminous moon behind layered jagged granite peaks, deep indigo pine silhouettes, original abstract crescent stone gate in the mid-distance, celadon glazed stones and silver mist. Cool nocturnal lighting with restrained violet fissures, readable dark background behind an ivory boss.",
+      "output": {
+        "file": "assets/backgrounds/earth-v2/kor-365.webp",
+        "width": 1600,
+        "height": 900,
+        "bytes": 405578,
+        "alpha": false
+      }
+    },
+    {
+      "id": "hero-kor",
+      "type": "sprite",
+      "transparent": true,
+      "file": "assets/sprites/earth-v2/hero-kor.webp",
+      "reference": "assets/sprites/earth-v2/hero-jpn.webp",
+      "prompt": "Use case: stylized-concept. Asset type: ONE isolated alpha hero sprite for a 2D fantasy game. Reference is STYLE AND POLISH only, not character identity. Create the original fictional Moon Keeper, a compact full-body human guardian facing RIGHT in three-quarter side view, two feet visible. Ivory and celadon layered fantasy robe with cobalt belt, silver segmented shoulder armor, short flowing blue cloak, calm adult face, original abstract crescent headpiece. Holds a tall carved staff with a small glowing crescent-and-orb head; one hand ready to channel a spell. Angular hand-painted faceted art, convincing articulated anatomy and detailed cloth/metal/ceramic surfaces matching Monster Mash. Whole character and staff contained with 8 percent padding. Actual transparent alpha background. No scene, no floor, no cast shadow, no UI, no text, no flag, no historical reconstruction or copyrighted character.",
+      "output": {
+        "file": "assets/sprites/earth-v2/hero-kor.webp",
+        "width": 680,
+        "height": 653,
+        "bytes": 155592,
+        "alpha": true
+      }
+    },
+    {
+      "id": "kor-canopy",
+      "type": "scene",
+      "transparent": true,
+      "file": "assets/backgrounds/earth-v2/kor-canopy.webp",
+      "reference": "assets/backgrounds/earth-v2/jpn-356.webp",
+      "prompt": "Use case: stylized-concept. Asset type: transparent foreground canopy overlay for a wide 16:9 2D game scene. STYLE reference only. Detailed angular hand-painted Korean pine boughs hanging down ONLY from the upper-left and upper-right corners, with layered dark green needle clusters, textured brown branches and small cones, subtle warm rim light. The entire middle and bottom 80 percent is genuinely empty transparent alpha. Fine crisp natural silhouettes and faceted material detail to match Monster Mash's existing backgrounds. No background, sky, fog, ground, trunks crossing the center, frame, text, flags or characters. One wide coherent overlay, not a sheet.",
+      "output": {
+        "file": "assets/backgrounds/earth-v2/kor-canopy.webp",
+        "width": 1600,
+        "height": 900,
+        "bytes": 279148,
+        "alpha": true
+      }
+    }
+  ]
+}

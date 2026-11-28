@@ -75,6 +75,10 @@
  function bossCast(g,e){
   const skill=e.earthSkill,x=e.targetX,phase=e.earthPhase,damage=2;
   switch(skill){
+   case 'moon-pounce':startRush(e,'leap',.95);return;
+   case 'porcelain-rake':for(let i=0;i<2;i++)hazard(g,e,'porcelain-rake',clamp(x+i*35*e.dir,80,880),F,160,100,{damage:2,dir:e.dir,warning:.18+i*.34,life:.42});break;
+   case 'celadon-ward':e.earthWard=2.5;break;
+   case 'moon-seal-storm':{const safe=e.earthCycle%5;for(let i=0;i<5;i++)if(i!==safe)hazard(g,e,'moon-seal',96+i*192,F,112,215,{damage:3,warning:1.25+i*.1,life:.8});break;}
    case 'gale-swoop':startRush(e,'swoop',1.25);return;
    case 'feather-volley':for(let i=-2;i<=2;i++){const q=projectile(g,e,'feather',{damage});if(q){const a=Math.atan2(q.vy,q.vx)+i*.14,sp=220+phase*20;q.vx=Math.cos(a)*sp;q.vy=Math.sin(a)*sp;}}break;
    case 'mist-ward':e.earthWard=2.2;hazard(g,e,'mist',e.x,F,165,160,{damage:0,vision:2,warning:.6,life:2});break;

@@ -1,6 +1,6 @@
 # Earth Chronicles · full195-country design workbook
 
-This is a design/research workbook. It does not claim195 finished playable campaigns. China and Vietnam remain the2 authored playtest campaigns.
+This is a design/research workbook. It does not claim195 finished playable campaigns. Completed playable campaigns are listed below; all others remain locked design records.
 
 All975 country stage IDs,195 boss/hero briefs and the current catalog of enemy-design records are tracked. Pending art, fauna/culture validation, flag verification and combat checks are explicit. The runtime registry is not promoted by this generator.
 
@@ -10,7 +10,7 @@ Research snapshot: https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc
 |---|---|---|---|---|
 | Trung Quốc (CHN) | 351–355 | panda / jade | Hoa Mộc Lan | playtest |
 | Nhật Bản (JPN) | 356–360 | crane / cedar | Kiếm Sĩ Hộ Vệ | playtest |
-| Hàn Quốc (KOR) | 361–365 | tiger / porcelain | Người Giữ Ánh Trăng | concept-review |
+| Hàn Quốc (KOR) | 361–365 | tiger / porcelain | Người Giữ Ánh Trăng | playtest |
 | Triều Tiên (PRK) | 366–370 | mountain-deer / basalt | Người Giữ Thông Tuyết | concept-review |
 | Mông Cổ (MNG) | 371–375 | sky-horse / felt-bronze | Kỵ Sĩ Bầu Trời | concept-review |
 | Việt Nam (VNM) | 376–380 | buffalo / bronze | Thánh Gióng | playtest |
